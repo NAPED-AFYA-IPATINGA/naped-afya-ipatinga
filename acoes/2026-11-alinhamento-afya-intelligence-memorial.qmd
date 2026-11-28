@@ -1,0 +1,33 @@
+---
+title: "Coordenação, NED e NAPED alinham o uso do Afya Intelligence no Memorial"
+description: "Reunião da Coordenação Acadêmica de Medicina com o NED e o NAPED da Afya Ipatinga sobre o uso do Afya Intelligence no Memorial Acadêmico."
+date: 2026-11-28
+date-label: "Registro institucional"
+categories: ["Tecnologias Educacionais", "Gestão Pedagógica", "Articulação Institucional"]
+status: "publicado"
+image: "fotos/2026-11-alinhamento-afya-intelligence-memorial.jpg"
+image-alt: "Integrantes das equipes diante de uma apresentação sobre o Afya Intelligence na Afya Ipatinga"
+participantes: null
+horas: null
+publico: "Coordenação Acadêmica de Medicina, NED e NAPED"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: ""
+ordem: null
+---
+
+## Objetivo
+
+Alinhar o uso do **Afya Intelligence** no contexto do **Memorial Acadêmico** do curso de Medicina da Afya Ipatinga.
+
+## Desenvolvimento
+
+A Coordenação Acadêmica de Medicina reuniu-se com o NED e o Núcleo de Apoio Pedagógico e Experiência Docente (NAPED). A apresentação foi organizada em torno dos perfis de estudante, docente e gestão, com foco nas necessidades das equipes para o uso da ferramenta na unidade.
+
+O alinhamento aproxima as equipes que acompanham a jornada discente e apoiam o trabalho docente. Nesse contexto, o Memorial é um recurso para acompanhar a trajetória formativa dos estudantes.
+
+[Conheça o Afya Intelligence e assista ao vídeo de apresentação](2026-11-afya-intelligence.qmd)
+
+## Evidência
+
+![Reunião de alinhamento sobre o Afya Intelligence na Afya Ipatinga](../fotos/2026-11-alinhamento-afya-intelligence-memorial.jpg){fig-alt="Equipe da Afya Ipatinga reunida em torno de uma mesa durante a apresentação sobre o Afya Intelligence"}

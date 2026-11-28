@@ -4,13 +4,13 @@ description: "Encontro institucional da Direção e das Coordenações Acadêmic
 date: 2026-12-05
 categories: ["Planejamento Acadêmico", "Articulação Institucional", "Desenvolvimento Docente"]
 status: "publicado"
-image: "fotos/2026-12-reuniao-alinhamento-docente-2027-1.png"
-image-alt: "Convite para a Reunião de Alinhamento do semestre 2027.1, em 5 de dezembro, às 8h, na sala 13"
+image: "fotos/2026-12-reuniao-alinhamento-docente-2027-1-sala-4.png"
+image-alt: "Convite para a Reunião de Alinhamento do semestre 2027.1, em 5 de dezembro, às 8h, na sala 4"
 participantes: null
 horas: null
 publico: "Docentes"
 cursos: []
-local: "Sala 13"
+local: "Sala 4"
 projeto: "Planejamento acadêmico"
 ordem: null
 ---
@@ -21,7 +21,7 @@ Promover o alinhamento institucional entre a Direção, as Coordenações Acadê
 
 ## Desenvolvimento
 
-A reunião está programada para o dia **5 de dezembro de 2026**, sábado, às **8h**, na **sala 13**. Durante o encontro, serão compartilhadas as orientações para o próximo semestre e alinhados os preparativos para o início das atividades acadêmicas.
+A reunião está programada para o dia **5 de dezembro de 2026**, sábado, às **8h**, na **sala 4**. Durante o encontro, serão compartilhadas as orientações para o próximo semestre e alinhados os preparativos para o início das atividades acadêmicas.
 
 O convite foi direcionado a todos os docentes da Afya Ipatinga, com solicitação de reação à mensagem para sinalizar ciência da convocação.
 
@@ -31,4 +31,4 @@ O encontro apoiará a comunicação das diretrizes institucionais, a integraçã
 
 ## Evidência
 
-![Convite institucional para a Reunião de Alinhamento do semestre 2027.1](../fotos/2026-12-reuniao-alinhamento-docente-2027-1.png){fig-alt="Card da Afya Faculdade de Ciências Médicas de Ipatinga com convite aos docentes para reunião de alinhamento em 5 de dezembro, às 8h, na sala 13"}
+![Convite institucional para a Reunião de Alinhamento do semestre 2027.1](../fotos/2026-12-reuniao-alinhamento-docente-2027-1-sala-4.png){fig-alt="Card da Afya Faculdade de Ciências Médicas de Ipatinga com convite aos docentes para reunião de alinhamento em 5 de dezembro, às 8h, na sala 4"}

@@ -1,6 +1,6 @@
 ---
 title: "Liga Acadêmica de Dermatologia"
-description: "Página da Liga Acadêmica de Dermatologia da Afya Ipatinga."
+description: "Ações de formação acadêmica e educação em saúde da Liga de Dermatologia da Afya Ipatinga."
 ---
 
 ::: {.league-page}
@@ -8,5 +8,17 @@ description: "Página da Liga Acadêmica de Dermatologia da Afya Ipatinga."
 
 <p class="league-teacher"><strong>Docente responsável:</strong> Prof. Ismael Alves Rodrigues Junior</p>
 
-<div class="empty-state"><strong>Página cadastrada.</strong> As ações, os textos e as evidências serão incluídos à medida que forem disponibilizados.</div>
+## Educação em saúde e formação acadêmica
+
+Os registros da Liga Acadêmica de Dermatologia reúnem uma atividade comunitária com materiais educativos sobre **hanseníase**, uma oficina acadêmica com produtos de fotoproteção e a participação em atividades científicas.
+
+Entre as evidências está o **II Simpósio Multidisciplinar em Saúde**, que abordou dermatites e anafilaxia na pediatria. A galeria também reúne um registro de integrantes da liga em um encontro identificado pela sigla SBDMG.
+
+<div class="league-gallery" aria-label="Registros fotográficos da Liga Acadêmica de Dermatologia">
+  <img src="../fotos/2026-11-liga-dermatologia-01.png" alt="Integrantes da Liga de Dermatologia seguram materiais educativos sobre hanseníase em espaço comunitário" loading="lazy">
+  <img src="../fotos/2026-11-liga-dermatologia-05.png" alt="Grupo da Liga de Dermatologia mostra folhetos sobre hanseníase durante uma atividade comunitária" loading="lazy">
+  <img src="../fotos/2026-11-liga-dermatologia-02.png" alt="Equipe da Liga de Dermatologia na sala da oficina, com produtos de fotoproteção sobre a mesa" loading="lazy">
+  <img src="../fotos/2026-11-liga-dermatologia-04.png" alt="Grupo no auditório do II Simpósio Multidisciplinar em Saúde sobre dermatites e anafilaxia na pediatria" loading="lazy">
+  <img src="../fotos/2026-11-liga-dermatologia-03.png" alt="Integrantes da Liga de Dermatologia com credenciais de encontro da SBDMG" loading="lazy">
+</div>
 :::
