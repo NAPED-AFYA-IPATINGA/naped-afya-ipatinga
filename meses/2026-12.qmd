@@ -19,4 +19,9 @@ description: "Ações do NAPED Afya Ipatinga em dezembro de 2026."
   <a class="card-image" href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html"><img src="../fotos/2026-12-reuniao-alinhamento-docente-2027-1-sala-4.png" alt="Convite para a Reunião de Alinhamento do semestre 2027.1, em 5 de dezembro, às 8h, na sala 4" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">05/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Articulação Institucional</span><span class="tag">Desenvolvimento Docente</span>
   <h3><a href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html">Reunião de Alinhamento Docente — semestre 2027.1</a></h3><p>Encontro institucional da Direção e das Coordenações Acadêmicas com os docentes para orientar e preparar o semestre 2027.1.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-oficina-test-wiseness-mentoria-enamed.html"><img src="../fotos/2026-12-oficina-test-wiseness-mentoria-enamed.png" alt="Card da Oficina de Test Wiseness com a Profa. Letícia Guimarães para estudantes do 11º período de Medicina" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/12/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-12-oficina-test-wiseness-mentoria-enamed.html">Oficina de Test Wiseness no 3º Encontro da Mentoria ENAMED</a></h3><p>A Profa. Letícia Guimarães trabalhou estratégias de leitura e análise de questões de múltipla escolha com foco nos estudantes do 11º período de Medicina.</p></div>
 </article></div>

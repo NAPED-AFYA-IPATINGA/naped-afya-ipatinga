@@ -1,0 +1,32 @@
+---
+title: "Oficina de Test Wiseness no 3º Encontro da Mentoria ENAMED"
+description: "A Profa. Letícia Guimarães trabalhou estratégias de leitura e análise de questões de múltipla escolha com foco nos estudantes do 11º período de Medicina."
+date: 2026-12-01
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-12-oficina-test-wiseness-mentoria-enamed.png"
+image-alt: "Card da Oficina de Test Wiseness com a Profa. Letícia Guimarães para estudantes do 11º período de Medicina"
+participantes: null
+horas: null
+publico: "Estudantes do 11º período de Medicina"
+cursos: ["Medicina"]
+local: "Microsoft Teams"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+::: {.acao-figura}
+![Card da Oficina de Test Wiseness da Mentoria ENAMED](../fotos/2026-12-oficina-test-wiseness-mentoria-enamed.png){fig-alt="Convite para a aula on-line de Test Wiseness com a Profa. Letícia Guimarães, em 1º de dezembro às 19h30, para o 11º período de Medicina"}
+:::
+
+Uma alternativa pode soar convincente à primeira leitura. Como saber se ela realmente responde ao que a questão pede? Essa pergunta orientou a **Oficina de Test Wiseness**, conduzida pela **Profa. Letícia Guimarães** no **3º Encontro da Mentoria ENAMED**. A ação do NAPED da Afya Ipatinga aconteceu em **1º de dezembro de 2026, às 19h30, pelo Microsoft Teams**, e foi direcionada aos estudantes do **11º período de Medicina**.
+
+## Do enunciado à escolha da resposta
+
+A oficina apresentou uma sequência para resolver questões de múltipla escolha. O primeiro passo é identificar o comando, com atenção a expressões como “exceto” e “incorreta”. Em seguida, a leitura do caso ajuda a reconhecer os dados relevantes e a conferir cada alternativa à luz dessas informações.
+
+Com exemplos de questões clínicas, a professora mostrou como identificar alternativas incompatíveis com o enunciado, examinar detalhes muito específicos e avaliar se uma afirmação responde à pergunta naquele contexto. A conferência final retoma o comando da questão e ajuda a justificar a escolha com base no caso apresentado.
+
+## Uma estratégia para levar aos estudos
+
+A oficina ofereceu aos estudantes uma forma de revisar as próprias respostas durante a preparação para o ENAMED. Ao refazer uma questão, eles podem identificar em que ponto surgiu a dificuldade, seja na interpretação do comando, na seleção dos dados do caso ou na aplicação do conteúdo. Essa prática ajuda a direcionar a revisão e dá aos mentores um ponto de partida para orientar os próximos estudos.
