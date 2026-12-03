@@ -6,19 +6,19 @@ title-block: false
 
 ```{=html}
 <section class="hero-panel" aria-labelledby="portfolio-title">
+  <figure class="hero-photo">
+    <img src="fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Docentes da Afya Ipatinga reunidos para uma foto durante a Semana de Desenvolvimento Docente" fetchpriority="high">
+    <figcaption>Semana de Desenvolvimento Docente · Afya Ipatinga</figcaption>
+  </figure>
   <div class="hero-copy">
     <p class="eyebrow">Portfólio pedagógico · 2026</p>
-    <h1 id="portfolio-title">NAPED <span>Afya Ipatinga</span></h1>
+    <h1 id="portfolio-title">NAPED Afya Ipatinga</h1>
     <p class="lead-copy">Conheça as ações de formação docente, os projetos e os resultados do Núcleo de Apoio Pedagógico e Experiência Docente.</p>
     <div class="hero-links">
       <a class="hero-primary" href="acoes.html">Ver ações <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
       <a class="hero-secondary" href="resultados.html">Ver indicadores</a>
     </div>
   </div>
-  <figure class="hero-photo">
-    <img src="fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Docentes da Afya Ipatinga reunidos para uma foto durante a Semana de Desenvolvimento Docente" fetchpriority="high">
-    <figcaption>Semana de Desenvolvimento Docente · Afya Ipatinga</figcaption>
-  </figure>
 </section>
 ```
 
