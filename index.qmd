@@ -4,11 +4,23 @@ description: "Estrutura do portfólio de ações e resultados do NAPED Afya Ipat
 title-block: false
 ---
 
-<div class="hero-panel" style="background-image: linear-gradient(90deg, rgba(59,7,48,.97) 0%, rgba(116,16,79,.86) 48%, rgba(199,11,117,.32) 100%), url('fotos/hero-workshop-demo.png');">
-  <div class="eyebrow">Portfólio pedagógico · 2026</div>
-  <h1>NAPED Afya Ipatinga</h1>
-  <p class="lead-copy">Um espaço para reunir ações, projetos, evidências e resultados do Núcleo de Apoio Pedagógico e Experiência Docente em Ipatinga, Minas Gerais.</p>
-</div>
+```{=html}
+<section class="hero-panel" aria-labelledby="portfolio-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Portfólio pedagógico · 2026</p>
+    <h1 id="portfolio-title">NAPED <span>Afya Ipatinga</span></h1>
+    <p class="lead-copy">Conheça as ações de formação docente, os projetos e os resultados do Núcleo de Apoio Pedagógico e Experiência Docente.</p>
+    <div class="hero-links">
+      <a class="hero-primary" href="acoes.html">Ver ações <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      <a class="hero-secondary" href="resultados.html">Ver indicadores</a>
+    </div>
+  </div>
+  <figure class="hero-photo">
+    <img src="fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Docentes da Afya Ipatinga reunidos para uma foto durante a Semana de Desenvolvimento Docente" fetchpriority="high">
+    <figcaption>Semana de Desenvolvimento Docente · Afya Ipatinga</figcaption>
+  </figure>
+</section>
+```
 
 ## Resultados em destaque
 
@@ -16,14 +28,46 @@ title-block: false
 
 ## Explore o portfólio
 
+```{=html}
 <div class="link-grid">
-  <div><a class="link-card" href="acoes.html"><strong>Ações</strong><span>Registros de atividades do NAPED, pesquisáveis por período e tema.</span><b>Explorar →</b></a></div>
-  <div><a class="link-card" href="meses.html"><strong>Meses</strong><span>Uma visão cronológica do trabalho realizado em 2026.</span><b>Ver meses →</b></a></div>
-  <div><a class="link-card" href="projetos.html"><strong>Projetos</strong><span>Iniciativas continuadas com páginas e evidências próprias.</span><b>Conhecer →</b></a></div>
-  <div><a class="link-card" href="equipe.html"><strong>Equipe</strong><span>As pessoas responsáveis pelo trabalho pedagógico.</span><b>Ver equipe →</b></a></div>
-  <div><a class="link-card" href="resultados.html"><strong>Painel</strong><span>Indicadores derivados das ações aprovadas.</span><b>Consultar →</b></a></div>
-  <div><a class="link-card" href="comprovacoes.html"><strong>Comprovações</strong><span>Materiais públicos que documentam ações e projetos.</span><b>Ver evidências →</b></a></div>
+  <a class="link-card" href="acoes.html">
+    <i class="link-card-icon bi bi-journal-text" aria-hidden="true"></i>
+    <strong>Ações</strong>
+    <span>Encontre atividades do NAPED por período e tema.</span>
+    <i class="link-card-arrow bi bi-arrow-up-right" aria-hidden="true"></i>
+  </a>
+  <a class="link-card" href="meses.html">
+    <i class="link-card-icon bi bi-calendar3" aria-hidden="true"></i>
+    <strong>Meses</strong>
+    <span>Acompanhe, mês a mês, as atividades de 2026.</span>
+    <i class="link-card-arrow bi bi-arrow-up-right" aria-hidden="true"></i>
+  </a>
+  <a class="link-card" href="projetos.html">
+    <i class="link-card-icon bi bi-layers" aria-hidden="true"></i>
+    <strong>Projetos</strong>
+    <span>Conheça as iniciativas e veja como elas se desenvolvem.</span>
+    <i class="link-card-arrow bi bi-arrow-up-right" aria-hidden="true"></i>
+  </a>
+  <a class="link-card" href="equipe.html">
+    <i class="link-card-icon bi bi-people" aria-hidden="true"></i>
+    <strong>Equipe</strong>
+    <span>Conheça quem atua no apoio pedagógico e na formação docente.</span>
+    <i class="link-card-arrow bi bi-arrow-up-right" aria-hidden="true"></i>
+  </a>
+  <a class="link-card" href="resultados.html">
+    <i class="link-card-icon bi bi-bar-chart-line" aria-hidden="true"></i>
+    <strong>Painel</strong>
+    <span>Consulte os indicadores de ações, participação e formação.</span>
+    <i class="link-card-arrow bi bi-arrow-up-right" aria-hidden="true"></i>
+  </a>
+  <a class="link-card" href="comprovacoes.html">
+    <i class="link-card-icon bi bi-folder-check" aria-hidden="true"></i>
+    <strong>Comprovações</strong>
+    <span>Acesse os materiais públicos que documentam ações e projetos.</span>
+    <i class="link-card-arrow bi bi-arrow-up-right" aria-hidden="true"></i>
+  </a>
 </div>
+```
 
 ## Ações recentes
 

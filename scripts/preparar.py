@@ -125,9 +125,10 @@ def metrics(records: list[dict]) -> dict:
 
 
 def metric_grid(m: dict) -> str:
+    participation_label = "participação informada" if m["participants"] == 1 else "participações informadas"
     return f'''<div class="metric-grid">
   <div><strong>{m['actions']}</strong><span>ações registradas</span></div><div><strong>{m['months']}</strong><span>meses cobertos</span></div>
-  <div><strong>{m['participants']}</strong><span>participações informadas</span></div><div><strong>{m['hours']:g}h</strong><span>horas de formação</span></div>
+  <div><strong>{m['participants']}</strong><span>{participation_label}</span></div><div><strong>{m['hours']:g}h</strong><span>horas de formação</span></div>
 </div>'''
 
 

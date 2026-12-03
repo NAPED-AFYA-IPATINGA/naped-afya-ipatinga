@@ -28,12 +28,6 @@ website:
         text: Início
       - href: acoes.qmd
         text: Ações
-      - href: giros.qmd
-        text: Giros do NAPED
-      - href: ligas-academicas.qmd
-        text: Ligas Acadêmicas
-      - href: meses.qmd
-        text: Meses
       - text: Projetos
         menu:
           - href: projetos.qmd
@@ -48,18 +42,26 @@ website:
             text: Projeto Preceptoria
           - href: projetos/projeto-acelera-lider.qmd
             text: Projeto Acelera Líder
+      - href: ligas-academicas.qmd
+        text: Ligas Acadêmicas
+      - text: Publicações
+        menu:
+          - href: giros.qmd
+            text: Giros do NAPED
+          - href: meses.qmd
+            text: Meses
+      - text: Resultados
+        menu:
+          - href: resultados.qmd
+            text: Painel
+          - href: em-numeros/2026-1.qmd
+            text: "Em números · 2026.1"
+          - href: em-numeros/2026-2.qmd
+            text: "Em números · 2026.2"
+          - href: comprovacoes.qmd
+            text: Comprovações
       - href: equipe.qmd
         text: Equipe
-      - href: resultados.qmd
-        text: Painel
-      - text: Em Números
-        menu:
-          - href: em-numeros/2026-1.qmd
-            text: "2026.1"
-          - href: em-numeros/2026-2.qmd
-            text: "2026.2"
-      - href: comprovacoes.qmd
-        text: Comprovações
     right:
       - href: sobre.qmd
         text: Sobre
