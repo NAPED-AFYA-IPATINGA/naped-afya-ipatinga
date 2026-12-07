@@ -1,0 +1,50 @@
+---
+title: "Segundo dia da SDD 2027.1 — práticas e integração curricular"
+description: "Docentes da Afya Ipatinga deram continuidade ao planejamento de 2027.1 com práticas do EIMS I, alinhamento das matrizes SHE e integração de HAM I e IESC I."
+date: 2026-12-07
+categories: ["Planejamento Acadêmico", "Desenvolvimento Docente", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-12-sdd-2027-1-segundo-dia.png"
+image-alt: "Equipe do NAPED e docentes reunidos diante do painel de boas-vindas no segundo dia da SDD 2027.1"
+participantes: null
+horas: null
+publico: "Docentes de Medicina e dos cursos SHE"
+cursos: ["Medicina"]
+local: "Sala 4 · Afya Ipatinga"
+projeto: "Planejamento acadêmico"
+ordem: null
+---
+
+Em **7 de dezembro de 2026**, a **Semana de Desenvolvimento Docente (SDD) 2027.1** teve continuidade na Afya Ipatinga. O segundo dia levou o alinhamento curricular às atividades que os docentes vão organizar no semestre, com espaço para discutir o calendário acadêmico, experimentar metodologias e integrar componentes do primeiro período.
+
+## Da orientação à prática docente
+
+### Alinhamento do primeiro período e Afya Intelligence
+
+A coordenação, os especialistas e o NAPED conduziram o alinhamento com os docentes do primeiro período, incluindo orientações sobre o Afya Intelligence. Um calendário compartilhado ajuda as equipes a distribuir atividades, prever momentos de devolutiva e comunicar as expectativas aos estudantes que estão chegando ao curso. Ao longo do semestre, os indicadores acadêmicos podem ajudar a identificar quais objetivos a turma precisa retomar e a organizar intervenções no momento em que elas ainda podem apoiar a aprendizagem.
+
+### EIMS I na prática — APG, laboratório e AGG
+
+A especialista Jaqueline Melo e o NAPED organizaram práticas de APG, laboratório e AGG. Ao planejar essas atividades em conjunto, os docentes podem dar a cada uma uma função clara. A discussão em pequenos grupos ajuda a levantar hipóteses e formular objetivos de estudo. O laboratório permite observar estruturas ou fenômenos relacionados ao problema. A atividade coletiva pode retomar as perguntas levantadas e consolidar os conceitos mais difíceis. O elo entre as três experiências é o objetivo de aprendizagem que o estudante deve conseguir demonstrar ao fim do percurso.
+
+### Novas matrizes SHE e prática de GDI
+
+A coordenadora Tatiane Teixeira conduziu a integração dos docentes dos cursos SHE e uma prática de **Grupos de Discussão Integrada (GDI)**. A metodologia trabalha situações que ajudam os estudantes a levantar perguntas, identificar o que precisam estudar e voltar ao grupo para discutir o que encontraram. Para o docente, a mediação envolve propor um problema que mobilize os conteúdos previstos, acompanhar a participação do grupo e oferecer feedback sobre o raciocínio construído ao longo da discussão.
+
+### Integração entre HAM I e IESC I
+
+Marita e Maria Luísa conduziram o alinhamento entre HAM I e IESC I. Um exemplo dessa articulação é trabalhar escuta e acolhimento em uma atividade de habilidades e, no IESC, retomar essas competências ao discutir o cuidado às pessoas, às famílias e à comunidade. Quando os docentes combinam objetivos e critérios de acompanhamento, o estudante consegue reconhecer como uma habilidade praticada em aula contribui para compreender situações reais nos serviços de saúde.
+
+O NAPED apoiou a preparação das práticas e o diálogo entre as equipes. O trabalho conjunto ajuda a definir a sequência das atividades e a compartilhar critérios de avaliação. Para quem chega ao primeiro período, essa organização torna mais claro o propósito de cada experiência e como ela se relaciona com as demais.
+
+## Registros do segundo dia
+
+::: {.action-evidence-grid}
+![Docentes e equipe do NAPED no segundo dia da SDD](../fotos/2026-12-sdd-2027-1-segundo-dia.png){fig-alt="Grupo reunido em sala diante do painel de boas-vindas à Semana de Desenvolvimento Docente da Afya Ipatinga"}
+
+![Apresentação do calendário acadêmico](../fotos/2026-12-sdd-2027-1-segundo-dia-01.png){fig-alt="Professora apresenta o calendário acadêmico aos docentes reunidos na sala 4 durante o segundo dia da SDD"}
+
+![Programação de 7 de dezembro](../fotos/2026-12-sdd-2027-1-segundo-dia-02.png){fig-alt="Programação do segundo dia da SDD com alinhamento do primeiro período, práticas do EIMS I, novas matrizes SHE e integração de HAM I e IESC I"}
+:::
+
+[Relembre o primeiro dia da SDD 2027.1](2026-12-reuniao-alinhamento-docente-2027-1.qmd).

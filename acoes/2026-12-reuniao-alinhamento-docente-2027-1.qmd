@@ -1,34 +1,61 @@
 ---
-title: "Reunião de Alinhamento Docente — semestre 2027.1"
-description: "Encontro institucional da Direção e das Coordenações Acadêmicas com os docentes para orientar e preparar o semestre 2027.1."
+title: "Primeiro dia da SDD 2027.1 — alinhamento docente"
+description: "Abertura da Semana de Desenvolvimento Docente com formação sobre a matriz AI First, o ENAMED, rubricas no Canvas e Afya Intelligence."
 date: 2026-12-05
 categories: ["Planejamento Acadêmico", "Articulação Institucional", "Desenvolvimento Docente"]
 status: "publicado"
-image: "fotos/2026-12-reuniao-alinhamento-docente-2027-1-sala-4.png"
-image-alt: "Convite para a Reunião de Alinhamento do semestre 2027.1, em 5 de dezembro, às 8h, na sala 4"
+image: "fotos/2026-12-sdd-2027-1-dia-1.jpg"
+image-alt: "Docentes reunidos na Afya Ipatinga em card de agradecimento pela abertura da SDD 2027.1"
 participantes: null
 horas: null
-publico: "Docentes"
-cursos: []
-local: "Sala 4"
+publico: "Docentes de Medicina"
+cursos: ["Medicina"]
+local: "Sala 4 · Afya Ipatinga"
 projeto: "Planejamento acadêmico"
 ordem: null
 ---
 
-## Objetivo
+Em **5 de dezembro de 2026**, a Coordenação de Medicina e o NAPED receberam os docentes na Afya Ipatinga para a abertura da **Semana de Desenvolvimento Docente (SDD) 2027.1**. Com o tema *Inteligências que transformam: o artificial e o humano na inovação curricular*, a manhã começou com um café de boas-vindas e reuniu orientações para o planejamento do próximo semestre.
 
-Promover o alinhamento institucional entre a Direção, as Coordenações Acadêmicas e o corpo docente para a organização do semestre **2027.1**.
+## Currículo, avaliação e tecnologia no planejamento docente
 
-## Desenvolvimento
+### Matriz AI First e integração dos eixos do EIMS
 
-A reunião está programada para o dia **5 de dezembro de 2026**, sábado, às **8h**, na **sala 4**. Durante o encontro, serão compartilhadas as orientações para o próximo semestre e alinhados os preparativos para o início das atividades acadêmicas.
+Danilo Travassos abordou a integração dos eixos da matriz com os docentes do EIMS I. Para as equipes, integrar os eixos implica planejar quais objetivos serão compartilhados e como cada atividade da semana contribuirá para alcançá-los. Um mesmo caso, por exemplo, pode despertar perguntas na discussão em grupo, ganhar sustentação conceitual em uma atividade coletiva e ser retomado no laboratório. Essa sequência ajuda o estudante a perceber como os conhecimentos se conectam.
 
-O convite foi direcionado a todos os docentes da Afya Ipatinga, com solicitação de reação à mensagem para sinalizar ciência da convocação.
+### Novo ENAMED e aprendizagem entre avaliações
 
-## Encaminhamentos previstos
+Giani Garcia apresentou uma proposta de ciclo para 2027.1 que envolve aplicar a avaliação, analisar os resultados, estudar, corrigir e reavaliar. A análise dos erros pode mostrar, por exemplo, se a dificuldade está no conhecimento de um conteúdo, na interpretação do enunciado ou na aplicação de um conceito a um caso. Essa leitura ajuda a escolher o que revisar, oferecer uma devolutiva específica e verificar a aprendizagem com novas questões.
 
-O encontro apoiará a comunicação das diretrizes institucionais, a integração das equipes e a preparação das atividades acadêmicas do semestre 2027.1.
+### Sistemas avaliativos e rubricas no Canvas
 
-## Evidência
+Tatiane Araújo e Maria Luísa discutiram o uso de rubricas para explicitar critérios de avaliação e orientar as devolutivas. Em uma discussão de caso, por exemplo, uma rubrica pode descrever níveis de desempenho para a seleção de dados relevantes, a justificativa das hipóteses e a comunicação do raciocínio. Compartilhar os critérios antes da atividade ajuda o estudante a entender o que se espera dele. Na devolutiva, esses mesmos critérios ajudam o professor a indicar onde houve avanço e o que merece nova prática.
 
-![Convite institucional para a Reunião de Alinhamento do semestre 2027.1](../fotos/2026-12-reuniao-alinhamento-docente-2027-1-sala-4.png){fig-alt="Card da Afya Faculdade de Ciências Médicas de Ipatinga com convite aos docentes para reunião de alinhamento em 5 de dezembro, às 8h, na sala 4"}
+### Afya Intelligence no trabalho docente
+
+Cristina Gonzaga e Rafaela Drumond conduziram o alinhamento sobre o Afya Intelligence. Os indicadores da plataforma podem ajudar o professor a perceber dificuldades recorrentes, selecionar objetivos que precisam ser retomados e acompanhar o progresso da turma depois de uma intervenção. Sugestões geradas pela IA podem servir como ponto de partida para uma atividade ou questão. O professor revisa a precisão, ajusta a complexidade e decide se o material atende aos objetivos daquela turma. [Conheça o Afya Intelligence no portfólio](2026-11-afya-intelligence.qmd).
+
+O NAPED e a Coordenação de Medicina articularam a programação para apoiar os docentes a definir o que o estudante precisa aprender, como poderá demonstrar essa aprendizagem e quais informações ajudarão a orientar a próxima intervenção pedagógica.
+
+## Registros do primeiro dia
+
+::: {.action-evidence-grid}
+![Docentes reunidos na abertura da SDD 2027.1](../fotos/2026-12-sdd-2027-1-dia-1.jpg){fig-alt="Foto coletiva dos docentes da Afya Ipatinga com mensagem de agradecimento pela participação na SDD 2027.1"}
+
+![Programação da manhã de 5 de dezembro](../fotos/2026-12-sdd-2027-1-dia-1-01.png){fig-alt="Programação do primeiro dia da SDD 2027.1 com café de boas-vindas, matriz AI First, Novo ENAMED, rubricas no Canvas e Afya Intelligence"}
+
+![Proposta de ciclo de aprendizagem entre avaliações](../fotos/2026-12-sdd-2027-1-dia-1-02.png){fig-alt="Apresentação aos docentes de uma proposta de ciclo de aprendizagem entre avaliações para 2027.1"}
+
+![Docentes durante a formação na sala 4](../fotos/2026-12-sdd-2027-1-dia-1-03.png){fig-alt="Docentes acompanham uma apresentação projetada em sala durante a abertura da SDD na Afya Ipatinga"}
+:::
+
+### Vídeo da abertura
+
+```{=html}
+<video controls playsinline preload="metadata" width="576" height="1024" aria-label="Vídeo de 42 segundos com os destaques da abertura da SDD 2027.1" style="display:block;width:min(100%,22rem);height:auto;background:#23101a;border-radius:1rem">
+  <source src="../fotos/2026-12-sdd-2027-1-dia-1.mp4" type="video/mp4">
+  <a href="../fotos/2026-12-sdd-2027-1-dia-1.mp4">Abrir o vídeo da abertura da SDD em MP4</a>
+</video>
+```
+
+[Veja também o segundo dia da SDD 2027.1](2026-12-sdd-2027-1-segundo-dia.qmd).

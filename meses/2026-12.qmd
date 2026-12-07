@@ -16,9 +16,14 @@ description: "Ações do NAPED Afya Ipatinga em dezembro de 2026."
   <h3><a href="../acoes/2026-12-cerimonia-conclusao-preceptoria.html">Cerimônia de conclusão da Pós-Graduação em Preceptoria</a></h3><p>Convite aos preceptores para a cerimônia de conclusão da pós-graduação, prevista para 10 de dezembro de 2026.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html"><img src="../fotos/2026-12-reuniao-alinhamento-docente-2027-1-sala-4.png" alt="Convite para a Reunião de Alinhamento do semestre 2027.1, em 5 de dezembro, às 8h, na sala 4" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-12-sdd-2027-1-segundo-dia.html"><img src="../fotos/2026-12-sdd-2027-1-segundo-dia.png" alt="Equipe do NAPED e docentes reunidos diante do painel de boas-vindas no segundo dia da SDD 2027.1" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">07/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-12-sdd-2027-1-segundo-dia.html">Segundo dia da SDD 2027.1 — práticas e integração curricular</a></h3><p>Docentes da Afya Ipatinga deram continuidade ao planejamento de 2027.1 com práticas do EIMS I, alinhamento das matrizes SHE e integração de HAM I e IESC I.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html"><img src="../fotos/2026-12-sdd-2027-1-dia-1.jpg" alt="Docentes reunidos na Afya Ipatinga em card de agradecimento pela abertura da SDD 2027.1" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">05/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Articulação Institucional</span><span class="tag">Desenvolvimento Docente</span>
-  <h3><a href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html">Reunião de Alinhamento Docente — semestre 2027.1</a></h3><p>Encontro institucional da Direção e das Coordenações Acadêmicas com os docentes para orientar e preparar o semestre 2027.1.</p></div>
+  <h3><a href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html">Primeiro dia da SDD 2027.1 — alinhamento docente</a></h3><p>Abertura da Semana de Desenvolvimento Docente com formação sobre a matriz AI First, o ENAMED, rubricas no Canvas e Afya Intelligence.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-12-oficina-test-wiseness-mentoria-enamed.html"><img src="../fotos/2026-12-oficina-test-wiseness-mentoria-enamed.png" alt="Card da Oficina de Test Wiseness com a Profa. Letícia Guimarães para estudantes do 11º período de Medicina" loading="lazy"></a>
