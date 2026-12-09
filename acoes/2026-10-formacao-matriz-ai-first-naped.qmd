@@ -9,6 +9,7 @@ image: "fotos/2026-10-matriz-ai-first-card.png"
 image-alt: "Card de capacitação da Matriz AI First da Medicina Afya, realizada on-line em 20 de outubro"
 participantes: null
 horas: 1.5
+minutos-capacitacao: 90
 publico: "Integrantes do NAPED e especialistas de eixo"
 cursos: ["Medicina"]
 local: "Encontro on-line nacional"

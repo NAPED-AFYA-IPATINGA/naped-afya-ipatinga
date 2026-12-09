@@ -8,6 +8,7 @@ image: ""
 image-alt: ""
 participantes: null
 horas: null
+minutos-capacitacao: null
 publico: ""
 cursos: []
 local: ""

@@ -69,6 +69,9 @@ def action_records() -> list[dict]:
             fail(f"{path.relative_to(ROOT)} deve começar por {when:%Y-%m}- para coincidir com date.")
         if data["status"] != "publicado":
             continue
+        minutes = data.get("minutos-capacitacao")
+        if minutes is not None and (not isinstance(minutes, int) or minutes <= 0):
+            fail(f"{path.relative_to(ROOT)} precisa de um inteiro positivo em minutos-capacitacao.")
         cats = data["categories"] if isinstance(data["categories"], list) else [data["categories"]]
         records.append({**data, "categories": cats, "when": when, "source": path, "url": f"acoes/{path.stem}.html"})
     return sorted(records, key=lambda r: (r["when"], r.get("ordem") or 999), reverse=True)
@@ -119,17 +122,26 @@ def project_card(record: dict) -> str:
 def metrics(records: list[dict]) -> dict:
     axes = {c for r in records for c in r["categories"]}
     participants = sum(int(r.get("participantes") or 0) for r in records)
-    hours = sum(float(r.get("horas") or 0) for r in records)
-    measured = sum(1 for r in records if r.get("participantes") is not None or r.get("horas") is not None)
-    return {"actions": len(records), "axes": len(axes), "participants": participants, "hours": hours, "measured": measured, "months": len({(r['when'].year, r['when'].month) for r in records})}
+    training = [r["minutos-capacitacao"] for r in records if r.get("minutos-capacitacao")]
+    return {"actions": len(records), "axes": len(axes), "participants": participants, "training_minutes": sum(training), "training_records": len(training), "months": len({(r['when'].year, r['when'].month) for r in records})}
 
 
-def metric_grid(m: dict) -> str:
+def metric_grid(m: dict, *, project_count: int | None = None) -> str:
     participation_label = "participação informada" if m["participants"] == 1 else "participações informadas"
-    return f'''<div class="metric-grid">
-  <div><strong>{m['actions']}</strong><span>ações registradas</span></div><div><strong>{m['months']}</strong><span>meses cobertos</span></div>
-  <div><strong>{m['participants']}</strong><span>{participation_label}</span></div><div><strong>{m['hours']:g}h</strong><span>horas de formação</span></div>
-</div>'''
+    hours, minutes = divmod(m["training_minutes"], 60)
+    duration = f"{hours}h{minutes:02}" if minutes else f"{hours}h"
+    third = (project_count, "projetos no portfólio") if project_count is not None else (m["participants"], participation_label)
+    cards = [
+        (m["actions"], "ações registradas", "journal-text"),
+        (m["months"], "meses cobertos", "calendar3"),
+        (*third, "layers"),
+        (duration if m["training_records"] else "—", "horas de capacitação docente", "clock-history"),
+    ]
+    content = []
+    for value, label, icon in cards:
+        badge = f'<i class="metric-icon bi bi-{icon}" aria-hidden="true"></i>' if project_count is not None else ""
+        content.append(f"  <div>{badge}<strong>{value}</strong><span>{label}</span></div>")
+    return '<div class="metric-grid">\n' + "\n".join(content) + "\n</div>"
 
 
 def write(name: str, content: str) -> None:
@@ -178,7 +190,7 @@ def main() -> None:
     m = metrics(records)
     by_month = Counter((r["when"].year, r["when"].month) for r in records)
     by_axis = Counter(c for r in records for c in r["categories"])
-    write("home.md", metric_grid(m))
+    write("home.md", metric_grid(m, project_count=len(projects)))
     write("recentes.md", '<div class="action-grid">' + "\n".join(action_card(r) for r in records[:3]) + "</div>")
     write("acoes.md", '<div class="action-grid">' + "\n".join(action_card(r) for r in records) + "</div>")
     month_items = "".join(f'<li><a href="meses/{year}-{month:02}.html"><strong>{MONTHS[month-1].title()} de {year}</strong><span>{count} ações</span><b>Ver ações →</b></a></li>' for (year, month), count in sorted(by_month.items()))
@@ -187,7 +199,7 @@ def main() -> None:
     write("projetos.md", '<div class="project-grid">' + project_cards + "</div>")
     bars = "".join(f'<div class="bar-row"><span>{escape(axis)}</span><i style="width:{count / max(by_axis.values()) * 100:.0f}%"></i><b>{count}</b></div>' for axis, count in by_axis.most_common())
     rows = "".join(f'<tr><td>{escape(str(r.get("date-label") or r["when"].strftime("%d/%m/%Y")))}</td><td><a href="{r["url"]}">{escape(r["title"])}</a></td><td>{escape(", ".join(r["categories"]))}</td><td>{escape(str(r.get("publico") or "—"))}</td></tr>' for r in records)
-    write("resultados.md", metric_grid(m) + f'<h2>Volume por eixo</h2><div class="bar-chart">{bars}</div><p class="coverage-note">Indicadores de participação e horas cobrem {m["measured"]} de {m["actions"]} ações demonstrativas. Uma ação pode pertencer a mais de um eixo.</p><h2>Todas as ações</h2><div class="table-wrap"><table><thead><tr><th>Data</th><th>Ação</th><th>Eixos</th><th>Público</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    write("resultados.md", metric_grid(m) + f'<h2>Volume por eixo</h2><div class="bar-chart">{bars}</div><p class="coverage-note">A carga horária de capacitação docente foi apurada em {m["training_records"]} dos {m["actions"]} registros. Uma ação pode pertencer a mais de um eixo.</p><h2>Todas as ações</h2><div class="table-wrap"><table><thead><tr><th>Data</th><th>Ação</th><th>Eixos</th><th>Público</th></tr></thead><tbody>{rows}</tbody></table></div>')
     sdd = next((r for r in records if r["source"].stem == "2026-07-sdd-semana-desenvolvimento-docente"), None)
     if sdd is None:
         fail("A ação da SDD de 01/07/2026 não foi encontrada para gerar as comprovações.")

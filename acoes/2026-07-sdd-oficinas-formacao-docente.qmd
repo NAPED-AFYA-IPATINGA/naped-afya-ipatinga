@@ -8,6 +8,7 @@ image: "fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg"
 image-alt: "Docentes reunidos durante a Semana de Desenvolvimento Docente da Afya Ipatinga"
 participantes: null
 horas: null
+minutos-capacitacao: 180
 publico: "Docentes"
 cursos: ["Medicina"]
 local: "Afya Faculdade de Ciências Médicas de Ipatinga"
@@ -22,6 +23,8 @@ ordem: 10
 ## Objetivo
 
 Reunir, em uma programação integrada da Semana de Desenvolvimento Docente (SDD), temas que ampliam o repertório pedagógico, científico e institucional dos docentes.
+
+Os três blocos temáticos do dia **2 de julho** somaram **3 horas de capacitação**, de acordo com a programação. Cada bloco durou uma hora.
 
 ## Desenvolvimento
 

@@ -5,10 +5,10 @@ description: "Indicadores do portfólio NAPED Afya Ipatinga."
 
 <div class="page-kicker">Resultados · 2026</div>
 
-O painel terá indicadores calculados a partir das ações aprovadas: volume mensal, eixos, participação e horas quando esses dados existirem. Cada indicador apresentará período e cobertura dos registros.
+O painel reúne os indicadores das ações publicadas no portfólio em 2026.
 
 {{< include generated/resultados.md >}}
 
-## Como os números serão lidos
+## Como a carga horária é calculada
 
-Uma ação poderá pertencer a dois eixos, por isso a soma por tema pode exceder a quantidade de ações. Participantes e horas só entrarão nas contas quando forem informados e aprovados; ausência de dado não será tratada como zero.
+O total soma blocos de capacitação para docentes e equipes pedagógicas com duração documentada na programação ou no relato da ação. Horários simultâneos de uma mesma programação contam uma vez. O indicador mede o tempo de formação ofertado.

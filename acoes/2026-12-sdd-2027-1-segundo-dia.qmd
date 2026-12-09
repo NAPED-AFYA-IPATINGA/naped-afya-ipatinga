@@ -8,6 +8,7 @@ image: "fotos/2026-12-sdd-2027-1-segundo-dia.png"
 image-alt: "Equipe do NAPED e docentes reunidos diante do painel de boas-vindas no segundo dia da SDD 2027.1"
 participantes: null
 horas: null
+minutos-capacitacao: 360
 publico: "Docentes de Medicina e dos cursos SHE"
 cursos: ["Medicina"]
 local: "Sala 4 · Afya Ipatinga"
@@ -18,6 +19,8 @@ ordem: null
 Em **7 de dezembro de 2026**, a **Semana de Desenvolvimento Docente (SDD) 2027.1** teve continuidade na Afya Ipatinga. O segundo dia levou o alinhamento curricular às atividades que os docentes vão organizar no semestre, com espaço para discutir o calendário acadêmico, experimentar metodologias e integrar componentes do primeiro período.
 
 ## Da orientação à prática docente
+
+A programação reuniu **6 horas de capacitação**, das 13h30 às 19h30. Os horários em que houve atividades em paralelo foram contabilizados uma única vez.
 
 ### Alinhamento do primeiro período e Afya Intelligence
 

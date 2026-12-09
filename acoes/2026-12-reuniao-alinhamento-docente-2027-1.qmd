@@ -8,6 +8,7 @@ image: "fotos/2026-12-sdd-2027-1-dia-1.jpg"
 image-alt: "Docentes reunidos na Afya Ipatinga em card de agradecimento pela abertura da SDD 2027.1"
 participantes: null
 horas: null
+minutos-capacitacao: 220
 publico: "Docentes de Medicina"
 cursos: ["Medicina"]
 local: "Sala 4 · Afya Ipatinga"
@@ -18,6 +19,8 @@ ordem: null
 Em **5 de dezembro de 2026**, a Coordenação de Medicina e o NAPED receberam os docentes na Afya Ipatinga para a abertura da **Semana de Desenvolvimento Docente (SDD) 2027.1**. Com o tema *Inteligências que transformam: o artificial e o humano na inovação curricular*, a manhã começou com um café de boas-vindas e reuniu orientações para o planejamento do próximo semestre.
 
 ## Currículo, avaliação e tecnologia no planejamento docente
+
+A programação da manhã reuniu **3 horas e 40 minutos de capacitação**, das 8h20 às 12h.
 
 ### Matriz AI First e integração dos eixos do EIMS
 

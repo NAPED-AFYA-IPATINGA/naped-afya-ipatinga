@@ -8,6 +8,7 @@ image: "fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg"
 image-alt: "Foto coletiva da equipe docente e do NAPED na Semana de Desenvolvimento Docente da Afya Ipatinga"
 participantes: null
 horas: null
+minutos-capacitacao: 360
 publico: "Docentes"
 cursos: []
 local: "Afya Faculdade de Ciências Médicas de Ipatinga"
@@ -28,6 +29,8 @@ Organizar e divulgar a Semana de Desenvolvimento Docente (SDD 2026.1) do NAPED d
 O projeto consistiu na criação de uma série de cards informativos para divulgação da agenda do evento, organizando horários, atividades e responsáveis de forma clara e intuitiva.
 
 A abertura do primeiro dia tratou de alinhamento, desafios e perspectivas para o semestre, com a presença dos professores e abertura com o diretor Vinicius Lana, o Coordenador Acadêmico Rone Cesario e a equipe do NAPED.
+
+A programação de **1º de julho** soma **6 horas de capacitação docente**. O cálculo reúne os blocos sobre ENAMED e avaliação, as mesas por eixo, a formação sobre a carreira docente e a oficina OSTE. Os relatos de cada atividade documentam o mesmo dia e a carga horária é contabilizada aqui uma única vez.
 
 ## Resultados e encaminhamentos
 
