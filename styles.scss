@@ -103,7 +103,7 @@ a:focus-visible, button:focus-visible, .nav-link:focus-visible {
 .hero-secondary:hover { background: #fff2; color: #fff; }
 .hero-links a:focus-visible { outline-color: #fff; }
 .hero-photo { display: block; margin: 0; }
-.hero-photo-frame { position: relative; aspect-ratio: 1644 / 860; overflow: hidden; }
+.hero-photo-frame { position: relative; aspect-ratio: 5 / 3; overflow: hidden; }
 .hero-photo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
 .hero-photo-frame::after {
   content: "";
@@ -167,13 +167,15 @@ a:focus-visible, button:focus-visible, .nav-link:focus-visible {
 .metric-grid > div { background: $surface; border: 1px solid $line; border-top: 3px solid $brand-accent; border-radius: .9rem; padding: 1.2rem; box-shadow: 0 10px 25px rgba(37,20,35,.04); }
 .metric-grid strong { display: block; color: $brand-accent; font: 700 clamp(2rem,4vw,3.1rem)/1 Georgia, serif; }
 .metric-grid span { color: $muted; font-size: .9rem; }
-#resultados-em-destaque .metric-grid { margin-block: 1.15rem 2.7rem; }
+#resultados-em-destaque > h2 { text-align: center; }
+#resultados-em-destaque .metric-grid { max-width: 62rem; margin: 1.15rem auto 2.7rem; }
 #resultados-em-destaque .metric-grid > div {
   --metric-ink: #9f155e;
   --metric-tint: #fbe5f1;
   display: grid;
-  justify-items: start;
+  justify-items: center;
   align-content: start;
+  text-align: center;
   gap: .45rem;
   border: 1px solid $line;
   border-bottom: 3px solid var(--metric-ink);
@@ -183,6 +185,7 @@ a:focus-visible, button:focus-visible, .nav-link:focus-visible {
 #resultados-em-destaque .metric-grid > div:nth-child(3) { --metric-ink: #7d374a; --metric-tint: #f9e5e9; }
 #resultados-em-destaque .metric-grid > div:nth-child(4) { --metric-ink: #613654; --metric-tint: #f2e7f0; }
 #resultados-em-destaque .metric-grid strong { color: var(--metric-ink); font-variant-numeric: tabular-nums; }
+#resultados-em-destaque .metric-grid span { text-wrap: balance; }
 .metric-icon { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; margin-bottom: .2rem; border-radius: .65rem; background: var(--metric-ink); color: white; }
 .action-grid, .project-grid, .evidence-grid, .team-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.15rem; margin: 1.4rem 0 2.5rem; }
 .action-card, .project-card, .evidence-card, .team-card { overflow: hidden; background: $surface; border: 1px solid $line; border-radius: 1rem; box-shadow: 0 10px 26px rgba(37,20,35,.04); }

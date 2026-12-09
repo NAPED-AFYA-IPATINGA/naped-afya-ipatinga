@@ -1,7 +1,9 @@
 ---
 title: "Segundo dia da SDD 2027.1 — práticas e integração curricular"
-description: "Docentes da Afya Ipatinga deram continuidade ao planejamento de 2027.1 com práticas do EIMS I, alinhamento das matrizes SHE e integração de HAM I e IESC I."
+description: "O segundo dia da SDD reuniu alinhamento curricular, simulação com SonoSim, Memorial Acadêmico, avaliação institucional e formação em projetos de extensão."
 date: 2026-12-07
+toc: true
+toc-title: "Neste dia"
 categories: ["Planejamento Acadêmico", "Desenvolvimento Docente", "Gestão Pedagógica"]
 status: "publicado"
 image: "fotos/2026-12-sdd-2027-1-segundo-dia.png"
@@ -11,16 +13,28 @@ horas: null
 minutos-capacitacao: 360
 publico: "Docentes de Medicina e dos cursos SHE"
 cursos: ["Medicina"]
-local: "Sala 4 · Afya Ipatinga"
+local: "Afya Ipatinga · salas 4, 10 e 12"
 projeto: "Planejamento acadêmico"
 ordem: null
 ---
 
 Em **7 de dezembro de 2026**, a **Semana de Desenvolvimento Docente (SDD) 2027.1** teve continuidade na Afya Ipatinga. O segundo dia levou o alinhamento curricular às atividades que os docentes vão organizar no semestre, com espaço para discutir o calendário acadêmico, experimentar metodologias e integrar componentes do primeiro período.
 
-## Da orientação à prática docente
+## Programação e carga horária
 
-A programação reuniu **6 horas de capacitação**, das 13h30 às 19h30. Os horários em que houve atividades em paralelo foram contabilizados uma única vez.
+| Atividade indicada no folder | Horário | Duração |
+|---|---|---:|
+| Alinhamento do 1º período e Afya Intelligence | 13h30–15h | 1h30 |
+| EIMS I · APG | 15h–15h50 | 50 min |
+| EIMS I · laboratório | 15h50–16h30 | 40 min |
+| Integração dos docentes do SHE · novas matrizes | 16h30–17h50 | 1h20 |
+| EIMS I · AGG | 16h50–17h50 | 1h |
+| SHE · prática de GDI | 17h50–18h40 | 50 min |
+| Integração de HAM I e IESC I | 18h–19h30 | 1h30 |
+
+Os sete blocos do folder somam **7h40** de atividades. Como **1h40** ocorreu em paralelo, o indicador do portfólio registra **6h** para o segundo dia. O total usa os horários documentados.
+
+## Da orientação à prática docente
 
 ### Alinhamento do primeiro período e Afya Intelligence
 
@@ -39,6 +53,144 @@ A coordenadora Tatiane Teixeira conduziu a integração dos docentes dos cursos 
 Marita e Maria Luísa conduziram o alinhamento entre HAM I e IESC I. Um exemplo dessa articulação é trabalhar escuta e acolhimento em uma atividade de habilidades e, no IESC, retomar essas competências ao discutir o cuidado às pessoas, às famílias e à comunidade. Quando os docentes combinam objetivos e critérios de acompanhamento, o estudante consegue reconhecer como uma habilidade praticada em aula contribui para compreender situações reais nos serviços de saúde.
 
 O NAPED apoiou a preparação das práticas e o diálogo entre as equipes. O trabalho conjunto ajuda a definir a sequência das atividades e a compartilhar critérios de avaliação. Para quem chega ao primeiro período, essa organização torna mais claro o propósito de cada experiência e como ela se relaciona com as demais.
+
+## Oficinas e apresentações
+
+### Oficina SonoSim
+
+Na oficina prática sobre o **SonoSim**, docentes da Afya Ipatinga exploraram formas de incorporar a simulação de ultrassonografia às aulas de Medicina e de relacionar a anatomia às imagens observadas durante um exame.
+
+O SonoSim é uma plataforma de formação em ultrassonografia que combina conteúdo didático com prática em ambiente simulado. Durante a oficina, a equipe utilizou um modelo anatômico, um transdutor de simulação e uma projeção para que o grupo acompanhasse a atividade. [Descrição da plataforma SonoSim](https://help.sonosim.com/help-articles/what-is-sonosim-ultrasound-training).
+
+A visualização compartilhada permite que o professor discuta com a turma a relação entre o movimento do transdutor e a imagem na tela. Em uma estação de anatomia, por exemplo, o estudante pode localizar uma referência no modelo, reconhecer a estrutura correspondente na imagem e explicar como chegou à identificação. O docente pode observar o raciocínio do estudante, oferecer feedback e orientar uma nova tentativa.
+
+#### Registros da oficina
+
+::: {.action-evidence-grid}
+![Demonstração do SonoSim em sala](../fotos/2026-12-oficina-sonosim.png){fig-alt="Docentes acompanham a imagem projetada pelo SonoSim enquanto utilizam um modelo anatômico em sala"}
+
+![Prática com o transdutor de simulação](../fotos/2026-12-oficina-sonosim-01.png){fig-alt="Participante utiliza o transdutor de simulação sobre um modelo anatômico com apoio dos colegas"}
+:::
+
+#### Vídeo da atividade
+
+O vídeo de 32 segundos mostra os docentes acompanhando a demonstração e os apresentadores ao lado do modelo anatômico e da imagem projetada.
+
+```{=html}
+<video controls playsinline preload="metadata" width="480" height="848" aria-label="Registro em vídeo da oficina SonoSim na Afya Ipatinga" style="display:block;width:min(100%,22rem);height:auto;background:#23101a;border-radius:1rem">
+  <source src="../fotos/2026-12-oficina-sonosim.mp4" type="video/mp4">
+  <a href="../fotos/2026-12-oficina-sonosim.mp4">Abrir o vídeo da oficina SonoSim em MP4</a>
+</video>
+```
+
+### Memorial Acadêmico
+
+Em uma apresentação aos docentes da Afya Ipatinga, o **Memorial Acadêmico** foi discutido como um recurso de acompanhamento da aprendizagem. O encontro abordou a relação entre os registros no **Canvas**, os dados que podem ser analisados no **Afya Intelligence** e a devolutiva ao estudante.
+
+A preparação inclui conferir o vínculo docente com o eixo no Portal RM, confirmar o acesso à sala do PIEPE no Canvas e revisar as informações disponíveis no Afya Intelligence. A sala do PIEPE reúne o Memorial de PIEPE, MCM e IESC.
+
+#### Da conversa ao plano
+
+O registro em vídeo destaca a proposta de passar da conversa ao plano, com uma prioridade, uma ação e um prazo. Em uma devolutiva, isso significa identificar com o estudante o que precisa de atenção, definir uma atividade específica e combinar quando retomarão o assunto. O registro permite acompanhar o que foi acordado na conversa seguinte.
+
+Para o professor, informações organizadas no Canvas podem apoiar a leitura do percurso do estudante. A devolutiva dá contexto a esses dados e ajuda a escolher um próximo passo compatível com as necessidades de aprendizagem. [Veja o registro sobre o Afya Intelligence no Memorial](2026-11-alinhamento-afya-intelligence-memorial.qmd).
+
+#### Registros da apresentação
+
+::: {.action-evidence-grid}
+![Apresentação sobre o Memorial Acadêmico](../fotos/2026-12-memorial-academico-pai.jpg){fig-alt="Apresentação em sala sobre o papel do Canvas e do Afya Intelligence no acompanhamento do Memorial Acadêmico"}
+
+![Orientações sobre o encontro individual](../fotos/2026-12-memorial-academico-pai-01.png){fig-alt="Docentes da Afya Ipatinga acompanham a apresentação sobre o encontro individual do Memorial Acadêmico"}
+
+![Orientação de acesso ao Memorial](../fotos/2026-12-memorial-academico-pai-02.png){fig-alt="Docente apresenta as orientações para conferir o vínculo no Portal RM, acessar o Canvas e preparar a devolutiva"}
+:::
+
+#### Vídeo do encontro
+
+O trecho registra a apresentação do slide sobre como transformar a devolutiva em um plano de acompanhamento.
+
+```{=html}
+<video controls playsinline preload="metadata" width="848" height="478" aria-label="Trecho da apresentação sobre o plano de acompanhamento no Memorial Acadêmico" style="display:block;width:min(100%,48rem);height:auto;background:#23101a;border-radius:1rem">
+  <source src="../fotos/2026-12-memorial-academico-pai.mp4" type="video/mp4">
+  <a href="../fotos/2026-12-memorial-academico-pai.mp4">Abrir o vídeo do Memorial Acadêmico em MP4</a>
+</video>
+```
+
+### Apresentação da CPA 2026.2
+
+A **Comissão Própria de Avaliação (CPA)** apresentou à equipe acadêmica da Afya Ipatinga os resultados da avaliação institucional do segundo semestre de 2026. A apresentação reuniu a adesão à avaliação e os temas observados no curso de Medicina, do primeiro ao oitavo período e no internato.
+
+#### Da avaliação ao planejamento
+
+A leitura dos resultados permite reconhecer práticas que funcionam e identificar pontos que precisam de acompanhamento. Entre os temas apresentados estiveram a participação estudantil, a comunicação no internato, a infraestrutura e os cenários de prática. Cada tema pede uma resposta concreta. Um ponto de atenção em comunicação, por exemplo, pode orientar a revisão dos canais e prazos usados para divulgar orientações e, em um ciclo posterior, a avaliação de como essas mudanças chegaram aos estudantes.
+
+A apresentação oferece subsídios à coordenação e às equipes de apoio pedagógico para discutir prioridades, acompanhar os encaminhamentos e dar retorno à comunidade acadêmica sobre as melhorias implementadas.
+
+#### Registro da apresentação
+
+![Encontro de apresentação da CPA 2026.2](../fotos/2026-12-apresentacao-cpa-2026-2.jpg){fig-alt="Participantes acompanham a apresentação da Comissão Própria de Avaliação em uma sala da Afya Ipatinga"}
+
+### Design Thinking para o IESC, o PIEPE e a extensão
+
+Durante a Semana de Desenvolvimento Docente da Afya Ipatinga, uma formação sobre **Design Thinking** mostrou como a escuta da comunidade pode orientar a elaboração de projetos do **PIEPE** e de outras ações de extensão. A atividade usou fichas de trabalho para ajudar os grupos a definir um desafio, comparar ideias e planejar um primeiro teste.
+
+#### Como o Duplo Diamante organiza o projeto
+
+O **Duplo Diamante** estrutura o percurso em quatro etapas. O primeiro diamante parte da escuta e ajuda a definir o problema. O segundo abre espaço para criar alternativas, escolher uma delas e ajustá-la a partir de um teste. [Entenda o modelo no Design Council](https://www.designcouncil.org.uk/resources/framework-for-innovation).
+
+A **Ficha A de enquadramento do problema**, apresentada como *Problem Framing*, ajudou a organizar a primeira etapa. Os grupos registraram o que aconteceu, em que contexto, quem foi afetado e quais evidências ainda seriam necessárias para compreender a situação.
+
+1. **Descobrir.** Ouvir quem vive o problema e observar em que situações ele aparece.
+2. **Definir.** Transformar o que foi ouvido em um desafio específico para orientar o projeto.
+3. **Desenvolver.** Gerar alternativas e priorizar as que podem trazer mais benefício com os recursos disponíveis.
+4. **Entregar.** Testar a proposta em pequena escala, colher devolutivas e ajustar a próxima versão.
+
+#### Como a Matriz de Impacto × Esforço ajuda a priorizar
+
+Na etapa de desenvolver, a **Matriz de Impacto × Esforço** ajuda o grupo a decidir quais propostas vale a pena testar primeiro. O impacto é o benefício esperado para quem vive o problema. O esforço envolve tempo, equipe, recursos e articulação com parceiros. [Veja como usar a matriz de priorização](https://www.ontario.ca/page/impact-vs-effort-matrix).
+
+Em um projeto do PIEPE sobre baixa adesão a uma atividade de extensão, por exemplo, o grupo pode descobrir que o horário dificulta a participação. A matriz ajuda a comparar alternativas como mudar o horário, realizar encontros mais curtos ou levar a atividade a outro local. A equipe pode então testar uma opção viável com um grupo pequeno e verificar se a mudança facilitou a participação. Esse percurso também pode orientar outros projetos que partem de uma necessidade identificada no território.
+
+#### Registros da formação
+
+::: {.action-evidence-grid}
+![O Duplo Diamante nos projetos de extensão](../fotos/2026-12-design-thinking-piepe-01.png){fig-alt="Docente apresenta as quatro etapas do Duplo Diamante aplicadas a um projeto de extensão"}
+
+![Discussão sobre a matriz de priorização](../fotos/2026-12-design-thinking-piepe.png){fig-alt="Duas docentes conduzem a discussão sobre o posicionamento das ideias na Matriz de Impacto × Esforço"}
+
+![Docentes durante a formação](../fotos/2026-12-design-thinking-piepe-02.png){fig-alt="Docentes acompanham a formação sobre Design Thinking durante a Semana de Desenvolvimento Docente na Afya Ipatinga"}
+
+![Foto coletiva da oficina](../fotos/2026-12-design-thinking-piepe-03.png){fig-alt="Participantes da oficina de Design Thinking reunidos diante do painel da SDD"}
+
+![Discussão em grupo](../fotos/2026-12-design-thinking-piepe-04.jpg){fig-alt="Três participantes discutem a atividade em uma mesa diante do painel da SDD"}
+
+![Elaboração das propostas](../fotos/2026-12-design-thinking-piepe-05.png){fig-alt="Docentes em grupo trocam ideias e preenchem as fichas de trabalho da oficina"}
+
+![Abertura da oficina de IESC e PIEPE](../fotos/2026-12-design-thinking-piepe-06.png){fig-alt="Facilitadora apresenta o tema Design Thinking na extensão, com o slide de abertura projetado"}
+:::
+
+#### Vídeo da oficina
+
+O vídeo começa com a ficha de enquadramento do problema e mostra os grupos trabalhando em sala.
+
+```{=html}
+<video controls playsinline preload="metadata" width="576" height="1024" aria-label="Vídeo da oficina de Design Thinking para IESC e PIEPE" style="display:block;width:min(100%,22rem);height:auto;background:#23101a;border-radius:1rem">
+  <source src="../fotos/2026-12-design-thinking-piepe.mp4" type="video/mp4">
+  <a href="../fotos/2026-12-design-thinking-piepe.mp4">Abrir o vídeo da oficina de Design Thinking em MP4</a>
+</video>
+```
+
+### Projetos interprofissionais de extensão
+
+A formação da **COPPEXII** abordou como estudantes e profissionais de diferentes áreas podem aprender juntos e construir uma resposta comum a uma necessidade do território. A atividade propôs identificar um problema em um cenário ilustrado, organizar uma equipe interprofissional e planejar um projeto relacionado aos **Objetivos de Desenvolvimento Sustentável (ODS)**. [Conheça a área de pesquisa e extensão da Afya Ipatinga](https://faculdades.afya.com.br/unidades/ipatinga/coppexii).
+
+Em uma ação de extensão, cada área pode contribuir com uma perspectiva para o mesmo objetivo. Se a comunidade aponta dificuldade para participar de atividades de promoção da saúde, por exemplo, uma equipe pode ouvir moradores e profissionais do serviço, mapear as barreiras, planejar uma ação com os parceiros e avaliar a participação. O trabalho interprofissional aparece na definição conjunta do problema, nas decisões compartilhadas e na devolutiva à comunidade.
+
+::: {.action-evidence-grid}
+![Apresentação sobre extensão interprofissional](../fotos/2026-12-coppexii-projetos-interprofissionais.jpg){fig-alt="Docente apresenta a relação entre extensão, ensino, pesquisa e participação comunitária"}
+
+![Materiais da atividade prática](../fotos/2026-12-coppexii-projetos-interprofissionais-01.png){fig-alt="Materiais da oficina sobre a mesa, com ilustração de um território e referências aos Objetivos de Desenvolvimento Sustentável"}
+:::
 
 ## Registros do segundo dia
 

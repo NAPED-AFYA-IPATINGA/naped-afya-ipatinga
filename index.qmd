@@ -8,9 +8,9 @@ title-block: false
 <section class="hero-panel" aria-labelledby="portfolio-title">
   <figure class="hero-photo">
     <div class="hero-photo-frame">
-      <img src="fotos/2026-07-sdd-semana-desenvolvimento-docente-capa.jpg" alt="Docentes e equipe do NAPED Afya Ipatinga reunidos durante a Semana de Desenvolvimento Docente" width="1644" height="1281" fetchpriority="high">
+      <img src="fotos/2026-12-sdd-2027-1-segundo-dia.png" alt="Docentes e equipe do NAPED Afya Ipatinga diante do painel de boas-vindas da Semana de Desenvolvimento Docente" width="1600" height="1200" fetchpriority="high">
     </div>
-    <figcaption>Semana de Desenvolvimento Docente · Afya Ipatinga</figcaption>
+    <figcaption>Semana de Desenvolvimento Docente · 7 de dezembro de 2026</figcaption>
   </figure>
   <div class="hero-copy">
     <p class="eyebrow">Portfólio pedagógico · 2026</p>
