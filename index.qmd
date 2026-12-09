@@ -7,7 +7,9 @@ title-block: false
 ```{=html}
 <section class="hero-panel" aria-labelledby="portfolio-title">
   <figure class="hero-photo">
-    <img src="fotos/2026-07-sdd-semana-desenvolvimento-docente-capa.jpg" alt="Docentes da Afya Ipatinga reunidos para uma foto durante a Semana de Desenvolvimento Docente" width="1644" height="1281" fetchpriority="high">
+    <div class="hero-photo-frame">
+      <img src="fotos/2026-07-sdd-semana-desenvolvimento-docente-capa.jpg" alt="Docentes e equipe do NAPED Afya Ipatinga reunidos durante a Semana de Desenvolvimento Docente" width="1644" height="1281" fetchpriority="high">
+    </div>
     <figcaption>Semana de Desenvolvimento Docente · Afya Ipatinga</figcaption>
   </figure>
   <div class="hero-copy">
