@@ -66,6 +66,14 @@ Os especialistas trabalharam com os docentes de SOI 2 e 3 e de MCM 2 e 3 a sele�
 
 Em seguida, os docentes de SOI do **2º ao 4º período** alinharam o eixo em todas as suas metodologias, com a condução dos especialistas. O objetivo é que as atividades sigam critérios comuns e mantenham uma progressão clara de um período para o outro.
 
+Na projeção, os tipos de estudo foram distribuídos ao longo das semanas do 2º e do 3º período — de ensaios clínicos randomizados, revisão sistemática e metanálise a estudos transversais e ecológicos, coorte e caso-controle, revisão integrativa e revisão de escopo. Com esse mapa, cada docente sabe que desenho de pesquisa a turma vai trabalhar em cada momento, e os artigos escolhidos para MCM e SOI acompanham essa progressão.
+
+#### Registro do alinhamento
+
+::: {.acao-figura}
+![Alinhamento do eixo SOI na sala 4](../fotos/2026-12-sdd-2027-1-quarto-dia-04.jpg){fig-alt="Docentes reunidos em torno das mesas da sala 4 acompanham a projeção com os tipos de estudo previstos para o 2º e o 3º período no eixo SOI"}
+:::
+
 ### Mentoria ENAMED
 
 O NAPED, os mentores e o ponto focal do ENAMED, com a Coordenação Acadêmica, refletiram sobre a jornada da mentoria em 2026 e compartilharam ideias para **engajar mais os estudantes em 2027**. O encontro dá continuidade ao [Projeto ENAMED](../projetos/projeto-enamed.qmd).
@@ -84,4 +92,4 @@ No mesmo horário, a especialista Catarina conduziu com os docentes de HAM uma a
 ![Programação do quarto dia da SDD 2027.1](../fotos/2026-12-sdd-2027-1-quarto-dia.png){fig-alt="Card roxo e rosa da SDD 2027.1 com a programação de quarta-feira, 9 de dezembro, na sala 4: horários, atividades, responsáveis e público de cada encontro"}
 :::
 
-O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos são da simulação de feedback da autoavaliação, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
+O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos registram a simulação de feedback da autoavaliação e o alinhamento do eixo SOI, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
