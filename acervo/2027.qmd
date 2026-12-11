@@ -12,7 +12,7 @@ description: "Ações do NAPED Afya Ipatinga em 2027, divididas em 2027.1 e 2027
 <div class="action-grid"><article class="action-card">
   <a class="card-image" href="../acoes/2026-12-sdd-2027-1-quarto-dia.html"><img src="../fotos/2026-12-sdd-2027-1-quarto-dia.png" alt="Card da programação da SDD 2027.1 de quarta-feira, 9 de dezembro, na sala 4" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">09/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Desenvolvimento Docente</span><span class="tag">Avaliação Institucional</span>
-  <h3><a href="../acoes/2026-12-sdd-2027-1-quarto-dia.html">Quarto dia da SDD 2027.1 — autoavaliação, SOI e Mentoria ENAMED</a></h3><p>O dia 9 de dezembro reuniu autoavaliação, seleção de artigos e alinhamento do eixo SOI, Mentoria ENAMED, Clínicas Integradas e prática de HAM com simulação.</p></div>
+  <h3><a href="../acoes/2026-12-sdd-2027-1-quarto-dia.html">Quarto dia da SDD 2027.1 — autoavaliação, SOI e Mentoria ENAMED</a></h3><p>Simulação da autoavaliação docente na plataforma Mereo, com feedback e avaliação 360°, artigos científicos entre MCM e SOI, alinhamento do eixo SOI, Mentoria ENAMED, Clínicas Integradas e HAM com simulação.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-12-sdd-2027-1-segundo-dia.html"><img src="../fotos/2026-12-sdd-2027-1-segundo-dia.png" alt="Equipe do NAPED e docentes reunidos diante do painel de boas-vindas no segundo dia da SDD 2027.1" loading="lazy"></a>

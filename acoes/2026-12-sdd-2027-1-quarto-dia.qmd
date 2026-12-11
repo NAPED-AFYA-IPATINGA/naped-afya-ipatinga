@@ -1,6 +1,6 @@
 ---
 title: "Quarto dia da SDD 2027.1 — autoavaliação, SOI e Mentoria ENAMED"
-description: "O dia 9 de dezembro reuniu autoavaliação, seleção de artigos e alinhamento do eixo SOI, Mentoria ENAMED, Clínicas Integradas e prática de HAM com simulação."
+description: "Simulação da autoavaliação docente na plataforma Mereo, com feedback e avaliação 360°, artigos científicos entre MCM e SOI, alinhamento do eixo SOI, Mentoria ENAMED, Clínicas Integradas e HAM com simulação."
 date: 2026-12-09
 semestre: "2027.1"
 toc: true
@@ -34,36 +34,54 @@ Em **9 de dezembro de 2026**, quarta-feira, a **Semana de Desenvolvimento Docent
 
 As seis atividades somam **6h**. Como **30 minutos** ocorreram em paralelo (das 18h30 às 19h), o indicador do portfólio registra **5h30** para o dia. O *coffee break* oferecido pelo NAPED, das 14h30 às 15h, não entra na carga horária.
 
-## Atividades do dia
+## Oficinas do dia
 
-### Autoavaliação
+### Autoavaliação docente: simulação de feedback, avaliação 360° e Mereo
 
-Gabriela Barros e Jaqueline Melo abriram a tarde com a autoavaliação, voltada a todos os docentes. O momento convida cada professor a olhar para a própria prática e para os resultados do semestre antes de planejar o próximo, ligando a avaliação institucional às decisões de ensino.
+Gabriela Barros e Jaqueline Melo abriram a tarde com uma **simulação da autoavaliação dos professores**. Em vez de apenas apresentar o processo, a oficina encenou uma conversa de devolutiva: uma docente e a avaliadora sentaram-se frente a frente, com o notebook e as anotações sobre a mesa, enquanto os demais professores acompanhavam a cena e observavam como a conversa era conduzida.
 
-### Seleção de artigos para SOI 2 e 3 e MCM 2 e 3
+A simulação percorreu três pontos:
 
-Os especialistas trabalharam com os docentes de SOI 2 e 3 e de MCM 2 e 3 na escolha dos artigos que vão apoiar os trabalhos desses componentes. Definir as leituras em conjunto ajuda a alinhar a complexidade dos textos ao período da turma e a garantir que os dois eixos conversem.
+- **Parâmetros da autoavaliação** — os critérios que o professor usa para olhar a própria prática e que servem de base para a conversa com a coordenação;
+- **Plataforma Mereo** — onde a autoavaliação é registrada, com a demonstração de como o docente preenche e acompanha o processo;
+- **Avaliação 360°** — como a visão do próprio professor se soma às percepções da coordenação, do NAPED e de outros atores, formando uma devolutiva mais completa.
 
-### Alinhamento do eixo SOI
+Coordenação e NAPED conduziram juntos a discussão, mostrando que o feedback faz parte do acompanhamento do docente ao longo do semestre, e não de um momento isolado de cobrança.
 
-Em seguida, os docentes de SOI fizeram o alinhamento do eixo em todas as suas metodologias, com a condução dos especialistas. O objetivo é que as diferentes atividades do eixo sigam critérios comuns e mantenham a mesma lógica ao longo dos períodos.
+#### Registros da simulação
+
+::: {.action-evidence-grid}
+![Docentes acompanham a simulação de feedback na sala 4](../fotos/2026-12-sdd-2027-1-quarto-dia-01.jpg){fig-alt="Professores sentados às mesas da sala 4, com notebooks e cadernos, observam ao fundo duas profissionais simulando uma conversa de feedback"}
+
+![Simulação da conversa de feedback da autoavaliação](../fotos/2026-12-sdd-2027-1-quarto-dia-02.jpg){fig-alt="Duas profissionais sentadas frente a frente diante de uma mesa com notebook e caderno encenam a devolutiva da autoavaliação docente"}
+
+![Outro ângulo da simulação, com a lista de presença sobre a mesa](../fotos/2026-12-sdd-2027-1-quarto-dia-03.jpg){fig-alt="Vista da sala 4 com docentes acompanhando a simulação de feedback; em primeiro plano, a prancheta com a lista de presença da oficina"}
+:::
+
+### Artigos científicos entre MCM e SOI
+
+Os especialistas trabalharam com os docentes de SOI 2 e 3 e de MCM 2 e 3 a seleção de artigos para os trabalhos desses componentes. A oficina explorou como os dois eixos podem usar o mesmo artigo científico em parceria: em MCM, a leitura apoia a compreensão do método; em SOI, o mesmo texto ajuda a discutir o conteúdo do período. Assim, o estudante vê a pesquisa e o conteúdo clínico como partes do mesmo percurso.
+
+### Alinhamento do eixo SOI — do 2º ao 4º período
+
+Em seguida, os docentes de SOI do **2º ao 4º período** alinharam o eixo em todas as suas metodologias, com a condução dos especialistas. O objetivo é que as atividades sigam critérios comuns e mantenham uma progressão clara de um período para o outro.
 
 ### Mentoria ENAMED
 
-O NAPED, a Focal ENAMED e a Coordenação Acadêmica reuniram os mentores da Mentoria ENAMED para organizar o acompanhamento dos estudantes. O encontro dá continuidade ao trabalho do [Projeto ENAMED](../projetos/projeto-enamed.qmd), que acompanha a preparação dos estudantes para o exame ao longo do ano.
+O NAPED, os mentores e o ponto focal do ENAMED, com a Coordenação Acadêmica, refletiram sobre a jornada da mentoria em 2026 e compartilharam ideias para **engajar mais os estudantes em 2027**. O encontro dá continuidade ao [Projeto ENAMED](../projetos/projeto-enamed.qmd).
 
 ### Clínicas Integradas, Afya Intelligence e Memorial
 
-Especialistas e NAPED alinharam com os docentes de Clínicas Integradas o uso do Afya Intelligence e a organização do Memorial Acadêmico, retomando as orientações apresentadas nos dias anteriores da SDD para o contexto desse eixo.
+Especialistas e NAPED alinharam com os docentes de Clínicas Integradas o uso do Afya Intelligence e a organização do Memorial Acadêmico, retomando para esse eixo as orientações apresentadas nos dias anteriores da SDD.
 
 ### HAM, simulação e Método GAS
 
 No mesmo horário, a especialista Catarina conduziu com os docentes de HAM uma atividade que integrou simulação e o Método GAS no contexto do ambulatório, aproximando o treino de habilidades do atendimento que os estudantes vão encontrar na prática.
 
-## Registro do dia
+## Programação do dia
 
 ::: {.acao-figura}
 ![Programação do quarto dia da SDD 2027.1](../fotos/2026-12-sdd-2027-1-quarto-dia.png){fig-alt="Card roxo e rosa da SDD 2027.1 com a programação de quarta-feira, 9 de dezembro, na sala 4: horários, atividades, responsáveis e público de cada encontro"}
 :::
 
-O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
+O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos são da simulação de feedback da autoavaliação, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
