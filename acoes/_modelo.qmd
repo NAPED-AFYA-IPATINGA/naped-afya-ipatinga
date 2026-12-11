@@ -2,6 +2,7 @@
 title: "TÍTULO DA AÇÃO — SUBSTITUIR"
 description: "Resumo curto da ação — substituir"
 date: 2026-01-01
+# semestre: "2027.1"  # opcional: use só quando a ação pertence a outro semestre (ex.: SDD 2027.1 em dez/2026)
 categories: ["Eixo a definir"]
 status: "rascunho"
 image: ""

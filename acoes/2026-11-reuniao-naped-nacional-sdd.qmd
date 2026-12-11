@@ -2,6 +2,7 @@
 title: "Reunião do NAPED Nacional para alinhamento da SDD"
 description: "Encontro institucional para alinhar o planejamento e as orientações da Semana de Desenvolvimento Docente."
 date: 2026-11-01
+semestre: "2027.1"
 date-label: "Registro institucional"
 date-format: "MMMM YYYY"
 categories: ["Desenvolvimento Docente", "Gestão Pedagógica", "Articulação Institucional"]

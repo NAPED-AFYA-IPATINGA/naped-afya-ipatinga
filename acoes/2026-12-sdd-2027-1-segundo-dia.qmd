@@ -2,6 +2,7 @@
 title: "Segundo dia da SDD 2027.1 — práticas e integração curricular"
 description: "O segundo dia da SDD reuniu alinhamento curricular, simulação com SonoSim, Memorial Acadêmico, avaliação institucional e formação em projetos de extensão."
 date: 2026-12-07
+semestre: "2027.1"
 toc: true
 toc-title: "Neste dia"
 categories: ["Planejamento Acadêmico", "Desenvolvimento Docente", "Gestão Pedagógica"]

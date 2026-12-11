@@ -5,6 +5,6 @@ description: "Ações do NAPED Afya Ipatinga no segundo semestre de 2027 (julho 
 
 <div class="page-kicker">Acervo · 2027 · Segundo semestre</div>
 
-Ações realizadas de **julho a dezembro de 2027**, das mais recentes para as mais antigas. Cada ação entra no semestre pela data em que aconteceu.
+Ações realizadas de **julho a dezembro de 2027**, das mais recentes para as mais antigas. Cada ação entra no semestre pela data em que aconteceu; as ações de preparação de um semestre, como a SDD, entram no semestre a que se referem.
 
 <div class="empty-state">Ainda não há ações registradas neste semestre.</div>

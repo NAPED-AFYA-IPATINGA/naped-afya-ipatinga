@@ -5,11 +5,25 @@ description: "Ações do NAPED Afya Ipatinga em 2027, divididas em 2027.1 e 2027
 
 <div class="page-kicker">Acervo · 2027</div>
 
-<ul class="month-list"><li><a href="2027-1.html"><strong>2027.1 · Primeiro semestre</strong><span>0 ações</span><b>Ver ações →</b></a></li><li><a href="2027-2.html"><strong>2027.2 · Segundo semestre</strong><span>0 ações</span><b>Ver ações →</b></a></li></ul>
+<ul class="month-list"><li><a href="2027-1.html"><strong>2027.1 · Primeiro semestre</strong><span>3 ações</span><b>Ver ações →</b></a></li><li><a href="2027-2.html"><strong>2027.2 · Segundo semestre</strong><span>0 ações</span><b>Ver ações →</b></a></li></ul>
 
 <h2 id="s2027-1">2027.1 · Primeiro semestre</h2>
-<p class="filter-note">Janeiro a junho de 2027 · 0 ações</p>
-<div class="empty-state">Ainda não há ações registradas neste semestre.</div>
+<p class="filter-note">Janeiro a junho de 2027 · 3 ações</p>
+<div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-sdd-2027-1-segundo-dia.html"><img src="../fotos/2026-12-sdd-2027-1-segundo-dia.png" alt="Equipe do NAPED e docentes reunidos diante do painel de boas-vindas no segundo dia da SDD 2027.1" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">07/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-12-sdd-2027-1-segundo-dia.html">Segundo dia da SDD 2027.1 — práticas e integração curricular</a></h3><p>O segundo dia da SDD reuniu alinhamento curricular, simulação com SonoSim, Memorial Acadêmico, avaliação institucional e formação em projetos de extensão.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html"><img src="../fotos/2026-12-sdd-2027-1-dia-1.jpg" alt="Docentes reunidos na Afya Ipatinga em card de agradecimento pela abertura da SDD 2027.1" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">05/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Articulação Institucional</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html">Primeiro dia da SDD 2027.1 — alinhamento docente</a></h3><p>Abertura da Semana de Desenvolvimento Docente com formação sobre a matriz AI First, o ENAMED, rubricas no Canvas e Afya Intelligence.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-11-reuniao-naped-nacional-sdd.html"><img src="../fotos/2026-11-reuniao-naped-nacional-sdd-01.png" alt="Participantes de reunião on-line do NAPED Nacional para alinhamento da Semana de Desenvolvimento Docente" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">Registro institucional</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span><span class="tag">Articulação Institucional</span>
+  <h3><a href="../acoes/2026-11-reuniao-naped-nacional-sdd.html">Reunião do NAPED Nacional para alinhamento da SDD</a></h3><p>Encontro institucional para alinhar o planejamento e as orientações da Semana de Desenvolvimento Docente.</p></div>
+</article></div>
 <h2 id="s2027-2">2027.2 · Segundo semestre</h2>
 <p class="filter-note">Julho a dezembro de 2027 · 0 ações</p>
 <div class="empty-state">Ainda não há ações registradas neste semestre.</div>

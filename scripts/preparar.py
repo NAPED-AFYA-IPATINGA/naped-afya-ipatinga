@@ -186,20 +186,28 @@ ACERVO = ROOT / "acervo"
 SEMESTRES = {1: ("Primeiro semestre", "janeiro a junho"), 2: ("Segundo semestre", "julho a dezembro")}
 
 
-def semestre(record: dict) -> int:
-    return 1 if record["when"].month <= 6 else 2
+def periodo(record: dict) -> tuple[int, int]:
+    """Ano e semestre do acervo. Pela data, salvo quando a ação traz `semestre: "AAAA.S"`
+    (ex.: a SDD 2027.1, realizada em dezembro de 2026, entra em 2027.1)."""
+    manual = str(record.get("semestre") or "").strip()
+    if manual:
+        m = re.fullmatch(r"(\d{4})\.([12])", manual)
+        if not m:
+            fail(f"{record['source'].relative_to(ROOT)} tem semestre inválido: {manual} (use AAAA.1 ou AAAA.2).")
+        return int(m.group(1)), int(m.group(2))
+    return record["when"].year, 1 if record["when"].month <= 6 else 2
 
 
 def make_acervo(records: list[dict]) -> None:
     """Organiza o acervo por ano (guia) e semestre (subdivisão), a partir da data de cada ação."""
     ACERVO.mkdir(exist_ok=True)
-    years = list(range(2026, max(2027, max(r["when"].year for r in records)) + 1))
+    years = list(range(2026, max(2027, max(periodo(r)[0] for r in records)) + 1))
     year_items = []
     for year in years:
-        in_year = [r for r in records if r["when"].year == year]
+        in_year = [r for r in records if periodo(r)[0] == year]
         sections, sem_items = [], []
         for sem in (1, 2):
-            subset = [r for r in in_year if semestre(r) == sem]
+            subset = [r for r in in_year if periodo(r)[1] == sem]
             name, span = SEMESTRES[sem]
             code = f"{year}.{sem}"
             grid = ('<div class="action-grid">' + "\n".join(action_card(r, ACERVO) for r in subset) + "</div>") if subset else '<div class="empty-state">Ainda não há ações registradas neste semestre.</div>'
@@ -211,7 +219,7 @@ description: "Ações do NAPED Afya Ipatinga no {name.lower()} de {year} ({span}
 
 <div class="page-kicker">Acervo · {year} · {name}</div>
 
-Ações realizadas de **{span} de {year}**, das mais recentes para as mais antigas. Cada ação entra no semestre pela data em que aconteceu.
+Ações realizadas de **{span} de {year}**, das mais recentes para as mais antigas. Cada ação entra no semestre pela data em que aconteceu; as ações de preparação de um semestre, como a SDD, entram no semestre a que se referem.
 
 {grid}
 ''', encoding="utf-8")
@@ -257,7 +265,7 @@ def main() -> None:
     evidence = f'<article class="evidence-card"><span>Lista de presença · 01/07/2026</span><h2>{escape(sdd["title"])}</h2><p>Registro de participação da programação da Semana de Desenvolvimento Docente realizada em 01/07/2026.</p><a href="{sdd["url"]}">Abrir ação →</a></article>'
     write("comprovacoes.md", '<div class="evidence-grid">' + evidence + "</div>")
     for semester, filename in ((1, "2026-1.md"), (2, "2026-2.md")):
-        subset = [r for r in records if r["when"].year == 2026 and (r["when"].month <= 6) == (semester == 1)]
+        subset = [r for r in records if periodo(r) == (2026, semester)]
         sm = metrics(subset)
         write(filename, metric_grid(sm) + '<div class="action-grid">' + "\n".join(action_card(r, ROOT / "em-numeros") for r in subset) + "</div>")
     make_month_pages(records)

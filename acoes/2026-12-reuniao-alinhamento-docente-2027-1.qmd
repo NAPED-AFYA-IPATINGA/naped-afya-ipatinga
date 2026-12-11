@@ -2,6 +2,7 @@
 title: "Primeiro dia da SDD 2027.1 — alinhamento docente"
 description: "Abertura da Semana de Desenvolvimento Docente com formação sobre a matriz AI First, o ENAMED, rubricas no Canvas e Afya Intelligence."
 date: 2026-12-05
+semestre: "2027.1"
 categories: ["Planejamento Acadêmico", "Articulação Institucional", "Desenvolvimento Docente"]
 status: "publicado"
 image: "fotos/2026-12-sdd-2027-1-dia-1.jpg"
