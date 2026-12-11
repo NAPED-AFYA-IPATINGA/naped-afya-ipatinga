@@ -1,0 +1,69 @@
+---
+title: "Quarto dia da SDD 2027.1 — autoavaliação, SOI e Mentoria ENAMED"
+description: "O dia 9 de dezembro reuniu autoavaliação, seleção de artigos e alinhamento do eixo SOI, Mentoria ENAMED, Clínicas Integradas e prática de HAM com simulação."
+date: 2026-12-09
+semestre: "2027.1"
+toc: true
+toc-title: "Neste dia"
+categories: ["Planejamento Acadêmico", "Desenvolvimento Docente", "Avaliação Institucional"]
+status: "publicado"
+image: "fotos/2026-12-sdd-2027-1-quarto-dia.png"
+image-alt: "Card da programação da SDD 2027.1 de quarta-feira, 9 de dezembro, na sala 4"
+participantes: null
+horas: null
+minutos-capacitacao: 330
+publico: "Docentes de Medicina, mentores do ENAMED e docentes de SOI, MCM, Clínicas Integradas e HAM"
+cursos: ["Medicina"]
+local: "Sala 4 · Afya Ipatinga"
+projeto: "Planejamento acadêmico"
+ordem: null
+---
+
+Em **9 de dezembro de 2026**, quarta-feira, a **Semana de Desenvolvimento Docente (SDD) 2027.1** seguiu na **sala 4** da Afya Ipatinga, dentro do tema *Inteligências que transformam: o artificial e o humano na inovação curricular*. A programação da tarde começou pela autoavaliação institucional e passou pelos eixos SOI, MCM, Clínicas Integradas e HAM, com um encontro dedicado aos mentores do ENAMED.
+
+## Programação e carga horária
+
+| Atividade | Horário | Responsável | Público |
+|---|---|---|---|
+| Autoavaliação | 13h30–14h30 | Gabriela Barros e Jaqueline Melo | Docentes |
+| Seleção de artigos para o trabalho de SOI 2 e 3 e MCM 2 e 3 | 15h–16h | Especialistas | Docentes de SOI 2 e 3 e MCM 2 e 3 |
+| Alinhamento do eixo SOI (todas as metodologias) | 16h–17h | Especialistas | Docentes de SOI |
+| Mentoria ENAMED | 17h–18h | NAPED, Focal ENAMED e Coordenação Acadêmica | Mentores |
+| Alinhamento de Clínicas Integradas, Afya Intelligence e organização do Memorial | 18h30–19h | Especialistas e NAPED | Docentes de Clínicas Integradas |
+| HAM + Simulação + Método GAS (Ambulatório) | 18h30–20h | Especialista Catarina | Docentes de HAM |
+
+As seis atividades somam **6h**. Como **30 minutos** ocorreram em paralelo (das 18h30 às 19h), o indicador do portfólio registra **5h30** para o dia. O *coffee break* oferecido pelo NAPED, das 14h30 às 15h, não entra na carga horária.
+
+## Atividades do dia
+
+### Autoavaliação
+
+Gabriela Barros e Jaqueline Melo abriram a tarde com a autoavaliação, voltada a todos os docentes. O momento convida cada professor a olhar para a própria prática e para os resultados do semestre antes de planejar o próximo, ligando a avaliação institucional às decisões de ensino.
+
+### Seleção de artigos para SOI 2 e 3 e MCM 2 e 3
+
+Os especialistas trabalharam com os docentes de SOI 2 e 3 e de MCM 2 e 3 na escolha dos artigos que vão apoiar os trabalhos desses componentes. Definir as leituras em conjunto ajuda a alinhar a complexidade dos textos ao período da turma e a garantir que os dois eixos conversem.
+
+### Alinhamento do eixo SOI
+
+Em seguida, os docentes de SOI fizeram o alinhamento do eixo em todas as suas metodologias, com a condução dos especialistas. O objetivo é que as diferentes atividades do eixo sigam critérios comuns e mantenham a mesma lógica ao longo dos períodos.
+
+### Mentoria ENAMED
+
+O NAPED, a Focal ENAMED e a Coordenação Acadêmica reuniram os mentores da Mentoria ENAMED para organizar o acompanhamento dos estudantes. O encontro dá continuidade ao trabalho do [Projeto ENAMED](../projetos/projeto-enamed.qmd), que acompanha a preparação dos estudantes para o exame ao longo do ano.
+
+### Clínicas Integradas, Afya Intelligence e Memorial
+
+Especialistas e NAPED alinharam com os docentes de Clínicas Integradas o uso do Afya Intelligence e a organização do Memorial Acadêmico, retomando as orientações apresentadas nos dias anteriores da SDD para o contexto desse eixo.
+
+### HAM, simulação e Método GAS
+
+No mesmo horário, a especialista Catarina conduziu com os docentes de HAM uma atividade que integrou simulação e o Método GAS no contexto do ambulatório, aproximando o treino de habilidades do atendimento que os estudantes vão encontrar na prática.
+
+## Registro do dia
+
+::: {.acao-figura}
+![Programação do quarto dia da SDD 2027.1](../fotos/2026-12-sdd-2027-1-quarto-dia.png){fig-alt="Card roxo e rosa da SDD 2027.1 com a programação de quarta-feira, 9 de dezembro, na sala 4: horários, atividades, responsáveis e público de cada encontro"}
+:::
+
+O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
