@@ -1,0 +1,15 @@
+---
+title: "Acervo 2027"
+description: "Ações do NAPED Afya Ipatinga em 2027, divididas em 2027.1 e 2027.2."
+---
+
+<div class="page-kicker">Acervo · 2027</div>
+
+<ul class="month-list"><li><a href="2027-1.html"><strong>2027.1 · Primeiro semestre</strong><span>0 ações</span><b>Ver ações →</b></a></li><li><a href="2027-2.html"><strong>2027.2 · Segundo semestre</strong><span>0 ações</span><b>Ver ações →</b></a></li></ul>
+
+<h2 id="s2027-1">2027.1 · Primeiro semestre</h2>
+<p class="filter-note">Janeiro a junho de 2027 · 0 ações</p>
+<div class="empty-state">Ainda não há ações registradas neste semestre.</div>
+<h2 id="s2027-2">2027.2 · Segundo semestre</h2>
+<p class="filter-note">Julho a dezembro de 2027 · 0 ações</p>
+<div class="empty-state">Ainda não há ações registradas neste semestre.</div>

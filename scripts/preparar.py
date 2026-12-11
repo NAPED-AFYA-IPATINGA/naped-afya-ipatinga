@@ -182,6 +182,57 @@ def make_project_action_lists(records: list[dict], projects: list[dict]) -> None
         write(f'projeto-{project["source"].stem}.md', content)
 
 
+ACERVO = ROOT / "acervo"
+SEMESTRES = {1: ("Primeiro semestre", "janeiro a junho"), 2: ("Segundo semestre", "julho a dezembro")}
+
+
+def semestre(record: dict) -> int:
+    return 1 if record["when"].month <= 6 else 2
+
+
+def make_acervo(records: list[dict]) -> None:
+    """Organiza o acervo por ano (guia) e semestre (subdivisão), a partir da data de cada ação."""
+    ACERVO.mkdir(exist_ok=True)
+    years = list(range(2026, max(2027, max(r["when"].year for r in records)) + 1))
+    year_items = []
+    for year in years:
+        in_year = [r for r in records if r["when"].year == year]
+        sections, sem_items = [], []
+        for sem in (1, 2):
+            subset = [r for r in in_year if semestre(r) == sem]
+            name, span = SEMESTRES[sem]
+            code = f"{year}.{sem}"
+            grid = ('<div class="action-grid">' + "\n".join(action_card(r, ACERVO) for r in subset) + "</div>") if subset else '<div class="empty-state">Ainda não há ações registradas neste semestre.</div>'
+            count = f"{len(subset)} ações" if len(subset) != 1 else "1 ação"
+            (ACERVO / f"{year}-{sem}.qmd").write_text(f'''---
+title: "Acervo · {code}"
+description: "Ações do NAPED Afya Ipatinga no {name.lower()} de {year} ({span})."
+---
+
+<div class="page-kicker">Acervo · {year} · {name}</div>
+
+Ações realizadas de **{span} de {year}**, das mais recentes para as mais antigas. Cada ação entra no semestre pela data em que aconteceu.
+
+{grid}
+''', encoding="utf-8")
+            sem_items.append(f'<li><a href="{year}-{sem}.html"><strong>{code} · {name}</strong><span>{count}</span><b>Ver ações →</b></a></li>')
+            sections.append(f'<h2 id="s{year}-{sem}">{code} · {name}</h2>\n<p class="filter-note">{span.capitalize()} de {year} · {count}</p>\n{grid}')
+        (ACERVO / f"{year}.qmd").write_text(f'''---
+title: "Acervo {year}"
+description: "Ações do NAPED Afya Ipatinga em {year}, divididas em {year}.1 e {year}.2."
+---
+
+<div class="page-kicker">Acervo · {year}</div>
+
+<ul class="month-list">{"".join(sem_items)}</ul>
+
+{chr(10).join(sections)}
+''', encoding="utf-8")
+        total = f"{len(in_year)} ações" if len(in_year) != 1 else "1 ação"
+        year_items.append(f'<li><a href="acervo/{year}.html"><strong>{year} · {year}.1 e {year}.2</strong><span>{total}</span><b>Abrir ano →</b></a></li>')
+    write("acervo.md", '<ul class="month-list">' + "".join(year_items) + "</ul>")
+
+
 def main() -> None:
     records = action_records()
     projects = project_records()
@@ -206,10 +257,11 @@ def main() -> None:
     evidence = f'<article class="evidence-card"><span>Lista de presença · 01/07/2026</span><h2>{escape(sdd["title"])}</h2><p>Registro de participação da programação da Semana de Desenvolvimento Docente realizada em 01/07/2026.</p><a href="{sdd["url"]}">Abrir ação →</a></article>'
     write("comprovacoes.md", '<div class="evidence-grid">' + evidence + "</div>")
     for semester, filename in ((1, "2026-1.md"), (2, "2026-2.md")):
-        subset = [r for r in records if (r["when"].month <= 6) == (semester == 1)]
+        subset = [r for r in records if r["when"].year == 2026 and (r["when"].month <= 6) == (semester == 1)]
         sm = metrics(subset)
         write(filename, metric_grid(sm) + '<div class="action-grid">' + "\n".join(action_card(r, ROOT / "em-numeros") for r in subset) + "</div>")
     make_month_pages(records)
+    make_acervo(records)
     make_project_action_lists(records, projects)
     print(f"Gerados {len(records)} registros, {len(projects)} projetos e {len(by_month)} páginas mensais.")
 

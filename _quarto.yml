@@ -8,6 +8,7 @@ project:
     - "ligas/*.qmd"
     - "projetos/*.qmd"
     - "em-numeros/*.qmd"
+    - "acervo/*.qmd"
     - "!acoes/_modelo.qmd"
     - "!projetos/_modelo.qmd"
   resources:
@@ -30,8 +31,24 @@ website:
     left:
       - href: index.qmd
         text: Início
-      - href: acoes.qmd
-        text: Ações
+      - text: Acervo
+        menu:
+          - href: acoes.qmd
+            text: Todas as ações
+          - text: "---"
+          - href: acervo/2026.qmd
+            text: "2026"
+          - href: acervo/2026-1.qmd
+            text: "↳ 2026.1 · jan–jun"
+          - href: acervo/2026-2.qmd
+            text: "↳ 2026.2 · jul–dez"
+          - text: "---"
+          - href: acervo/2027.qmd
+            text: "2027"
+          - href: acervo/2027-1.qmd
+            text: "↳ 2027.1 · jan–jun"
+          - href: acervo/2027-2.qmd
+            text: "↳ 2027.2 · jul–dez"
       - text: Projetos
         menu:
           - href: projetos.qmd

@@ -1,9 +1,15 @@
 ---
 title: "Ações"
-description: "Acervo de ações do NAPED Afya Ipatinga em 2026."
+description: "Acervo de ações do NAPED Afya Ipatinga, organizado por ano e semestre."
 ---
 
-<div class="page-kicker">Acervo · 2026</div>
+<div class="page-kicker">Acervo</div>
+
+## Por ano e semestre
+
+{{< include generated/acervo.md >}}
+
+## Todas as ações
 
 {{< include generated/acoes.md >}}
 

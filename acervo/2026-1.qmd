@@ -1,0 +1,14 @@
+---
+title: "Acervo · 2026.1"
+description: "Ações do NAPED Afya Ipatinga no primeiro semestre de 2026 (janeiro a junho)."
+---
+
+<div class="page-kicker">Acervo · 2026 · Primeiro semestre</div>
+
+Ações realizadas de **janeiro a junho de 2026**, das mais recentes para as mais antigas. Cada ação entra no semestre pela data em que aconteceu.
+
+<div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-projeto-move-metodologias-ativas.html"><img src="../fotos/2026-05-projeto-move-metodologias-ativas-02.png" alt="Participantes reunidos em encontro do Projeto MOVE na Afya Ipatinga" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">30/05/2026</div><span class="tag">Formação Docente</span><span class="tag">Metodologias Ativas</span><span class="tag">Tecnologias Educacionais</span>
+  <h3><a href="../acoes/2026-05-projeto-move-metodologias-ativas.html">Projeto MOVE — Oficinas de metodologias ativas</a></h3><p>Encontro do Projeto MOVE com oficinas sobre NotebookLM e aprendizagem em pequenos grupos, promovido pela equipe NAPED.</p></div>
+</article></div>
