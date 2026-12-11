@@ -31,7 +31,7 @@ Profissionais da área da saúde que atuam ou atuarão como preceptores, supervi
 
 ## Ações do Projeto Preceptoria
 
-Esta ramificação reúne as ações do portfólio vinculadas ao Projeto Preceptoria.
+Esta ramificação reúne as ações do portfólio vinculadas ao Projeto Preceptoria. Em 2026, o percurso incluiu a formação por módulos, o acompanhamento da Pós-Graduação em Preceptoria, o alinhamento com os supervisores do internato e, em 10 de dezembro, a [cerimônia de conclusão da Pós-Graduação em Preceptoria](../acoes/2026-12-cerimonia-conclusao-preceptoria.qmd), no auditório da Afya Ipatinga.
 
 {{< include ../generated/projeto-projeto-preceptoria.md >}}
 

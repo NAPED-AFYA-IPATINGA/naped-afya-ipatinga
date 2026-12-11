@@ -1,6 +1,6 @@
 ---
 title: "Cerimônia de conclusão da Pós-Graduação em Preceptoria"
-description: "Convite aos preceptores para a cerimônia de conclusão da pós-graduação, prevista para 10 de dezembro de 2026."
+description: "Cerimônia de conclusão da Pós-Graduação em Preceptoria, realizada em 10 de dezembro de 2026 no auditório da Afya Ipatinga, com entrega de certificados aos concluintes."
 date: 2026-12-10
 categories: ["Formação de Preceptores", "Valorização Profissional", "Comunicação Institucional"]
 status: "publicado"
@@ -10,7 +10,7 @@ participantes: null
 horas: null
 publico: "Preceptores e familiares"
 cursos: ["Medicina"]
-local: ""
+local: "Auditório da Afya Ipatinga"
 projeto: "Projeto Preceptoria"
 ordem: 44
 ---
@@ -25,14 +25,18 @@ Celebrar a conclusão da **Pós-Graduação em Preceptoria** e reconhecer o perc
 
 ## Desenvolvimento
 
-A cerimônia está prevista para **10 de dezembro de 2026**, às **18h30**. O convite é dirigido aos preceptores e estende a participação às suas famílias, valorizando a conquista e o apoio recebido ao longo da formação.
+A cerimônia foi realizada em **10 de dezembro de 2026**, às **18h30**, no **auditório da Afya Ipatinga**. Os preceptores concluintes foram chamados ao palco para receber o certificado da Pós-Graduação em Preceptoria, em um momento aberto também às famílias, que acompanharam a conquista e o apoio dado ao longo da formação.
 
-Após a cerimônia, haverá um *coffee break*. O local não foi incluído neste registro porque não consta no material recebido.
+Ao final, a turma se reuniu para a foto oficial diante do painel da Afya Faculdade de Ciências Médicas, e a programação previa, em seguida, um *coffee break*.
 
 ## Resultados e encaminhamentos
 
-Por se tratar de uma ação futura, o registro documenta a etapa de mobilização e convite. A cerimônia representará o encerramento do percurso formativo e um momento de reconhecimento institucional aos concluintes.
+A cerimônia encerrou o percurso formativo da turma e reconheceu publicamente os preceptores que concluíram a pós-graduação. O registro fortalece o Projeto Preceptoria como estratégia de qualificação de quem acompanha os estudantes nos cenários de prática.
 
-## Evidência
+## Evidências
 
-O card institucional registra a data, o horário, o público convidado e a programação prevista para a celebração.
+::: {.acao-figura}
+![Concluinte recebe o certificado no palco do auditório](../fotos/2026-12-cerimonia-conclusao-preceptoria-02.jpg){fig-alt="Preceptora concluinte segura o certificado no palco do auditório da Afya Ipatinga, ao lado de representantes da instituição, diante do painel da Faculdade de Ciências Médicas"}
+:::
+
+O convite institucional, as fotos da entrega dos certificados e a lista de presença enviadas ao grupo de evidências do NAPED documentam a realização da cerimônia.
