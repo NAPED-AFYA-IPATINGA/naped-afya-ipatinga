@@ -62,6 +62,31 @@ Coordenação e NAPED conduziram juntos a discussão, mostrando que o feedback f
 
 Os especialistas trabalharam com os docentes de SOI 2 e 3 e de MCM 2 e 3 a seleção de artigos para os trabalhos desses componentes. A oficina explorou como os dois eixos podem usar o mesmo artigo científico em parceria: em MCM, a leitura apoia a compreensão do método; em SOI, o mesmo texto ajuda a discutir o conteúdo do período. Assim, o estudante vê a pesquisa e o conteúdo clínico como partes do mesmo percurso.
 
+A condução ficou com os especialistas e o NAPED: a planilha com as etapas e as orientações para a escolha dos artigos foi projetada e preenchida com o grupo, enquanto os docentes, organizados nas mesas da sala 4, discutiam as sugestões e registravam as decisões nos próprios computadores.
+
+#### Registros da oficina
+
+::: {.action-evidence-grid}
+![Planilha de seleção de artigos projetada para o grupo](../fotos/2026-12-sdd-2027-1-quarto-dia-07.jpg){fig-alt="Docentes de MCM e SOI nas mesas da sala 4 acompanham a planilha de seleção de artigos projetada na parede, com a representante do NAPED ao computador"}
+
+![Orientação aos docentes durante a seleção de artigos](../fotos/2026-12-sdd-2027-1-quarto-dia-08.jpg){fig-alt="Representante do NAPED, em pé, orienta os docentes sentados com notebooks nas mesas da sala 4, com o painel de boas-vindas à SDD ao fundo"}
+
+![Especialista apresenta a proposta de trabalho com artigos](../fotos/2026-12-sdd-2027-1-quarto-dia-09.jpg){fig-alt="Especialista fala ao grupo em pé, ao lado da representante do NAPED, que acompanha com o celular nas mãos"}
+
+![Diálogo entre o NAPED e uma docente durante a oficina](../fotos/2026-12-sdd-2027-1-quarto-dia-06.jpg){fig-alt="Representante do NAPED conversa com uma docente sentada diante do notebook na sala 4"}
+:::
+
+#### Vídeo da oficina
+
+O vídeo de 10 segundos mostra a sala 4 durante a oficina, com os docentes trabalhando nas mesas e o painel de boas-vindas à SDD ao fundo.
+
+```{=html}
+<video controls playsinline preload="metadata" width="720" height="1280" aria-label="Registro em vídeo da oficina de seleção de artigos de MCM e SOI na SDD 2027.1" style="display:block;width:min(100%,22rem);height:auto;background:#23101a;border-radius:1rem">
+  <source src="../fotos/2026-12-sdd-2027-1-mcm-soi-artigos.mp4" type="video/mp4">
+  <a href="../fotos/2026-12-sdd-2027-1-mcm-soi-artigos.mp4">Abrir o vídeo da oficina de seleção de artigos em MP4</a>
+</video>
+```
+
 ### Alinhamento do eixo SOI — do 2º ao 4º período
 
 Em seguida, os docentes de SOI do **2º ao 4º período** alinharam o eixo em todas as suas metodologias, com a condução dos especialistas. O objetivo é que as atividades sigam critérios comuns e mantenham uma progressão clara de um período para o outro.
@@ -106,4 +131,4 @@ No mesmo horário, a especialista Catarina conduziu com os docentes de HAM uma a
 ![Programação do quarto dia da SDD 2027.1](../fotos/2026-12-sdd-2027-1-quarto-dia.png){fig-alt="Card roxo e rosa da SDD 2027.1 com a programação de quarta-feira, 9 de dezembro, na sala 4: horários, atividades, responsáveis e público de cada encontro"}
 :::
 
-O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos registram a simulação de feedback da autoavaliação e o alinhamento dos eixos SOI e Clínicas Integradas, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
+O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos registram a simulação de feedback da autoavaliação, a seleção de artigos de MCM e SOI e o alinhamento dos eixos SOI e Clínicas Integradas, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
