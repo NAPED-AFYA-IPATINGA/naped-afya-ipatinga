@@ -1,6 +1,6 @@
 ---
 title: "Quarto dia da SDD 2027.1 — autoavaliação, SOI e Mentoria ENAMED"
-description: "Simulação da autoavaliação docente na plataforma Mereo, com feedback e avaliação 360°, artigos científicos entre MCM e SOI, alinhamento do eixo SOI, Mentoria ENAMED, Clínicas Integradas e HAM com simulação."
+description: "Simulação da autoavaliação docente na plataforma Mereo, com feedback e avaliação 360°, artigos científicos entre MCM e SOI, alinhamento do eixo SOI, Mentoria ENAMED, saúde digital em Clínicas Integradas e HAM com simulação."
 date: 2026-12-09
 semestre: "2027.1"
 toc: true
@@ -82,6 +82,20 @@ O NAPED, os mentores e o ponto focal do ENAMED, com a Coordenação Acadêmica, 
 
 Especialistas e NAPED alinharam com os docentes de Clínicas Integradas o uso do Afya Intelligence e a organização do Memorial Acadêmico, retomando para esse eixo as orientações apresentadas nos dias anteriores da SDD.
 
+O encontro também tratou da **saúde digital** no eixo, a partir do **modelo trifásico** de atendimento apresentado aos docentes:
+
+1. **Pré-consulta digital** — coleta estruturada de informações, alertas e avaliação do risco inicial;
+2. **Consulta presencial** — exame físico, formulação de hipóteses e definição da conduta;
+3. **Pós-consulta digital** — acompanhamento de exames, evolução, ajustes e adesão ao tratamento.
+
+A apresentação situou o tema no marco que orienta a formação médica: a Resolução CFM nº 2.314/2022, que regulamenta a telemedicina e suas modalidades; a Lei nº 14.510/2022, que autoriza a telessaúde em todo o país; e as Diretrizes Curriculares Nacionais de 2025, que incluem a saúde digital entre as competências do médico. Para Clínicas Integradas, isso significa planejar atividades em que o estudante pratique as três etapas do cuidado, e não só a consulta presencial.
+
+#### Registro do alinhamento
+
+::: {.acao-figura}
+![Saúde digital e modelo trifásico em Clínicas Integradas](../fotos/2026-12-sdd-2027-1-quarto-dia-05.jpg){fig-alt="Projeção do slide Saúde digital – Modelo trifásico, com as etapas de pré-consulta digital, consulta presencial e pós-consulta digital e os marcos de 2022 e 2025, acompanhada por uma docente na sala"}
+:::
+
 ### HAM, simulação e Método GAS
 
 No mesmo horário, a especialista Catarina conduziu com os docentes de HAM uma atividade que integrou simulação e o Método GAS no contexto do ambulatório, aproximando o treino de habilidades do atendimento que os estudantes vão encontrar na prática.
@@ -92,4 +106,4 @@ No mesmo horário, a especialista Catarina conduziu com os docentes de HAM uma a
 ![Programação do quarto dia da SDD 2027.1](../fotos/2026-12-sdd-2027-1-quarto-dia.png){fig-alt="Card roxo e rosa da SDD 2027.1 com a programação de quarta-feira, 9 de dezembro, na sala 4: horários, atividades, responsáveis e público de cada encontro"}
 :::
 
-O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos registram a simulação de feedback da autoavaliação e o alinhamento do eixo SOI, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
+O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos registram a simulação de feedback da autoavaliação e o alinhamento dos eixos SOI e Clínicas Integradas, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
