@@ -11,14 +11,14 @@ description: "Ações do NAPED Afya Ipatinga em agosto de 2026."
   <h3><a href="../acoes/2026-08-test-wiseness-enamed.html">Aula especial Test Wiseness — Projeto ENAMED</a></h3><p>Aula com a Prof.ª Letícia Guimarães sobre estratégias para interpretar enunciados, analisar alternativas e resolver questões de prova.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-circuito-residencia-enamed.html"><img src="../fotos/2026-08-circuito-residencia-enamed.png" alt="Card do Circuito Residência Médica sobre preparação inteligente para ENAMED e residência médica" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-circuito-residencia-enamed.html"><img src="../fotos/2026-08-circuito-residencia-enamed.png" alt="Card do Circuito Residência Médica sobre preparação inteligente para ENAMED e residência médica" style="object-position: center 35%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">31/08/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
   <h3><a href="../acoes/2026-08-circuito-residencia-enamed.html">Circuito Residência Médica — Preparação inteligente para ENAMED e residência</a></h3><p>Encontro especial com Carolina Silveira da Silva sobre preparação estratégica para o ENAMED e a residência médica.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html"><img src="../fotos/hero-workshop-demo.png" alt="Capacitação em Ortopedia para a Atenção Primária" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html"><img src="../fotos/2026-08-capacitacao-ortopedia-capa.png" alt="Arte de capa da Capacitação em Ortopedia na Atenção Primária, 26/08/2026" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">26/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
-  <h3><a href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html">Capacitação em Ortopedia para a Atenção Primária</a></h3><p>Capacitação para médicos da Atenção Primária à Saúde, realizada em parceria com a Prefeitura de Ipatinga.</p></div>
+  <h3><a href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html">Capacitação em Ortopedia para a Atenção Primária</a></h3><p>Em parceria com a Prefeitura de Ipatinga, médicos da Atenção Primária participaram na Afya de uma capacitação em ortopedia voltada às queixas mais comuns das unidades de saúde.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-08-reta-final-residencia-12-periodo.html"><img src="../fotos/2026-08-reta-final-residencia-12-periodo.jpg" alt="Card da programação Reta Final para a Residência do Internato Médico Afya, 12º período" loading="lazy"></a>
@@ -31,9 +31,9 @@ description: "Ações do NAPED Afya Ipatinga em agosto de 2026."
   <h3><a href="../acoes/2026-08-docencia-em-foco-ia-pesquisa.html">Docência em Foco (Agosto) — IA em Pesquisas e Publicações Acadêmicas</a></h3><p>Edição de agosto da série Docência em Foco sobre o uso da Inteligência Artificial em pesquisas e publicações acadêmicas.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-treinamento-cardiotocografia.html"><img src="../fotos/hero-workshop-demo.png" alt="Treinamento em cardiotocografia para a Atenção Primária" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-treinamento-cardiotocografia.html"><img src="../fotos/2026-08-treinamento-cardiotocografia-capa.png" alt="Arte de capa: Treinamento em cardiotocografia para a Atenção Primária" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">20/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
-  <h3><a href="../acoes/2026-08-treinamento-cardiotocografia.html">Treinamento em cardiotocografia para a Atenção Primária</a></h3><p>Treinamento realizado em parceria com a Prefeitura de Ipatinga sobre cardiotocografia para profissionais da Atenção Primária à Saúde.</p></div>
+  <h3><a href="../acoes/2026-08-treinamento-cardiotocografia.html">Treinamento em cardiotocografia para a Atenção Primária</a></h3><p>Em parceria com a Prefeitura de Ipatinga, a Afya recebeu profissionais da Atenção Primária para atualização em cardiotocografia, exame essencial no acompanhamento do pré-natal.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-08-edital-ligas-academicas.html"><img src="../fotos/2026-08-edital-ligas-academicas.jpg" alt="Card do edital de abertura e reativação de Ligas Acadêmicas da Afya Ipatinga" loading="lazy"></a>

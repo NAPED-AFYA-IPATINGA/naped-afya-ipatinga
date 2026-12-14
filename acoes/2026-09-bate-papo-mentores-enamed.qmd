@@ -19,4 +19,8 @@ ordem: null
 
 Em **setembro de 2026**, o NAPED convidou os mentores do Projeto ENAMED para um **bate-papo on-line às 18h30**, com o objetivo de alinhar as novas demandas e os desafios que surgiram ao longo da mentoria.
 
+::: {.acao-figura}
+![Card de convite do NAPED para reunião on-line com os mentores, às 18h30](../fotos/2026-09-bate-papo-mentores-enamed.jpg){fig-alt="Card de convite do NAPED para reunião on-line com os mentores, às 18h30"}
+:::
+
 Ouvir os mentores durante o processo permite ajustar o acompanhamento enquanto ele acontece: compartilhar o que tem funcionado nos grupos, combinar estratégias para os estudantes menos presentes e preparar a reta final antes da prova. O lema do convite resume a proposta: **conectar, alinhar e transformar**.

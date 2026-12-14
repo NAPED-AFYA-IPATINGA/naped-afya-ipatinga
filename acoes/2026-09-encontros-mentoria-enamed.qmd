@@ -19,6 +19,10 @@ ordem: null
 
 Em **setembro de 2026**, os encontros da **Mentoria ENAMED** aconteceram de forma on-line entre cada professor mentor e o seu grupo de estudantes. Os registros mostram mentores e estudantes reunidos por videochamada, no computador e no celular, em conversas sobre a rotina de estudo, os simulados e a reta final de preparação para a prova.
 
+::: {.acao-figura}
+![Mosaico de um encontro on-line da Mentoria ENAMED com mentor e estudantes](../fotos/2026-09-encontros-mentoria-enamed.jpg){fig-alt="Mosaico de um encontro on-line da Mentoria ENAMED com mentor e estudantes"}
+:::
+
 Para acompanhar a adesão, o NAPED organizou um gráfico com o **número de estudantes por encontro em cada grupo de mentoria**, do 1º ao 4º encontro. O acompanhamento permite ver quais grupos mantêm a participação e onde vale reforçar o convite, para que nenhum estudante fique sem apoio às vésperas do ENAMED.
 
 ## Registros

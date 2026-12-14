@@ -19,4 +19,8 @@ ordem: null
 
 Em **setembro de 2026**, com o ENAMED se aproximando, o NAPED reuniu os retornos dos encontros de mentoria. O registro compartilhado traz a mensagem *"Enamed batendo na porta! Mentoria é sinônimo de apoio e estratégia para alcançarmos nosso objetivo!"* ao lado de imagens dos grupos reunidos com seus mentores.
 
+::: {.acao-figura}
+![Story com o recado Enamed batendo na porta e prints de encontros de mentoria](../fotos/2026-09-feedback-mentoria-enamed.jpg){fig-alt="Story com o recado Enamed batendo na porta e prints de encontros de mentoria"}
+:::
+
 Dar visibilidade ao feedback reforça o vínculo entre estudantes e mentores, valoriza a participação nos encontros e lembra que a preparação para o exame é um percurso acompanhado, e não um esforço solitário.

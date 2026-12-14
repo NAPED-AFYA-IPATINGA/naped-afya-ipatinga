@@ -4,8 +4,8 @@ description: "Discussão por eixos para desdobrar a Matriz de Avaliação na pr�
 date: 2026-07-01
 categories: ["Formação Docente", "Avaliação", "Currículo"]
 status: "publicado"
-image: ""
-image-alt: ""
+image: "fotos/2026-07-sdd-mesas-por-eixo-capa.png"
+image-alt: "Arte de capa: SDD — Mesas por eixo e Matriz de Avaliação"
 participantes: null
 horas: null
 publico: "Docentes"

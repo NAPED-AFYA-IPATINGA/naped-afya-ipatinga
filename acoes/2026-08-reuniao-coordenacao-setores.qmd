@@ -20,4 +20,8 @@ ordem: null
 
 Em **agosto de 2026**, o NAPED participou de uma **reunião com a coordenação acadêmica e todos os setores** da Afya Ipatinga. O encontro reuniu as equipes em torno da mesma mesa para alinhar prioridades, prazos e responsabilidades do semestre 2026.2.
 
+::: {.acao-figura}
+![Equipe reunida em sala de reunião diante de uma projeção](../fotos/2026-08-reuniao-coordenacao-setores.jpg){fig-alt="Equipe reunida em sala de reunião diante de uma projeção"}
+:::
+
 Reuniões entre setores ajudam a transformar demandas isoladas em um plano comum: cada área conhece o que as outras estão fazendo, os fluxos ficam mais claros e o apoio ao docente e ao estudante chega de forma mais coordenada.

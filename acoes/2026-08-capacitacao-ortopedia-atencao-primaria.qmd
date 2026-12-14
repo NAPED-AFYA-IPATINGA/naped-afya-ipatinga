@@ -1,11 +1,11 @@
 ---
 title: "Capacitação em Ortopedia para a Atenção Primária"
-description: "Capacitação para médicos da Atenção Primária à Saúde, realizada em parceria com a Prefeitura de Ipatinga."
+description: "Em parceria com a Prefeitura de Ipatinga, médicos da Atenção Primária participaram na Afya de uma capacitação em ortopedia voltada às queixas mais comuns das unidades de saúde."
 date: 2026-08-26
 categories: ["Formação em Saúde", "Parcerias Institucionais"]
 status: "publicado"
-image: ""
-image-alt: ""
+image: "fotos/2026-08-capacitacao-ortopedia-capa.png"
+image-alt: "Arte de capa da Capacitação em Ortopedia na Atenção Primária, 26/08/2026"
 participantes: null
 horas: null
 publico: "Médicos da Atenção Primária à Saúde"
@@ -15,18 +15,18 @@ projeto: ""
 ordem: 10
 ---
 
-## Objetivo
+## Por que ortopedia na Atenção Primária
 
-Atualizar médicos da Atenção Primária à Saúde em temas de ortopedia, em iniciativa desenvolvida em parceria com a Prefeitura de Ipatinga.
+Dor nas costas, no joelho e no ombro, entorses e lesões por esforço repetitivo estão entre os motivos mais frequentes de consulta nas unidades básicas de saúde. Boa parte desses casos pode ser avaliada e conduzida ali mesmo, desde que o médico tenha segurança no exame físico e saiba quando pedir exame de imagem ou encaminhar ao especialista.
 
-## Desenvolvimento
+## Como foi a capacitação
 
-A capacitação foi realizada na Afya Ipatinga, articulando a formação continuada dos profissionais da rede e a integração entre ensino e território.
+Em **26 de agosto de 2026**, a **sala 12 da Afya Ipatinga** recebeu médicos da Atenção Primária para a capacitação, realizada em parceria com a **Prefeitura de Ipatinga**. O encontro abordou o raciocínio clínico diante das queixas musculoesqueléticas mais comuns, o exame físico direcionado e os critérios de encaminhamento, sempre a partir de situações reais do atendimento na rede.
 
-## Resultados e encaminhamentos
+## O que fica para a rede
 
-O encontro contribuiu para a troca de conhecimentos e para o fortalecimento da colaboração com a rede municipal de saúde.
+Com profissionais mais seguros na avaliação ortopédica, a rede ganha em resolutividade: menos encaminhamentos desnecessários, filas menores para o especialista e respostas mais rápidas para o paciente. Para a Afya, a ação fortalece a integração entre ensino e serviço, que também é campo de prática para os estudantes.
 
 ## Evidências
 
-A lista de presença da capacitação integra os materiais a serem organizados em Comprovações.
+A lista de presença da capacitação está publicada em [Comprovações](../comprovacoes.qmd).

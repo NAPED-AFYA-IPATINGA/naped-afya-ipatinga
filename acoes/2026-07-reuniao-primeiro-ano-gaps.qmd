@@ -4,8 +4,8 @@ description: "Reunião de alinhamento sobre acolhimento, lacunas de aprendizagem
 date: 2026-07-03
 categories: ["Formação Docente", "Acompanhamento Acadêmico", "Currículo"]
 status: "publicado"
-image: ""
-image-alt: ""
+image: "fotos/2026-07-reuniao-primeiro-ano-gaps-capa.png"
+image-alt: "Arte de capa: SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica"
 participantes: null
 horas: null
 minutos-capacitacao: 150

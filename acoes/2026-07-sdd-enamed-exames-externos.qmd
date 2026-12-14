@@ -4,8 +4,8 @@ description: "Atividade da Semana de Desenvolvimento Docente sobre desafios, ind
 date: 2026-07-01
 categories: ["Formação Docente", "ENAMED"]
 status: "publicado"
-image: ""
-image-alt: ""
+image: "fotos/2026-07-sdd-enamed-exames-externos-capa.png"
+image-alt: "Arte de capa: SDD — ENAMED e exames externos"
 participantes: null
 horas: null
 publico: "Docentes"

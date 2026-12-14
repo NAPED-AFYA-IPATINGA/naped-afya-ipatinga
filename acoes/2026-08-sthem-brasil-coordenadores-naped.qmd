@@ -19,6 +19,10 @@ ordem: null
 
 Em **agosto de 2026**, a equipe do NAPED participou de uma **reunião do STHEM** — o consórcio de inovação acadêmica voltado a um ensino cooperativo e centrado no estudante — e esteve no encontro **STHEM Brasil** junto aos coordenadores dos NAPEDs.
 
+::: {.acao-figura}
+![Grupo de participantes do STHEM Brasil reunidos em auditório](../fotos/2026-08-sthem-brasil-coordenadores-naped.jpg){fig-alt="Grupo de participantes do STHEM Brasil reunidos em auditório"}
+:::
+
 A participação fortaleceu a troca de experiências entre instituições, o aprendizado sobre metodologias ativas e o compromisso com uma educação cada vez mais inovadora. O STHEM também é o programa em que a professora Melissa Araújo Ulhoa Quintão foi selecionada como educadora multiplicadora, o que aproxima ainda mais a Afya Ipatinga dessa rede.
 
 ## Registros

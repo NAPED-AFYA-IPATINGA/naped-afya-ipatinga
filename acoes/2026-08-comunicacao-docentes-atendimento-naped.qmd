@@ -19,6 +19,10 @@ ordem: null
 
 Em **agosto de 2026**, o NAPED reforçou a comunicação com os docentes em três frentes:
 
+::: {.acao-figura}
+![Quadro de horário do atendimento presencial da equipe NAPED](../fotos/2026-08-comunicacao-docentes-atendimento-naped.jpg){fig-alt="Quadro de horário do atendimento presencial da equipe NAPED"}
+:::
+
 - **Mensagens individuais pelo WhatsApp**, enviadas a cada professor com o comunicado dos horários de disponibilidade da equipe e os avisos do semestre, como as orientações sobre o acesso ao Canvas;
 - **Quadro de horários do atendimento presencial**, com os dias e turnos em que cada integrante da equipe NAPED está disponível na sala do núcleo, além do contato para agendar um atendimento individualizado;
 - **Passo a passo "Como acessar o curso do Canvas na UCA"**, um guia ilustrado para que os professores encontrem os cursos e materiais na Universidade Corporativa Afya.

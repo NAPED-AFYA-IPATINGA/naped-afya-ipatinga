@@ -6,6 +6,7 @@ categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
 status: "publicado"
 image: "fotos/2026-08-circuito-residencia-enamed.png"
 image-alt: "Card do Circuito Residência Médica sobre preparação inteligente para ENAMED e residência médica"
+image-position: "center 35%"
 participantes: null
 horas: null
 publico: "Estudantes de Medicina"

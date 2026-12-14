@@ -20,4 +20,8 @@ ordem: null
 
 Em **agosto de 2026**, o NAPED realizou um **alinhamento de APG do 2º período** com a docente responsável. A Aprendizagem em Pequenos Grupos depende de uma condução cuidadosa: o problema apresentado, as perguntas que orientam a discussão, os objetivos de aprendizagem e a forma de avaliar a participação de cada estudante.
 
+::: {.acao-figura}
+![Duas professoras trabalham juntas diante do computador na sala do NAPED](../fotos/2026-08-alinhamento-apg-2-periodo.jpg){fig-alt="Duas professoras trabalham juntas diante do computador na sala do NAPED"}
+:::
+
 O encontro, na sala do NAPED, serviu para revisar esses elementos antes das sessões com a turma, garantindo coerência entre o planejamento do período e o que acontece em cada grupo.

@@ -20,4 +20,8 @@ ordem: null
 
 Em **agosto de 2026**, o NAPED reuniu os **especialistas de eixo e a coordenação acadêmica** para alinhar o trabalho pedagógico do semestre. Os especialistas acompanham de perto cada eixo do curso e são a ponte entre as decisões curriculares e o que acontece com os docentes em sala.
 
+::: {.acao-figura}
+![Especialistas e coordenação reunidos em torno da mesa](../fotos/2026-08-reuniao-especialistas-eixo-coordenacao.jpg){fig-alt="Especialistas e coordenação reunidos em torno da mesa"}
+:::
+
 Com todos à mesma mesa, foi possível combinar prioridades, revisar fluxos de acompanhamento e definir como o NAPED apoiará cada eixo ao longo de 2026.2.

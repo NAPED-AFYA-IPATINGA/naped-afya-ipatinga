@@ -20,4 +20,8 @@ ordem: null
 
 Em **agosto de 2026**, o NAPED participou de um **treinamento sobre processos e fluxos de avaliação**. A apresentação, intitulada *A Evolução do Processo de Avaliação*, mostrou como o processo se organiza em três frentes: proximidade com a realidade acadêmica, fortalecimento das comissões locais e excelência no banco nacional de itens.
 
+::: {.acao-figura}
+![Slide A Evolução do Processo de Avaliação em treinamento on-line](../fotos/2026-08-treinamento-processos-fluxos-avaliacao.jpg){fig-alt="Slide A Evolução do Processo de Avaliação em treinamento on-line"}
+:::
+
 Conhecer os fluxos — quem elabora, quem revisa, quando os itens entram no banco e como os resultados retornam — permite que os docentes participem do processo com mais segurança e que a avaliação se torne, de fato, uma ferramenta de aprendizagem.

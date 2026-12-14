@@ -4,8 +4,8 @@ description: "Cristina Gonzaga representou o NAPED da Afya Ipatinga na formaçã
 date: 2026-11-04
 categories: ["Formação Docente", "Articulação Institucional"]
 status: "publicado"
-image: ""
-image-alt: ""
+image: "fotos/2026-11-formacao-regional-matrizes-she-capa.png"
+image-alt: "Arte de capa: NAPED Ipatinga participa de formação sobre as novas matrizes SHE"
 participantes: null
 horas: null
 publico: ""

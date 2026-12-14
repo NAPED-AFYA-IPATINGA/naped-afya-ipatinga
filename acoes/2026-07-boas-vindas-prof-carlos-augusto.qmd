@@ -20,4 +20,8 @@ ordem: null
 
 Em **julho de 2026**, o NAPED recebeu o **professor Carlos Augusto**, que passou a integrar o corpo docente da Afya Ipatinga. O encontro de boas-vindas foi um momento para apresentá-lo à faculdade e à equipe do NAPED, explicar como o núcleo pode apoiá-lo e abrir um canal direto para as dúvidas dos primeiros dias.
 
+::: {.acao-figura}
+![Novo professor Carlos Augusto com integrantes da equipe NAPED](../fotos/2026-07-boas-vindas-prof-carlos-augusto.jpg){fig-alt="Novo professor Carlos Augusto com integrantes da equipe NAPED"}
+:::
+
 O acolhimento de novos professores é parte do trabalho do NAPED: conhecer a instituição, os sistemas, as metodologias do curso e as pessoas de referência desde o início torna a chegada mais segura e favorece a integração ao projeto pedagógico.

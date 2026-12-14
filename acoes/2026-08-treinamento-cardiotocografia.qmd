@@ -1,11 +1,11 @@
 ---
 title: "Treinamento em cardiotocografia para a Atenção Primária"
-description: "Treinamento realizado em parceria com a Prefeitura de Ipatinga sobre cardiotocografia para profissionais da Atenção Primária à Saúde."
+description: "Em parceria com a Prefeitura de Ipatinga, a Afya recebeu profissionais da Atenção Primária para atualização em cardiotocografia, exame essencial no acompanhamento do pré-natal."
 date: 2026-08-20
 categories: ["Formação em Saúde", "Parcerias Institucionais"]
 status: "publicado"
-image: ""
-image-alt: ""
+image: "fotos/2026-08-treinamento-cardiotocografia-capa.png"
+image-alt: "Arte de capa: Treinamento em cardiotocografia para a Atenção Primária"
 participantes: null
 horas: null
 publico: "Profissionais da Atenção Primária à Saúde"
@@ -15,18 +15,18 @@ projeto: ""
 ordem: 10
 ---
 
-## Objetivo
+## Por que cardiotocografia na Atenção Primária
 
-Oferecer atualização sobre cardiotocografia aos profissionais da Atenção Primária à Saúde, em atividade realizada com a Prefeitura de Ipatinga.
+A cardiotocografia registra, ao mesmo tempo, os batimentos cardíacos do bebê e as contrações uterinas. É um exame simples, não invasivo, e uma das principais ferramentas para avaliar o bem-estar fetal no fim da gestação. Quando a equipe da Atenção Primária sabe interpretar o traçado, consegue tranquilizar a gestante nos casos normais e reconhecer cedo os sinais que pedem encaminhamento à maternidade.
 
-## Desenvolvimento
+## Como foi o treinamento
 
-O treinamento foi realizado na Afya Ipatinga e reuniu profissionais da rede para discussão e atualização do tema no contexto do cuidado em saúde.
+Em **20 de agosto de 2026**, às 14h, a **sala 12 da Afya Ipatinga** recebeu profissionais da rede municipal para o treinamento, organizado em parceria com a **Prefeitura de Ipatinga**. O encontro revisou os parâmetros de leitura do traçado (frequência cardíaca basal, variabilidade, acelerações e desacelerações), discutiu situações do dia a dia do pré-natal e abriu espaço para as dúvidas trazidas pelas equipes.
 
-## Resultados e encaminhamentos
+## O que fica para a rede
 
-A ação fortaleceu a parceria institucional e contribuiu para a circulação de conhecimentos entre a faculdade e a rede de saúde do território.
+A ação reforça o papel da Afya como parceira da rede de saúde do território: a faculdade abre seu espaço e sua estrutura para a formação continuada de quem atende a população, e o conhecimento volta para as unidades de saúde em forma de cuidado mais seguro para gestantes e bebês.
 
 ## Evidências
 
-A lista de presença do treinamento está disponível para organização na seção de Comprovações.
+A lista de presença do treinamento está publicada em [Comprovações](../comprovacoes.qmd).

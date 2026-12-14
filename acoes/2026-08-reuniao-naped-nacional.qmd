@@ -19,4 +19,8 @@ ordem: null
 
 Em **agosto de 2026**, a equipe do NAPED Ipatinga participou de uma **reunião on-line com o NAPED Nacional**. O encontro reuniu representantes dos núcleos das unidades Afya para alinhar as diretrizes e as ações de apoio pedagógico do semestre 2026.2.
 
+::: {.acao-figura}
+![Mosaico de participantes de reunião on-line com o NAPED Nacional](../fotos/2026-08-reuniao-naped-nacional.jpg){fig-alt="Mosaico de participantes de reunião on-line com o NAPED Nacional"}
+:::
+
 Estar em rede permite que cada unidade conheça as prioridades nacionais, compartilhe o que tem funcionado localmente e ajuste o próprio planejamento com base na experiência de outros núcleos.

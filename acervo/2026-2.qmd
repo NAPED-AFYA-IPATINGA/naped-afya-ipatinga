@@ -58,7 +58,7 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-11-reuniao-quinzenal-te.html">Reunião quinzenal de Tecnologias Educacionais</a></h3><p>Encontro quinzenal para alinhamento de demandas, orientações e processos relacionados às Tecnologias Educacionais.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-11-formacao-regional-matrizes-she.html"><img src="../fotos/hero-workshop-demo.png" alt="NAPED Ipatinga participa de formação sobre as novas matrizes SHE" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-11-formacao-regional-matrizes-she.html"><img src="../fotos/2026-11-formacao-regional-matrizes-she-capa.png" alt="Arte de capa: NAPED Ipatinga participa de formação sobre as novas matrizes SHE" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">04/11/2026</div><span class="tag">Formação Docente</span><span class="tag">Articulação Institucional</span>
   <h3><a href="../acoes/2026-11-formacao-regional-matrizes-she.html">NAPED Ipatinga participa de formação sobre as novas matrizes SHE</a></h3><p>Cristina Gonzaga representou o NAPED da Afya Ipatinga na formação das Regionais 2 e 3 sobre as novas matrizes de Saúde, Humanas e Exatas.</p></div>
 </article>
@@ -168,7 +168,7 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-09-treinamento-compartilhar-experiencias.html">Treinamento — Compartilhar experiências em eventos científicos</a></h3><p>Formação on-line para preceptores sobre produção, divulgação e compartilhamento de experiências em eventos científicos.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-09-participacao-64-cobem-marita-novais.html"><img src="../fotos/2026-09-cobem-marita-novais-01.png" alt="Docente Marita Novais no 64º Congresso Brasileiro de Educação Médica" style="object-position: center 50%" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-09-participacao-64-cobem-marita-novais.html"><img src="../fotos/2026-09-cobem-marita-novais-01.png" alt="Docente Marita Novais no 64º Congresso Brasileiro de Educação Médica" style="object-position: center 72%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">17/09/2026</div><span class="tag">Formação Docente</span><span class="tag">Produção de Conhecimento</span>
   <h3><a href="../acoes/2026-09-participacao-64-cobem-marita-novais.html">Participação no 64º Congresso Brasileiro de Educação Médica</a></h3><p>A docente Marita Novais representou a Afya Ipatinga no 64º COBEM, realizado de 17 a 20 de setembro de 2026, na PUCRS, em Porto Alegre.</p></div>
 </article>
@@ -248,14 +248,14 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-08-test-wiseness-enamed.html">Aula especial Test Wiseness — Projeto ENAMED</a></h3><p>Aula com a Prof.ª Letícia Guimarães sobre estratégias para interpretar enunciados, analisar alternativas e resolver questões de prova.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-circuito-residencia-enamed.html"><img src="../fotos/2026-08-circuito-residencia-enamed.png" alt="Card do Circuito Residência Médica sobre preparação inteligente para ENAMED e residência médica" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-circuito-residencia-enamed.html"><img src="../fotos/2026-08-circuito-residencia-enamed.png" alt="Card do Circuito Residência Médica sobre preparação inteligente para ENAMED e residência médica" style="object-position: center 35%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">31/08/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
   <h3><a href="../acoes/2026-08-circuito-residencia-enamed.html">Circuito Residência Médica — Preparação inteligente para ENAMED e residência</a></h3><p>Encontro especial com Carolina Silveira da Silva sobre preparação estratégica para o ENAMED e a residência médica.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html"><img src="../fotos/hero-workshop-demo.png" alt="Capacitação em Ortopedia para a Atenção Primária" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html"><img src="../fotos/2026-08-capacitacao-ortopedia-capa.png" alt="Arte de capa da Capacitação em Ortopedia na Atenção Primária, 26/08/2026" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">26/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
-  <h3><a href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html">Capacitação em Ortopedia para a Atenção Primária</a></h3><p>Capacitação para médicos da Atenção Primária à Saúde, realizada em parceria com a Prefeitura de Ipatinga.</p></div>
+  <h3><a href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html">Capacitação em Ortopedia para a Atenção Primária</a></h3><p>Em parceria com a Prefeitura de Ipatinga, médicos da Atenção Primária participaram na Afya de uma capacitação em ortopedia voltada às queixas mais comuns das unidades de saúde.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-08-reta-final-residencia-12-periodo.html"><img src="../fotos/2026-08-reta-final-residencia-12-periodo.jpg" alt="Card da programação Reta Final para a Residência do Internato Médico Afya, 12º período" loading="lazy"></a>
@@ -268,9 +268,9 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-08-docencia-em-foco-ia-pesquisa.html">Docência em Foco (Agosto) — IA em Pesquisas e Publicações Acadêmicas</a></h3><p>Edição de agosto da série Docência em Foco sobre o uso da Inteligência Artificial em pesquisas e publicações acadêmicas.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-treinamento-cardiotocografia.html"><img src="../fotos/hero-workshop-demo.png" alt="Treinamento em cardiotocografia para a Atenção Primária" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-treinamento-cardiotocografia.html"><img src="../fotos/2026-08-treinamento-cardiotocografia-capa.png" alt="Arte de capa: Treinamento em cardiotocografia para a Atenção Primária" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">20/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
-  <h3><a href="../acoes/2026-08-treinamento-cardiotocografia.html">Treinamento em cardiotocografia para a Atenção Primária</a></h3><p>Treinamento realizado em parceria com a Prefeitura de Ipatinga sobre cardiotocografia para profissionais da Atenção Primária à Saúde.</p></div>
+  <h3><a href="../acoes/2026-08-treinamento-cardiotocografia.html">Treinamento em cardiotocografia para a Atenção Primária</a></h3><p>Em parceria com a Prefeitura de Ipatinga, a Afya recebeu profissionais da Atenção Primária para atualização em cardiotocografia, exame essencial no acompanhamento do pré-natal.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-08-edital-ligas-academicas.html"><img src="../fotos/2026-08-edital-ligas-academicas.jpg" alt="Card do edital de abertura e reativação de Ligas Acadêmicas da Afya Ipatinga" loading="lazy"></a>
@@ -373,7 +373,7 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-07-oficina-oste-sdd.html">Oficina OSTE — Semana de Desenvolvimento Docente</a></h3><p>Oficina com a metodologia OSTE (Objective Structured Teaching Encounters) na SDD da Afya Ipatinga, com simulação e feedback estruturado para docentes.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-reuniao-primeiro-ano-gaps.html"><img src="../fotos/hero-workshop-demo.png" alt="SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-reuniao-primeiro-ano-gaps.html"><img src="../fotos/2026-07-reuniao-primeiro-ano-gaps-capa.png" alt="Arte de capa: SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">03/07/2026</div><span class="tag">Formação Docente</span><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Currículo</span>
   <h3><a href="../acoes/2026-07-reuniao-primeiro-ano-gaps.html">SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica</a></h3><p>Reunião de alinhamento sobre acolhimento, lacunas de aprendizagem e progressão acadêmica no primeiro ano.</p></div>
 </article>
@@ -393,17 +393,17 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-07-primeiro-simulado-trajetoria-enamed.html">Primeiro simulado pós-férias — Trajetória ENAMED</a></h3><p>Realização do primeiro simulado pós-férias do programa Trajetória ENAMED, voltado ao acompanhamento da evolução acadêmica e à preparação estratégica dos estudantes.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-sdd-mesas-por-eixo.html"><img src="../fotos/hero-workshop-demo.png" alt="SDD — Mesas por eixo e Matriz de Avaliação" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-sdd-mesas-por-eixo.html"><img src="../fotos/2026-07-sdd-mesas-por-eixo-capa.png" alt="Arte de capa: SDD — Mesas por eixo e Matriz de Avaliação" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/07/2026</div><span class="tag">Formação Docente</span><span class="tag">Avaliação</span><span class="tag">Currículo</span>
   <h3><a href="../acoes/2026-07-sdd-mesas-por-eixo.html">SDD — Mesas por eixo e Matriz de Avaliação</a></h3><p>Discussão por eixos para desdobrar a Matriz de Avaliação na prática curricular.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-sdd-mudancas-sistema-avaliacao.html"><img src="../fotos/hero-workshop-demo.png" alt="SDD — Mudanças no Sistema de Avaliação de Medicina" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-sdd-mudancas-sistema-avaliacao.html"><img src="../fotos/2026-07-sdd-mudancas-sistema-avaliacao-capa.png" alt="Arte de capa: SDD — Mudanças no Sistema de Avaliação de Medicina" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/07/2026</div><span class="tag">Formação Docente</span><span class="tag">Avaliação</span>
   <h3><a href="../acoes/2026-07-sdd-mudancas-sistema-avaliacao.html">SDD — Mudanças no Sistema de Avaliação de Medicina</a></h3><p>Orientações ao corpo docente sobre as atualizações do sistema de avaliação do curso de Medicina.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-sdd-enamed-exames-externos.html"><img src="../fotos/hero-workshop-demo.png" alt="SDD — ENAMED e exames externos" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-sdd-enamed-exames-externos.html"><img src="../fotos/2026-07-sdd-enamed-exames-externos-capa.png" alt="Arte de capa: SDD — ENAMED e exames externos" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/07/2026</div><span class="tag">Formação Docente</span><span class="tag">ENAMED</span>
   <h3><a href="../acoes/2026-07-sdd-enamed-exames-externos.html">SDD — ENAMED e exames externos</a></h3><p>Atividade da Semana de Desenvolvimento Docente sobre desafios, indicadores e compromisso com a formação do egresso.</p></div>
 </article>

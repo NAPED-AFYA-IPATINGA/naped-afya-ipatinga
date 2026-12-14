@@ -4,8 +4,8 @@ description: "Orientações ao corpo docente sobre as atualizações do sistema 
 date: 2026-07-01
 categories: ["Formação Docente", "Avaliação"]
 status: "publicado"
-image: ""
-image-alt: ""
+image: "fotos/2026-07-sdd-mudancas-sistema-avaliacao-capa.png"
+image-alt: "Arte de capa: SDD — Mudanças no Sistema de Avaliação de Medicina"
 participantes: null
 horas: null
 publico: "Docentes"

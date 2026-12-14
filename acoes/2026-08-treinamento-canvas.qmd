@@ -20,6 +20,10 @@ ordem: null
 
 Em **agosto de 2026**, o NAPED promoveu um **treinamento sobre o Canvas**, o ambiente virtual de aprendizagem usado pelos cursos da Afya Ipatinga. A formação aconteceu on-line, com a navegação na plataforma compartilhada em tela para que os participantes acompanhassem cada passo.
 
+::: {.acao-figura}
+![Tela do Canvas compartilhada durante treinamento on-line](../fotos/2026-08-treinamento-canvas.jpg){fig-alt="Tela do Canvas compartilhada durante treinamento on-line"}
+:::
+
 No mesmo movimento, foi apresentado o papel do **administrador de Tecnologias Educacionais (TE)** no suporte ao Canvas. Os slides explicaram que o integrador Canvas cria as disciplinas e inclui os estudantes a partir do sistema acadêmico, que solicitações de estudantes sobre conteúdo ou notas são encaminhadas ao professor responsável e que o suporte de TI atende pelos canais oficiais de e-mail e WhatsApp. Saber a quem recorrer em cada situação evita retrabalho e agiliza o atendimento a professores e estudantes.
 
 ## Registros
