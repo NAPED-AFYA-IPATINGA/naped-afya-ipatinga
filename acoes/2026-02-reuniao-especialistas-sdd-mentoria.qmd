@@ -1,0 +1,29 @@
+---
+title: "Reunião com as especialistas — alinhamento da SDD e da Mentoria ENAMED"
+description: "Encontro do NAPED com as especialistas de eixo para alinhar a Semana de Desenvolvimento Docente e o projeto de Mentoria ENAMED."
+date: 2026-02-01
+date-format: "MMMM YYYY"
+categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg"
+image-alt: "Especialistas de eixo e equipe do NAPED reunidas em torno da mesa"
+participantes: null
+horas: null
+publico: "Especialistas de eixo e equipe NAPED"
+cursos: ["Medicina"]
+local: "Sala de reuniões · Afya Ipatinga"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+Em **fevereiro de 2026**, o NAPED reuniu as **especialistas de eixo** para alinhar duas frentes do semestre: a programação da **Semana de Desenvolvimento Docente (SDD)** e a organização do **projeto de Mentoria ENAMED**.
+
+As especialistas acompanham de perto os docentes de cada eixo e ajudam a levar as decisões do planejamento para a prática. Combinar com elas os temas da SDD e o papel dos mentores garante que a formação dos professores e o acompanhamento dos estudantes caminhem na mesma direção.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Especialistas reunidas](../fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg){fig-alt="Especialistas de eixo e equipe do NAPED reunidas em torno da mesa"}
+
+![Alinhamento em andamento](../fotos/2026-02-reuniao-especialistas-sdd-mentoria-02.jpg){fig-alt="Participantes da reunião de alinhamento sentados à mesa com notebooks"}
+:::

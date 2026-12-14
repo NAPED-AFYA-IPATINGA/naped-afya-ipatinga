@@ -1,0 +1,39 @@
+---
+title: "Mentoria ENAMED — 1º encontro com o docente mentor"
+description: "Início da Mentoria ENAMED em 2026.1: convite ao primeiro encontro e encontros quinzenais dos 13 mentores com seus grupos de estudantes."
+date: 2026-02-01
+date-format: "MMMM YYYY"
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-02-mentoria-enamed-primeiro-encontro-01.jpg"
+image-alt: "Card Mentoria: 1º encontro com seu docente mentor ENAMED, com os objetivos do encontro"
+participantes: null
+horas: null
+publico: "Estudantes de Medicina e professores mentores"
+cursos: ["Medicina"]
+local: "Encontros on-line e presenciais"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+Em **fevereiro de 2026**, logo após o planejamento estratégico do ENAMED, começaram os encontros da **Mentoria ENAMED**. Os estudantes receberam o convite para o **"1º encontro com seu docente mentor"**: um momento de acolhimento, troca e planejamento para caminhar juntos rumo ao exame, com quatro propósitos — conhecer-se melhor, alinhar objetivos e expectativas, conversar sobre estratégias de estudo e tirar dúvidas.
+
+O projeto reúne **13 mentores**, que realizam encontros **on-line ou presenciais a cada 15 dias** com os estudantes participantes. Os encontros promovem o acolhimento, fortalecem o vínculo com o docente mentor e orientam a preparação para o ENAMED, com espaço para alinhamento de expectativas, estratégias de estudo, planejamento acadêmico e troca de experiências.
+
+Os mentores registrados no portfólio são: **Juliana Vasconcelos, Letícia Guimarães, Ivone, Marita Novais, Fábio Araújo, Lara Saad, Aiala, Aiane, Catarina, Lauro, Fernanda, Rafaela Drumond e Rodrigo Rocha**.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Convite para o 1º encontro](../fotos/2026-02-mentoria-enamed-primeiro-encontro-01.jpg){fig-alt="Card Mentoria: 1º encontro com seu docente mentor ENAMED, com os objetivos do encontro"}
+
+![Mentora Juliana Vasconcelos](../fotos/2026-02-mentoria-enamed-primeiro-encontro-02.jpg){fig-alt="Captura de encontro on-line da mentora Juliana Vasconcelos com estudantes"}
+
+![Mentora Letícia Guimarães](../fotos/2026-02-mentoria-enamed-primeiro-encontro-03.jpg){fig-alt="Captura de encontro on-line da mentora Letícia Guimarães com estudantes"}
+
+![Mentora Lara Saad](../fotos/2026-02-mentoria-enamed-primeiro-encontro-04.jpg){fig-alt="Captura de encontro on-line da mentora Lara Saad com estudantes"}
+
+![Mentora Catarina](../fotos/2026-02-mentoria-enamed-primeiro-encontro-05.jpg){fig-alt="Mentora Catarina em selfie com estudantes em encontro presencial"}
+
+![Mentor Rodrigo Rocha](../fotos/2026-02-mentoria-enamed-primeiro-encontro-06.jpg){fig-alt="Mentor Rodrigo Rocha em encontro com estudantes"}
+:::

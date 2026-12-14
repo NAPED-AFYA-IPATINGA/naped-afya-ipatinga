@@ -1,0 +1,27 @@
+---
+title: "Atendimento docente — acesso aos sistemas Afya"
+description: "Atendimento individual do NAPED ao prof. Pedro para orientar o acesso aos sistemas da Afya."
+date: 2026-06-01
+date-format: "MMMM YYYY"
+categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-06-atendimento-prof-pedro-sistemas-01.jpg"
+image-alt: "Selfie do prof. Pedro com integrante da equipe NAPED durante o atendimento"
+participantes: null
+horas: null
+publico: "Docente"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **junho de 2026**, o NAPED realizou um **atendimento individual ao professor Pedro** para ajudá-lo nos **acessos aos sistemas Afya** — plataformas como o Portal do Professor, o Canvas e a UCA, que fazem parte da rotina de lançamento de notas, frequência, materiais e treinamentos.
+
+Resolver o acesso logo no início evita atrasos e frustrações e permite que o professor se concentre no que importa: o planejamento e a condução das aulas.
+
+## Registros
+
+::: {.acao-figura}
+![Atendimento ao prof. Pedro](../fotos/2026-06-atendimento-prof-pedro-sistemas-01.jpg){fig-alt="Selfie do prof. Pedro com integrante da equipe NAPED durante o atendimento"}
+:::

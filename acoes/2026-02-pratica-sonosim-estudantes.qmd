@@ -1,0 +1,29 @@
+---
+title: "Prática com SonoSim — estudantes de Medicina"
+description: "Primeiras aulas práticas dos estudantes com o simulador de ultrassonografia SonoSim, após o treinamento dos docentes."
+date: 2026-02-01
+date-format: "MMMM YYYY"
+categories: ["Tecnologias Educacionais", "Formação Docente"]
+status: "publicado"
+image: "fotos/2026-02-pratica-sonosim-estudantes-01.jpg"
+image-alt: "Estudantes de jaleco acompanham a prática com o simulador SonoSim"
+participantes: null
+horas: null
+publico: "Estudantes de Medicina"
+cursos: ["Medicina"]
+local: "Laboratórios · Afya Ipatinga"
+projeto: "Tecnologias educacionais"
+ordem: null
+---
+
+Em **fevereiro de 2026**, depois do treinamento dos professores de SOI e HAM, o **SonoSim** chegou às aulas dos estudantes. Em grupos, os alunos acompanharam a demonstração do simulador e praticaram a relação entre o movimento do transdutor, a anatomia e a imagem de ultrassonografia na tela.
+
+A prática simulada permite errar, repetir e discutir cada imagem com o professor antes do contato com o paciente, aproximando o ensino de anatomia do raciocínio que o futuro médico vai usar ao examinar com o ultrassom.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Estudantes no laboratório](../fotos/2026-02-pratica-sonosim-estudantes-01.jpg){fig-alt="Estudantes de jaleco acompanham a prática com o simulador SonoSim"}
+
+![Demonstração na tela](../fotos/2026-02-pratica-sonosim-estudantes-02.jpg){fig-alt="Estudantes observam a imagem de ultrassonografia projetada durante a aula"}
+:::

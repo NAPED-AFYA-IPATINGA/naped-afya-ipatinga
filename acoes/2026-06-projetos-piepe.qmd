@@ -1,0 +1,33 @@
+---
+title: "Apresentação dos projetos do PIEPE"
+description: "Apresentação, no 7 de Outubro, dos projetos do PIEPE desenvolvidos por estudantes do 2º ao 7º período."
+date: 2026-06-01
+date-format: "MMMM YYYY"
+categories: ["Extensão", "Produção de Conhecimento"]
+status: "publicado"
+image: "fotos/2026-06-projetos-piepe-01.jpg"
+image-alt: "Grupo de estudantes reunidos durante a apresentação dos projetos do PIEPE"
+participantes: null
+horas: null
+publico: "Estudantes do 2º ao 7º período e professores"
+cursos: ["Medicina"]
+local: "7 de Outubro · Ipatinga"
+projeto: "Produção e divulgação científica"
+ordem: null
+---
+
+Em **junho de 2026**, o **7 de Outubro** foi palco das **apresentações dos projetos do PIEPE**, reunindo trabalhos desenvolvidos por estudantes do **2º ao 7º período**.
+
+O **PIEPE** (Programa de Integração Ensino, Pesquisa e Extensão) é um eixo acadêmico da Afya que conecta a formação dos estudantes às necessidades da sociedade. Mais do que apresentar resultados, as apresentações mostraram o compromisso dos futuros médicos com a produção de conhecimento, a inovação e o impacto positivo na comunidade — e o trabalho dos professores que orientaram cada projeto.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Estudantes e professores](../fotos/2026-06-projetos-piepe-01.jpg){fig-alt="Grupo de estudantes reunidos durante a apresentação dos projetos do PIEPE"}
+
+![Apresentação dos trabalhos](../fotos/2026-06-projetos-piepe-02.jpg){fig-alt="Estudantes apresentam seus projetos diante dos banners"}
+
+![Diálogo sobre os projetos](../fotos/2026-06-projetos-piepe-03.jpg){fig-alt="Estudantes conversam diante de um banner durante a apresentação"}
+
+![Turma reunida](../fotos/2026-06-projetos-piepe-04.jpg){fig-alt="Estudantes reunidos para foto ao fim das apresentações do PIEPE"}
+:::

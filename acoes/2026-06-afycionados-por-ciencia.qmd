@@ -1,0 +1,27 @@
+---
+title: "Afycionados por Ciência 2026 — projeto aprovado em POCUS"
+description: "Projeto de pesquisa sobre soluções de baixo custo em ultrassonografia point-of-care, orientado pelo prof. Fábio Araújo, aprovado no Programa Afycionados por Ciência."
+date: 2026-06-01
+date-format: "MMMM YYYY"
+categories: ["Pesquisa", "Produção de Conhecimento"]
+status: "publicado"
+image: "fotos/2026-06-afycionados-por-ciencia-01.jpg"
+image-alt: "Card do Programa Afycionados por Ciência com o título do projeto, a linha de pesquisa, o orientador Fábio Araújo Gomes de Castro e o aluno Hudson Veiga de Carvalho"
+participantes: null
+horas: null
+publico: "Estudantes e docentes pesquisadores"
+cursos: ["Medicina"]
+local: "Afya Ipatinga · COPPEXII"
+projeto: "Produção e divulgação científica"
+ordem: null
+---
+
+Em **2026**, a Afya Ipatinga teve um projeto aprovado no **Programa Afycionados por Ciência**, de concessão de bolsas de pesquisa: **"Inovação no ensino do quinto pilar do exame físico: desenvolvimento de soluções sustentáveis e de baixo custo em ultrassonografia point-of-care"**.
+
+O projeto integra a linha de pesquisa **Tecnologias e Inovações para a Educação Médica**, tem como orientador o prof. **Fábio Araújo Gomes de Castro** e como aluno pesquisador **Hudson Veiga de Carvalho**, com apoio da COPPEXII. A participação representa um avanço na formação acadêmica, com aprendizado, desenvolvimento científico e incentivo à inovação — e dialoga diretamente com as ações de POCUS e SonoSim que o curso vem implantando.
+
+## Registros
+
+::: {.acao-figura}
+![Projeto aprovado no Afycionados por Ciência](../fotos/2026-06-afycionados-por-ciencia-01.jpg){fig-alt="Card do Programa Afycionados por Ciência com o título do projeto, a linha de pesquisa, o orientador Fábio Araújo Gomes de Castro e o aluno Hudson Veiga de Carvalho"}
+:::

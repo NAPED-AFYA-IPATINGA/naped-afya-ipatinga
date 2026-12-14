@@ -5,10 +5,10 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
 
 <div class="page-kicker">Acervo · 2026</div>
 
-<ul class="month-list"><li><a href="2026-1.html"><strong>2026.1 · Primeiro semestre</strong><span>32 ações</span><b>Ver ações →</b></a></li><li><a href="2026-2.html"><strong>2026.2 · Segundo semestre</strong><span>81 ações</span><b>Ver ações →</b></a></li></ul>
+<ul class="month-list"><li><a href="2026-1.html"><strong>2026.1 · Primeiro semestre</strong><span>39 ações</span><b>Ver ações →</b></a></li><li><a href="2026-2.html"><strong>2026.2 · Segundo semestre</strong><span>81 ações</span><b>Ver ações →</b></a></li></ul>
 
 <h2 id="s2026-1">2026.1 · Primeiro semestre</h2>
-<p class="filter-note">Janeiro a junho de 2026 · 32 ações</p>
+<p class="filter-note">Janeiro a junho de 2026 · 39 ações</p>
 <div class="action-grid"><article class="action-card">
   <a class="card-image" href="../acoes/2026-06-27-curso-acls.html"><img src="../fotos/2026-06-27-curso-acls-01.jpg" alt="Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">27/06/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Metodologias Ativas</span>
@@ -18,6 +18,26 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <a class="card-image" href="../acoes/2026-06-01-afya-em-acao-meio-ambiente.html"><img src="../fotos/2026-06-01-afya-em-acao-meio-ambiente-01.jpg" alt="Grande grupo de estudantes, docentes e técnicos reunidos no evento Afya em Ação pelo Meio Ambiente" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Extensão</span><span class="tag">Projetos Institucionais</span>
   <h3><a href="../acoes/2026-06-01-afya-em-acao-meio-ambiente.html">Afya em Ação pelo Meio Ambiente</a></h3><p>Manhã de 1º de junho sobre sustentabilidade e gestão ambiental, com a participação do Corpo de Bombeiros.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-06-afya-clima-copa-do-mundo.html"><img src="../fotos/2026-06-afya-clima-copa-do-mundo-01.jpg" alt="Colaboradores vestidos de verde e amarelo reunidos com a bandeira do Brasil" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Integração</span><span class="tag">Valorização Profissional</span>
+  <h3><a href="../acoes/2026-06-afya-clima-copa-do-mundo.html">Afya Ipatinga no clima da Copa do Mundo</a></h3><p>Colaboradores do administrativo vestidos com as cores do Brasil em dia de jogo da Seleção na Copa do Mundo de 2026.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-06-afycionados-por-ciencia.html"><img src="../fotos/2026-06-afycionados-por-ciencia-01.jpg" alt="Card do Programa Afycionados por Ciência com o título do projeto, a linha de pesquisa, o orientador Fábio Araújo Gomes de Castro e o aluno Hudson Veiga de Carvalho" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Pesquisa</span><span class="tag">Produção de Conhecimento</span>
+  <h3><a href="../acoes/2026-06-afycionados-por-ciencia.html">Afycionados por Ciência 2026 — projeto aprovado em POCUS</a></h3><p>Projeto de pesquisa sobre soluções de baixo custo em ultrassonografia point-of-care, orientado pelo prof. Fábio Araújo, aprovado no Programa Afycionados por Ciência.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html"><img src="../fotos/2026-06-atendimento-prof-pedro-sistemas-01.jpg" alt="Selfie do prof. Pedro com integrante da equipe NAPED durante o atendimento" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html">Atendimento docente — acesso aos sistemas Afya</a></h3><p>Atendimento individual do NAPED ao prof. Pedro para orientar o acesso aos sistemas da Afya.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-06-projetos-piepe.html"><img src="../fotos/2026-06-projetos-piepe-01.jpg" alt="Grupo de estudantes reunidos durante a apresentação dos projetos do PIEPE" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Extensão</span><span class="tag">Produção de Conhecimento</span>
+  <h3><a href="../acoes/2026-06-projetos-piepe.html">Apresentação dos projetos do PIEPE</a></h3><p>Apresentação, no 7 de Outubro, dos projetos do PIEPE desenvolvidos por estudantes do 2º ao 7º período.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-05-projeto-move-metodologias-ativas.html"><img src="../fotos/2026-05-projeto-move-metodologias-ativas-02.png" alt="Participantes reunidos em encontro do Projeto MOVE na Afya Ipatinga" loading="lazy"></a>
@@ -153,6 +173,21 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <a class="card-image" href="../acoes/2026-02-implantacao-sonosim-soi-ham.html"><img src="../fotos/2026-02-implantacao-sonosim-soi-ham-01.jpg" alt="Professores sorriem enquanto testam o simulador SonoSim diante da tela interativa" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
   <h3><a href="../acoes/2026-02-implantacao-sonosim-soi-ham.html">Implantação do SonoSim — treinamento dos docentes de SOI e HAM</a></h3><p>Início do uso do simulador de ultrassonografia SonoSim nas aulas de Medicina, com treinamento prático dos professores de SOI e HAM.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-mentoria-enamed-primeiro-encontro.html"><img src="../fotos/2026-02-mentoria-enamed-primeiro-encontro-01.jpg" alt="Card Mentoria: 1º encontro com seu docente mentor ENAMED, com os objetivos do encontro" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-02-mentoria-enamed-primeiro-encontro.html">Mentoria ENAMED — 1º encontro com o docente mentor</a></h3><p>Início da Mentoria ENAMED em 2026.1: convite ao primeiro encontro e encontros quinzenais dos 13 mentores com seus grupos de estudantes.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-pratica-sonosim-estudantes.html"><img src="../fotos/2026-02-pratica-sonosim-estudantes-01.jpg" alt="Estudantes de jaleco acompanham a prática com o simulador SonoSim" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-02-pratica-sonosim-estudantes.html">Prática com SonoSim — estudantes de Medicina</a></h3><p>Primeiras aulas práticas dos estudantes com o simulador de ultrassonografia SonoSim, após o treinamento dos docentes.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-reuniao-especialistas-sdd-mentoria.html"><img src="../fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg" alt="Especialistas de eixo e equipe do NAPED reunidas em torno da mesa" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-02-reuniao-especialistas-sdd-mentoria.html">Reunião com as especialistas — alinhamento da SDD e da Mentoria ENAMED</a></h3><p>Encontro do NAPED com as especialistas de eixo para alinhar a Semana de Desenvolvimento Docente e o projeto de Mentoria ENAMED.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-01-boas-vindas-semestre-comunicacao-visual.html"><img src="../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-01.jpg" alt="Informativo NAPED em Movimento de janeiro de 2026 com fotos da recepção aos professores" loading="lazy"></a>
