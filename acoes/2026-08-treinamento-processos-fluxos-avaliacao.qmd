@@ -8,7 +8,7 @@ image: "fotos/2026-08-treinamento-processos-fluxos-avaliacao.jpg"
 image-alt: "Slide A Evolução do Processo de Avaliação em treinamento on-line"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Docentes e equipe acadêmica"
 cursos: ["Medicina"]
 local: "Encontro on-line"

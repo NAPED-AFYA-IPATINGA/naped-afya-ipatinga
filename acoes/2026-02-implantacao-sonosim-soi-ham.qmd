@@ -9,7 +9,7 @@ image: "fotos/2026-02-implantacao-sonosim-soi-ham-01.jpg"
 image-alt: "Professores sorriem enquanto testam o simulador SonoSim diante da tela interativa"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Docentes de SOI e HAM"
 cursos: ["Medicina"]
 local: "Laboratórios · Afya Ipatinga"

@@ -8,7 +8,7 @@ image: "fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg"
 image-alt: "Professoras sorriem em selfie durante o curso de Excel na sala de informática"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Docentes de Medicina"
 cursos: ["Medicina"]
 local: "Sala de informática · Afya Ipatinga"

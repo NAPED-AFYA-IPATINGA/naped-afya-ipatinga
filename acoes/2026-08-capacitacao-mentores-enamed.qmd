@@ -8,7 +8,7 @@ image: "fotos/2026-08-capacitacao-mentores-enamed.jpg"
 image-alt: "Slide de abertura da capacitação Projeto Mentoria ENAMED: o impacto da orientação docente"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Professores mentores do Projeto ENAMED"
 cursos: ["Medicina"]
 local: "Encontro on-line"

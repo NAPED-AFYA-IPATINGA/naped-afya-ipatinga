@@ -8,7 +8,7 @@ image: "fotos/2026-04-24-treinamento-canvas-piepe-01.jpg"
 image-alt: "Selfie de docentes na sala de informática durante o treinamento de Canvas e PIEPE"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Docentes de Medicina"
 cursos: ["Medicina"]
 local: "Sala de informática · Afya Ipatinga"

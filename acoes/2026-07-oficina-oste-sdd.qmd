@@ -8,7 +8,7 @@ image: "fotos/2026-07-oficina-oste-sdd.jpg"
 image-alt: "Facilitadores apresentam slide sobre OSTE (Objective Structured Teaching Encounters) na SDD da Afya Ipatinga"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Docentes"
 cursos: []
 local: "Afya Ipatinga"

@@ -128,8 +128,7 @@ def metrics(records: list[dict]) -> dict:
 
 def metric_grid(m: dict, *, project_count: int | None = None) -> str:
     participation_label = "participação informada" if m["participants"] == 1 else "participações informadas"
-    hours, minutes = divmod(m["training_minutes"], 60)
-    duration = f"{hours}h{minutes:02}" if minutes else f"{hours}h"
+    duration = f"{round(m['training_minutes'] / 60)}h"
     third = (project_count, "projetos no portfólio") if project_count is not None else (m["participants"], participation_label)
     cards = [
         (m["actions"], "ações registradas", "journal-text"),
@@ -258,7 +257,7 @@ def main() -> None:
     write("projetos.md", '<div class="project-grid">' + project_cards + "</div>")
     bars = "".join(f'<div class="bar-row"><span>{escape(axis)}</span><i style="width:{count / max(by_axis.values()) * 100:.0f}%"></i><b>{count}</b></div>' for axis, count in by_axis.most_common())
     rows = "".join(f'<tr><td>{escape(str(r.get("date-label") or r["when"].strftime("%d/%m/%Y")))}</td><td><a href="{r["url"]}">{escape(r["title"])}</a></td><td>{escape(", ".join(r["categories"]))}</td><td>{escape(str(r.get("publico") or "—"))}</td></tr>' for r in records)
-    write("resultados.md", metric_grid(m) + f'<h2>Volume por eixo</h2><div class="bar-chart">{bars}</div><p class="coverage-note">A carga horária de capacitação docente foi apurada em {m["training_records"]} dos {m["actions"]} registros. Quando a programação informa apenas o horário de início, considera-se a duração média de 1h45 (entre 90 e 120 minutos). Uma ação pode pertencer a mais de um eixo.</p><h2>Todas as ações</h2><div class="table-wrap"><table><thead><tr><th>Data</th><th>Ação</th><th>Eixos</th><th>Público</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    write("resultados.md", metric_grid(m) + f'<h2>Volume por eixo</h2><div class="bar-chart">{bars}</div><p class="coverage-note">A carga horária de capacitação docente foi apurada em {m["training_records"]} dos {m["actions"]} registros. Quando a programação informa apenas o horário de início, considera-se a duração média de 2 horas; o total é arredondado para horas inteiras. Uma ação pode pertencer a mais de um eixo.</p><h2>Todas as ações</h2><div class="table-wrap"><table><thead><tr><th>Data</th><th>Ação</th><th>Eixos</th><th>Público</th></tr></thead><tbody>{rows}</tbody></table></div>')
     sdd = next((r for r in records if r["source"].stem == "2026-07-sdd-semana-desenvolvimento-docente"), None)
     if sdd is None:
         fail("A ação da SDD de 01/07/2026 não foi encontrada para gerar as comprovações.")

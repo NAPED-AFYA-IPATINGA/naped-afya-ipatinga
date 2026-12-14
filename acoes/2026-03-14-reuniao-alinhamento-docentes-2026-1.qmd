@@ -8,7 +8,7 @@ image: "fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-01.jpg"
 image-alt: "Grande grupo de docentes reunidos durante a reunião de alinhamento de março"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Docentes de Medicina"
 cursos: ["Medicina"]
 local: "Afya Ipatinga"

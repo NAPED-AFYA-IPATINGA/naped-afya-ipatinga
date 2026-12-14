@@ -8,7 +8,7 @@ image: "fotos/2026-08-treinamento-canvas.jpg"
 image-alt: "Tela do Canvas compartilhada durante treinamento on-line"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Docentes e equipe acadêmica"
 cursos: ["Medicina"]
 local: "Encontro on-line"

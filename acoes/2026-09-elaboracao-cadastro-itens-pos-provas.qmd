@@ -8,7 +8,7 @@ image: "fotos/2026-09-elaboracao-cadastro-itens-pos-provas.png"
 image-alt: "Convite para formação sobre elaboração, cadastro de itens, aplicação e pós-provas"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Docentes e responsáveis locais pela avaliação"
 cursos: []
 local: "Encontro on-line"

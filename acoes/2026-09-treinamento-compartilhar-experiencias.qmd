@@ -8,7 +8,7 @@ image: "fotos/2026-09-treinamento-compartilhar-experiencias.png"
 image-alt: "Card do treinamento Compartilhar experiências em eventos científicos, com a professora Ana Carolina Lisboa"
 participantes: null
 horas: null
-minutos-capacitacao: 105
+minutos-capacitacao: 120
 publico: "Preceptores"
 cursos: []
 local: "Encontro on-line"
