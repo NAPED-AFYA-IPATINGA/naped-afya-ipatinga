@@ -55,7 +55,7 @@ Esta é a pasta documental das comprovações de participação de professores: 
 
 ### Projeto MOVE — Oficinas de metodologias ativas (30/05/2026)
 
-Registro de presença do encontro do Projeto MOVE com oficinas sobre NotebookLM e aprendizagem em pequenos grupos, conduzidas por docentes integrantes do NAPED.
+Registro de presença do encontro do Projeto MOVE com oficinas sobre NotebookLM e aprendizagem em pequenos grupos, conduzidas por docentes integrantes do NAPED. [Acesse o texto da ação](acoes/2026-05-projeto-move-metodologias-ativas.qmd).
 
 ::: {.attendance-grid}
 [![Lista de presença do Projeto MOVE em 30 de maio de 2026](fotos/2026-05-projeto-move-lista-presenca.png)](fotos/2026-05-projeto-move-lista-presenca.png){.attendance-document}
