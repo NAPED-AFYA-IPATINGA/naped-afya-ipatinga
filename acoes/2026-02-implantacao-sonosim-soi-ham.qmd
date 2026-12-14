@@ -37,4 +37,10 @@ A implantação foi divulgada no grupo de mensagens do NAPED e no informativo *N
 ![Prática guiada](../fotos/2026-02-implantacao-sonosim-soi-ham-05.jpg){fig-alt="Professores acompanham a demonstração do simulador de ultrassonografia"}
 
 ![Divulgação da implantação](../fotos/2026-02-implantacao-sonosim-soi-ham-06.jpg){fig-alt="Arte do NAPED divulgando a implantação do SonoSim nas aulas de Medicina"}
+
+![Prática com o SonoSim](../fotos/2026-02-implantacao-sonosim-soi-ham-07.jpg){fig-alt="Professor demonstra o simulador SonoSim diante da tela"}
+
+![Exame no simulador](../fotos/2026-02-implantacao-sonosim-soi-ham-08.jpg){fig-alt="Modelo anatômico de joelho usado na prática com o simulador"}
+
+![Treinamento dos docentes](../fotos/2026-02-implantacao-sonosim-soi-ham-09.jpg){fig-alt="Docentes em treinamento diante da tela do simulador"}
 :::

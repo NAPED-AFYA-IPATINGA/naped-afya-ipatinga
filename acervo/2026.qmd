@@ -25,7 +25,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-06-afya-clima-copa-do-mundo.html">Afya Ipatinga no clima da Copa do Mundo</a></h3><p>Colaboradores do administrativo vestidos com as cores do Brasil em dia de jogo da Seleção na Copa do Mundo de 2026.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-06-afycionados-por-ciencia.html"><img src="../fotos/2026-06-afycionados-por-ciencia-01.jpg" alt="Card do Programa Afycionados por Ciência com o título do projeto, a linha de pesquisa, o orientador Fábio Araújo Gomes de Castro e o aluno Hudson Veiga de Carvalho" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-06-afycionados-por-ciencia.html"><img src="../fotos/2026-06-afycionados-por-ciencia-01.jpg" alt="Card do Programa Afycionados por Ciência com o título do projeto, a linha de pesquisa, o orientador Fábio Araújo Gomes de Castro e o aluno Hudson Veiga de Carvalho" style="object-position: center 50%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Pesquisa</span><span class="tag">Produção de Conhecimento</span>
   <h3><a href="../acoes/2026-06-afycionados-por-ciencia.html">Afycionados por Ciência 2026 — projeto aprovado em POCUS</a></h3><p>Projeto de pesquisa sobre soluções de baixo custo em ultrassonografia point-of-care, orientado pelo prof. Fábio Araújo, aprovado no Programa Afycionados por Ciência.</p></div>
 </article>

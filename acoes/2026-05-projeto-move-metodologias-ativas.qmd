@@ -37,3 +37,19 @@ As oficinas aproximaram ferramentas e estratégias do cotidiano de quem ensina, 
 ::: {.acao-figura}
 ![Oficina de aprendizagem em pequenos grupos conduzida por Jaqueline Melo Soares](../fotos/2026-05-projeto-move-metodologias-ativas-03.png){fig-alt="Jaqueline Melo Soares conduz atividade de aprendizagem em pequenos grupos com participantes do Projeto MOVE" fig-cap="Oficina de aprendizagem em pequenos grupos com a Prof.ª Jaqueline Melo Soares."}
 :::
+
+## Primeiro encontro presencial (30/05)
+
+::: {.action-evidence-grid .photo-grid .tres}
+![Card do Projeto MOVE](../fotos/2026-05-projeto-move-metodologias-ativas-04.jpg){fig-alt="Card do Projeto MOVE com data de 30 de maio, às 8h, no auditório da Afya Ipatinga"}
+
+![Recursos tecnológicos no ensino](../fotos/2026-05-projeto-move-metodologias-ativas-05.jpg){fig-alt="Professor apresenta um modelo de neurônio em tela interativa"}
+
+![Professores participantes](../fotos/2026-05-projeto-move-metodologias-ativas-06.jpg){fig-alt="Professoras do Ensino Médio reunidas no encontro"}
+
+![Aprendizagem baseada em jogos](../fotos/2026-05-projeto-move-metodologias-ativas-07.jpg){fig-alt="Mesa com materiais e jogos usados nas atividades"}
+
+![Troca de experiências](../fotos/2026-05-projeto-move-metodologias-ativas-08.jpg){fig-alt="Professoras participantes do Projeto MOVE"}
+
+![Entrega no encontro](../fotos/2026-05-projeto-move-metodologias-ativas-09.jpg){fig-alt="Participantes do Projeto MOVE em momento de entrega"}
+:::

@@ -7,6 +7,7 @@ categories: ["Pesquisa", "Produção de Conhecimento"]
 status: "publicado"
 image: "fotos/2026-06-afycionados-por-ciencia-01.jpg"
 image-alt: "Card do Programa Afycionados por Ciência com o título do projeto, a linha de pesquisa, o orientador Fábio Araújo Gomes de Castro e o aluno Hudson Veiga de Carvalho"
+image-position: "center 50%"
 participantes: null
 horas: null
 publico: "Estudantes e docentes pesquisadores"
