@@ -1,0 +1,36 @@
+---
+title: "Reta Final para a Residência — aulões estratégicos do 12º período"
+description: "Programação do Internato Médico Afya para o 12º período, de 24 a 28 de agosto, com aulões por grande área e foco na preparação para a Residência Médica."
+date: 2026-08-24
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-08-reta-final-residencia-12-periodo.jpg"
+image-alt: "Card da programação Reta Final para a Residência do Internato Médico Afya, 12º período"
+participantes: null
+horas: null
+publico: "Estudantes do 12º período (internato)"
+cursos: ["Medicina"]
+local: "Afya Ipatinga · auditório e salas 6 e 12"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+::: {.acao-figura}
+![Programação Reta Final para a Residência](../fotos/2026-08-reta-final-residencia-12-periodo.jpg){fig-alt="Card do Internato Médico Afya com a programação Reta Final para a Residência: aulões estratégicos e capacitação intensiva para o 12º período, de 24 a 28 de agosto, com APS, Cirurgia Geral, Pediatria, Clínica Médica e U.E., e Ginecologia e Obstetrícia"}
+:::
+
+## Aulões por grande área
+
+Na reta final do internato, o **12º período** recebeu uma semana de **aulões estratégicos e capacitação intensiva** voltada à preparação para a Residência Médica. Cada dia foi dedicado a uma grande área, com participação obrigatória dos estudantes que estavam no rodízio correspondente:
+
+| Data | Horário | Grande área | Professor(a) | Local |
+|---|---|---|---|---|
+| 24/08 (segunda) | 17h30–19h30 | APS | Prof.ª Ivone e Prof.ª Aiane | Auditório |
+| 25/08 (terça) | 18h–22h | Cirurgia Geral | Prof. Juliano | Auditório |
+| 26/08 (quarta) | 17h–21h | Pediatria | Prof. Átila | Sala 12 |
+| 27/08 (quinta) | 18h30–20h30 | U.E. e Clínica Médica | Prof. Norberto | Sala 6 |
+| 28/08 (sexta) | 8h–12h | Ginecologia e Obstetrícia | Prof. Renilton | Auditório |
+
+A programação especial incluiu ainda o **Evento MEDCEL**, em 31/08, das 17h às 19h, com os grupos de discussão desse horário direcionados ao evento, e a retomada dos GDs conforme a escala regular do internato em 01/09.
+
+Organizar a revisão por área e por rodízio aproxima o estudo do que o estudante está vivendo no campo de prática e ajuda a transformar o fim do curso em preparação direcionada para as provas de residência e para o ENAMED.

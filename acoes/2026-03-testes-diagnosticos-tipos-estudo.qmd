@@ -1,0 +1,32 @@
+---
+title: "Palestra e oficina ENAMED — Testes diagnósticos e tipos de estudo"
+description: "Encontro do Trajetória ENAMED com a Dra. Ana Carolina Lisbôa sobre como acertar questões de testes diagnósticos e tipos de estudo na prática clínica."
+date: 2026-03-30
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-03-testes-diagnosticos-tipos-estudo.jpg"
+image-alt: "Card da palestra Testes diagnósticos e tipos de estudo, com a Dra. Ana Carolina Lisbôa"
+participantes: null
+horas: null
+publico: "Estudantes do internato (10º período com agenda liberada)"
+cursos: ["Medicina"]
+local: "Auditório · Afya Ipatinga"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+::: {.acao-figura}
+![Card da palestra Testes diagnósticos e tipos de estudo](../fotos/2026-03-testes-diagnosticos-tipos-estudo.jpg){fig-alt="Card do Trajetória ENAMED 2026: palestra Testes diagnósticos e tipos de estudo — como acertar questões na prática clínica, com a Dra. Ana Carolina Lisbôa, em 30 de março, às 18h, no auditório, exclusiva para o internato"}
+:::
+
+## Epidemiologia aplicada à prova e à prática
+
+Dentro do programa **Trajetória ENAMED 2026**, a **Dra. Ana Carolina Lisbôa** conduziu a palestra e oficina **"Testes diagnósticos e tipos de estudo: como acertar questões na prática clínica"**, em **30 de março de 2026**, às **18h**, no auditório da Afya Ipatinga. O encontro foi exclusivo para os estudantes do internato, com o 10º período liberado na agenda, e teve inscrição prévia por formulário.
+
+Questões sobre sensibilidade, especificidade, valores preditivos e desenhos de estudo aparecem com frequência no ENAMED e exigem mais do que memorizar fórmulas: o estudante precisa reconhecer, no enunciado, qual pergunta clínica está sendo feita e qual tipo de estudo responde a ela. A oficina trabalhou esse raciocínio a partir da prática clínica, aproximando a epidemiologia das decisões que o futuro médico toma ao pedir e interpretar um exame.
+
+## Registro
+
+::: {.acao-figura}
+![Oficina ENAMED 2026 — tipos de estudo e testes diagnósticos](../fotos/2026-03-testes-diagnosticos-tipos-estudo-01.jpg){fig-alt="Montagem de fotos da Oficina ENAMED 2026 sobre tipos de estudo e testes diagnósticos, com a palestrante e os estudantes no auditório"}
+:::

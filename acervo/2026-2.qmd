@@ -178,6 +178,11 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-09-vitrine-soi-participacao-nacional.html">Participação nacional — Vitrine do SOI</a></h3><p>Participação da Afya Ipatinga em encontro nacional que inaugurou a Vitrine do SOI, com demonstração de modelos e jogos aplicados às estações de laboratório.</p></div>
 </article>
 <article class="action-card">
+  <a class="card-image" href="../acoes/2026-09-noite-da-pizza-enamed.html"><img src="../fotos/2026-09-noite-da-pizza-enamed.jpg" alt="Card da Noite de Pizza para os alunos do 12º período, com convite aos mentores do ENAMED" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">10/09/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-09-noite-da-pizza-enamed.html">Noite da Pizza — 12º período e mentores do ENAMED</a></h3><p>Momento de apoio e confraternização com os estudantes do 12º período e os mentores do Projeto ENAMED, às vésperas da prova oficial.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-09-atualizacoes-atenahub.html"><img src="../fotos/2026-09-atualizacoes-atenahub-card.png" alt="Card Atualizações do AtenaHub, realizado em 8 de setembro de 2026" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">08/09/2026</div><span class="tag">Formação Docente</span><span class="tag">Tecnologias Educacionais</span>
   <h3><a href="../acoes/2026-09-atualizacoes-atenahub.html">Atualizações do AtenaHub</a></h3><p>Ação de formação docente para apresentar novidades, melhorias e possibilidades pedagógicas da plataforma AtenaHub.</p></div>
@@ -231,6 +236,11 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <a class="card-image" href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html"><img src="../fotos/hero-workshop-demo.png" alt="Capacitação em Ortopedia para a Atenção Primária" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">28/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
   <h3><a href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html">Capacitação em Ortopedia para a Atenção Primária</a></h3><p>Capacitação para médicos da Atenção Primária à Saúde, realizada em parceria com a Prefeitura de Ipatinga.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-reta-final-residencia-12-periodo.html"><img src="../fotos/2026-08-reta-final-residencia-12-periodo.jpg" alt="Card da programação Reta Final para a Residência do Internato Médico Afya, 12º período" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">24/08/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-08-reta-final-residencia-12-periodo.html">Reta Final para a Residência — aulões estratégicos do 12º período</a></h3><p>Programação do Internato Médico Afya para o 12º período, de 24 a 28 de agosto, com aulões por grande área e foco na preparação para a Residência Médica.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-08-docencia-em-foco-ia-pesquisa.html"><img src="../fotos/2026-08-docencia-em-foco.jpg" alt="Arte da série Docência em Foco do NAPED Ipatinga com luminária, livros e materiais do mês" loading="lazy"></a>

@@ -1,0 +1,26 @@
+---
+title: "Noite da Pizza — 12º período e mentores do ENAMED"
+description: "Momento de apoio e confraternização com os estudantes do 12º período e os mentores do Projeto ENAMED, às vésperas da prova oficial."
+date: 2026-09-10
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-09-noite-da-pizza-enamed.jpg"
+image-alt: "Card da Noite de Pizza para os alunos do 12º período, com convite aos mentores do ENAMED"
+participantes: null
+horas: null
+publico: "Estudantes do 12º período e mentores do ENAMED"
+cursos: ["Medicina"]
+local: "Papa Pizza · Bom Retiro, Ipatinga"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+::: {.acao-figura}
+![Card da Noite de Pizza](../fotos/2026-09-noite-da-pizza-enamed.jpg){fig-alt="Card da Afya Ipatinga convidando os alunos do 12º período e os mentores do ENAMED para a Noite de Pizza, em 10 de setembro, a partir das 19h30, na Papa Pizza"}
+:::
+
+## Apoio às vésperas da prova
+
+Na quarta-feira, **10 de setembro de 2026**, a partir das **19h30**, os estudantes do **12º período** foram convidados para uma **Noite de Pizza** na Papa Pizza, no bairro Bom Retiro. O convite foi estendido aos **mentores do Projeto ENAMED**, que acompanharam os estudantes ao longo da preparação.
+
+O encontro aconteceu a poucos dias da prova oficial do ENAMED, marcada para 13 de setembro. Depois de simulados, aulões e encontros de mentoria, a proposta foi oferecer um momento para relaxar, celebrar o caminho percorrido e recarregar as energias — reconhecendo que o cuidado com o estudante também faz parte da preparação.

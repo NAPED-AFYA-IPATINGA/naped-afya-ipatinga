@@ -21,6 +21,11 @@ description: "Ações do NAPED Afya Ipatinga em agosto de 2026."
   <h3><a href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html">Capacitação em Ortopedia para a Atenção Primária</a></h3><p>Capacitação para médicos da Atenção Primária à Saúde, realizada em parceria com a Prefeitura de Ipatinga.</p></div>
 </article>
 <article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-reta-final-residencia-12-periodo.html"><img src="../fotos/2026-08-reta-final-residencia-12-periodo.jpg" alt="Card da programação Reta Final para a Residência do Internato Médico Afya, 12º período" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">24/08/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-08-reta-final-residencia-12-periodo.html">Reta Final para a Residência — aulões estratégicos do 12º período</a></h3><p>Programação do Internato Médico Afya para o 12º período, de 24 a 28 de agosto, com aulões por grande área e foco na preparação para a Residência Médica.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-08-docencia-em-foco-ia-pesquisa.html"><img src="../fotos/2026-08-docencia-em-foco.jpg" alt="Arte da série Docência em Foco do NAPED Ipatinga com luminária, livros e materiais do mês" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">20/08/2026</div><span class="tag">Formação Docente</span><span class="tag">Produção de Conhecimento</span>
   <h3><a href="../acoes/2026-08-docencia-em-foco-ia-pesquisa.html">Docência em Foco (Agosto) — IA em Pesquisas e Publicações Acadêmicas</a></h3><p>Edição de agosto da série Docência em Foco sobre o uso da Inteligência Artificial em pesquisas e publicações acadêmicas.</p></div>
