@@ -6,6 +6,7 @@ categories: ["Formação Docente", "Comunicação Institucional"]
 status: "publicado"
 image: "fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg"
 image-alt: "Foto coletiva da equipe docente e do NAPED na Semana de Desenvolvimento Docente da Afya Ipatinga"
+image-position: "center 55%"
 participantes: null
 horas: null
 minutos-capacitacao: 360

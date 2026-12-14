@@ -6,6 +6,7 @@ categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
 status: "publicado"
 image: "fotos/2026-08-reuniao-especialistas-eixo-coordenacao.jpg"
 image-alt: "Especialistas e coordenação reunidos em torno da mesa"
+image-position: "center 60%"
 participantes: null
 horas: null
 publico: "Especialistas de eixo e coordenação acadêmica"

@@ -6,6 +6,7 @@ categories: ["Formação Docente", "Produção de Conhecimento"]
 status: "publicado"
 image: "fotos/2026-09-cobem-marita-novais-01.png"
 image-alt: "Docente Marita Novais no 64º Congresso Brasileiro de Educação Médica"
+image-position: "center 72%"
 participantes: 1
 horas: null
 publico: "Docentes"

@@ -10,7 +10,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
 <h2 id="s2026-1">2026.1 · Primeiro semestre</h2>
 <p class="filter-note">Janeiro a junho de 2026 · 39 ações</p>
 <div class="action-grid"><article class="action-card">
-  <a class="card-image" href="../acoes/2026-06-27-curso-acls.html"><img src="../fotos/2026-06-27-curso-acls-01.jpg" alt="Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-06-27-curso-acls.html"><img src="../fotos/2026-06-27-curso-acls-01.jpg" alt="Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS" style="object-position: center 38%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">27/06/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Metodologias Ativas</span>
   <h3><a href="../acoes/2026-06-27-curso-acls.html">Curso de ACLS — Suporte Avançado de Vida em Cardiologia</a></h3><p>Curso de ACLS de 27 de junho a 2 de julho, com teoria e simulações realísticas de emergências cardiovasculares.</p></div>
 </article>
@@ -20,7 +20,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-06-01-afya-em-acao-meio-ambiente.html">Afya em Ação pelo Meio Ambiente</a></h3><p>Manhã de 1º de junho sobre sustentabilidade e gestão ambiental, com a participação do Corpo de Bombeiros.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-06-afya-clima-copa-do-mundo.html"><img src="../fotos/2026-06-afya-clima-copa-do-mundo-01.jpg" alt="Colaboradores vestidos de verde e amarelo reunidos com a bandeira do Brasil" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-06-afya-clima-copa-do-mundo.html"><img src="../fotos/2026-06-afya-clima-copa-do-mundo-01.jpg" alt="Colaboradores vestidos de verde e amarelo reunidos com a bandeira do Brasil" style="object-position: center 50%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Integração</span><span class="tag">Valorização Profissional</span>
   <h3><a href="../acoes/2026-06-afya-clima-copa-do-mundo.html">Afya Ipatinga no clima da Copa do Mundo</a></h3><p>Colaboradores do administrativo vestidos com as cores do Brasil em dia de jogo da Seleção na Copa do Mundo de 2026.</p></div>
 </article>
@@ -30,7 +30,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-06-afycionados-por-ciencia.html">Afycionados por Ciência 2026 — projeto aprovado em POCUS</a></h3><p>Projeto de pesquisa sobre soluções de baixo custo em ultrassonografia point-of-care, orientado pelo prof. Fábio Araújo, aprovado no Programa Afycionados por Ciência.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html"><img src="../fotos/2026-06-atendimento-prof-pedro-sistemas-01.jpg" alt="Selfie do prof. Pedro com integrante da equipe NAPED durante o atendimento" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html"><img src="../fotos/2026-06-atendimento-prof-pedro-sistemas-01.jpg" alt="Selfie do prof. Pedro com integrante da equipe NAPED durante o atendimento" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html">Atendimento docente — acesso aos sistemas Afya</a></h3><p>Atendimento individual do NAPED ao prof. Pedro para orientar o acesso aos sistemas da Afya.</p></div>
 </article>
@@ -40,7 +40,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-06-projetos-piepe.html">Apresentação dos projetos do PIEPE</a></h3><p>Apresentação, no 7 de Outubro, dos projetos do PIEPE desenvolvidos por estudantes do 2º ao 7º período.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-05-projeto-move-metodologias-ativas.html"><img src="../fotos/2026-05-projeto-move-metodologias-ativas-02.png" alt="Participantes reunidos em encontro do Projeto MOVE na Afya Ipatinga" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-05-projeto-move-metodologias-ativas.html"><img src="../fotos/2026-05-projeto-move-metodologias-ativas-02.png" alt="Participantes reunidos em encontro do Projeto MOVE na Afya Ipatinga" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">30/05/2026</div><span class="tag">Formação Docente</span><span class="tag">Metodologias Ativas</span><span class="tag">Tecnologias Educacionais</span>
   <h3><a href="../acoes/2026-05-projeto-move-metodologias-ativas.html">Projeto MOVE — Oficinas de metodologias ativas</a></h3><p>Encontro do Projeto MOVE com oficinas sobre NotebookLM e aprendizagem em pequenos grupos, promovido pela equipe NAPED.</p></div>
 </article>
@@ -65,7 +65,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-05-18-naped-day-docentes-palestrantes.html">NAPED Day 2026 — docentes da Afya Ipatinga como palestrantes</a></h3><p>Em 18 de maio, as professoras Ana Carolina Lisboa e Rafaela Drumond Araújo palestraram no NAPED Day 2026.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-05-07-naped-day-dia-d.html"><img src="../fotos/2026-05-07-naped-day-dia-d-01.jpg" alt="Grupo de docentes e equipe reunidos com brindes do NAPED Day" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-05-07-naped-day-dia-d.html"><img src="../fotos/2026-05-07-naped-day-dia-d-01.jpg" alt="Grupo de docentes e equipe reunidos com brindes do NAPED Day" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">07/05/2026</div><span class="tag">Formação Docente</span><span class="tag">Inovação Pedagógica</span>
   <h3><a href="../acoes/2026-05-07-naped-day-dia-d.html">NAPED Day 2026 — Dia D na Afya Ipatinga</a></h3><p>Apresentação, em 7 de maio, da programação do NAPED Day 2026, com o tema Inteligência Artificial e Docência Sustentável.</p></div>
 </article>
@@ -75,7 +75,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-05-divulgacao-xxii-jornada-academica.html">Divulgação da XXII Jornada Acadêmica da Saúde — submissão de resumos</a></h3><p>Divulgação do edital da XXII Jornada Acadêmica da Saúde, com submissão de resumos até 10 de junho.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-04-24-treinamento-canvas-piepe.html"><img src="../fotos/2026-04-24-treinamento-canvas-piepe-01.jpg" alt="Selfie de docentes na sala de informática durante o treinamento de Canvas e PIEPE" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-04-24-treinamento-canvas-piepe.html"><img src="../fotos/2026-04-24-treinamento-canvas-piepe-01.jpg" alt="Selfie de docentes na sala de informática durante o treinamento de Canvas e PIEPE" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">24/04/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
   <h3><a href="../acoes/2026-04-24-treinamento-canvas-piepe.html">Treinamento de Canvas e PIEPE</a></h3><p>Treinamento de 24 de abril, na sala de informática, sobre o Canvas e a organização do PIEPE.</p></div>
 </article>
@@ -85,7 +85,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-04-07-reuniao-online-preceptores.html">Reunião on-line com os preceptores — benefícios, SAEME e pós-graduação</a></h3><p>Encontro on-line de 7 de abril com os preceptores do curso de Medicina e contato permanente sobre a pós-graduação, indicador do SAEME.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html"><img src="../fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg" alt="Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html"><img src="../fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg" alt="Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar" style="object-position: center 30%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">31/03/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
   <h3><a href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html">Treinamento da Prefeitura — Planejamento Familiar e Contracepção</a></h3><p>Capacitação de 31 de março para profissionais de saúde de Ipatinga, conduzida pela profa. Renata Xavier, do NAPED.</p></div>
 </article>
@@ -100,7 +100,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-03-testes-diagnosticos-tipos-estudo.html">Palestra e oficina ENAMED — Testes diagnósticos e tipos de estudo</a></h3><p>Encontro do Trajetória ENAMED com a Dra. Ana Carolina Lisbôa sobre como acertar questões de testes diagnósticos e tipos de estudo na prática clínica.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html"><img src="../fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg" alt="Professoras sorriem em selfie durante o curso de Excel na sala de informática" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html"><img src="../fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg" alt="Professoras sorriem em selfie durante o curso de Excel na sala de informática" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">27/03/2026</div><span class="tag">Formação Docente</span><span class="tag">Tecnologias Educacionais</span>
   <h3><a href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html">Curso de Excel e atendimentos aos docentes</a></h3><p>Curso de Excel para professores em 27 de março e atendimentos sobre sistema de avaliação, Portal do Professor e Mini-CEX nas Clínicas Integradas.</p></div>
 </article>
@@ -135,7 +135,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-03-preparacao-acreditacao-saeme.html">Preparação para a acreditação SAEME</a></h3><p>Ações do NAPED para envolver os docentes no processo de acreditação SAEME, com material de estudo, podcast e questionário.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-03-treinamento-canvas-qstione-itens.html"><img src="../fotos/2026-03-treinamento-canvas-qstione-itens-01.jpg" alt="Selfie de duas professoras durante o treinamento de Canvas, Qstione e itens" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-03-treinamento-canvas-qstione-itens.html"><img src="../fotos/2026-03-treinamento-canvas-qstione-itens-01.jpg" alt="Selfie de duas professoras durante o treinamento de Canvas, Qstione e itens" style="object-position: center 40%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
   <h3><a href="../acoes/2026-03-treinamento-canvas-qstione-itens.html">Treinamento Canvas, Qstione e itens com a profa. Thaygra</a></h3><p>Treinamentos organizados pelo NAPED a pedido dos docentes sobre Canvas, a plataforma Qstione e a elaboração de itens.</p></div>
 </article>
@@ -160,7 +160,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-02-afya-folia-sala-professores.html">Afya Folia — Carnaval na sala dos professores</a></h3><p>Decoração de Carnaval preparada pelo NAPED na sala dos professores em fevereiro de 2026.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html"><img src="../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg" alt="Integrantes do NAPED e docentes reunidas para foto" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html"><img src="../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg" alt="Integrantes do NAPED e docentes reunidas para foto" style="object-position: center 30%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html">Atendimentos aos docentes — IESC, APG e Canvas</a></h3><p>Bate-papo sobre o IESC e apoio individual aos professores na condução da APG e no uso do Canvas.</p></div>
 </article>
@@ -180,12 +180,12 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-02-mentoria-enamed-primeiro-encontro.html">Mentoria ENAMED — 1º encontro com o docente mentor</a></h3><p>Início da Mentoria ENAMED em 2026.1: convite ao primeiro encontro e encontros quinzenais dos 13 mentores com seus grupos de estudantes.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-02-pratica-sonosim-estudantes.html"><img src="../fotos/2026-02-pratica-sonosim-estudantes-01.jpg" alt="Estudantes de jaleco acompanham a prática com o simulador SonoSim" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-02-pratica-sonosim-estudantes.html"><img src="../fotos/2026-02-pratica-sonosim-estudantes-01.jpg" alt="Estudantes de jaleco acompanham a prática com o simulador SonoSim" style="object-position: center 15%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
   <h3><a href="../acoes/2026-02-pratica-sonosim-estudantes.html">Prática com SonoSim — estudantes de Medicina</a></h3><p>Primeiras aulas práticas dos estudantes com o simulador de ultrassonografia SonoSim, após o treinamento dos docentes.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-02-reuniao-especialistas-sdd-mentoria.html"><img src="../fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg" alt="Especialistas de eixo e equipe do NAPED reunidas em torno da mesa" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-02-reuniao-especialistas-sdd-mentoria.html"><img src="../fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg" alt="Especialistas de eixo e equipe do NAPED reunidas em torno da mesa" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-02-reuniao-especialistas-sdd-mentoria.html">Reunião com as especialistas — alinhamento da SDD e da Mentoria ENAMED</a></h3><p>Encontro do NAPED com as especialistas de eixo para alinhar a Semana de Desenvolvimento Docente e o projeto de Mentoria ENAMED.</p></div>
 </article>
@@ -195,12 +195,12 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-01-boas-vindas-semestre-comunicacao-visual.html">Boas-vindas ao semestre 2026.1 e comunicação visual com os professores</a></h3><p>Recepção aos professores no início do semestre 2026.1, com mensagens na sala dos professores, calendário institucional e reconhecimento pelo conceito 4 no ENAMED 2025.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-01-sdd-semana-desenvolvimento-docente-2026-1.html"><img src="../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos para foto durante a Semana de Desenvolvimento Docente" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-01-sdd-semana-desenvolvimento-docente-2026-1.html"><img src="../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos para foto durante a Semana de Desenvolvimento Docente" style="object-position: center 40%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/01/2026</div><span class="tag">Formação Docente</span><span class="tag">Desenvolvimento Docente</span>
   <h3><a href="../acoes/2026-01-sdd-semana-desenvolvimento-docente-2026-1.html">SDD — Semana de Desenvolvimento Docente 2026.1</a></h3><p>Registros da Semana de Desenvolvimento Docente que preparou os professores de Medicina para o semestre 2026.1.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html"><img src="../fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html"><img src="../fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">06/12/2025</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html">Reunião geral de alinhamento 2026.1 — docentes de Medicina</a></h3><p>Reunião geral com os docentes de Medicina para preparar o semestre 2026.1, com falas da direção, apresentação da CPA e do NPS e oficinas práticas de Qstione, Canvas/RM e COPPEXI.</p></div>
 </article></div>
@@ -227,7 +227,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-11-afya-intelligence.html">Afya Intelligence no apoio ao trabalho docente</a></h3><p>Conheça a plataforma que reúne indicadores acadêmicos e recursos de inteligência artificial para apoiar o acompanhamento e o planejamento no curso de Medicina.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-11-alinhamento-afya-intelligence-memorial.html"><img src="../fotos/2026-11-alinhamento-afya-intelligence-memorial.jpg" alt="Integrantes das equipes diante de uma apresentação sobre o Afya Intelligence na Afya Ipatinga" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-11-alinhamento-afya-intelligence-memorial.html"><img src="../fotos/2026-11-alinhamento-afya-intelligence-memorial.jpg" alt="Integrantes das equipes diante de uma apresentação sobre o Afya Intelligence na Afya Ipatinga" style="object-position: center 65%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">Registro institucional</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Gestão Pedagógica</span><span class="tag">Articulação Institucional</span>
   <h3><a href="../acoes/2026-11-alinhamento-afya-intelligence-memorial.html">Coordenação, NED e NAPED alinham o uso do Afya Intelligence no Memorial</a></h3><p>Reunião da Coordenação Acadêmica de Medicina com o NED e o NAPED da Afya Ipatinga sobre o uso do Afya Intelligence no Memorial Acadêmico.</p></div>
 </article>
@@ -242,7 +242,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-11-formacao-equipe-naped-okrs.html">Formação da equipe do NAPED em OKRs, indicadores e gestão ágil</a></h3><p>Conclusão da jornada formativa voltada a objetivos, indicadores, processos ágeis e comunicação de resultados.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-11-basemed-sistema-digestorio.html"><img src="../fotos/2026-11-basemed-sistema-digestorio-01.png" alt="Estudantes trabalham com modelos anatômicos e esquemas do sistema digestório em atividade do BASEMED" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-11-basemed-sistema-digestorio.html"><img src="../fotos/2026-11-basemed-sistema-digestorio-01.png" alt="Estudantes trabalham com modelos anatômicos e esquemas do sistema digestório em atividade do BASEMED" style="object-position: center 35%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">10/11/2026</div><span class="tag">Bases Biológicas</span><span class="tag">Sistemas Orgânicos Integrados</span><span class="tag">Metodologias Ativas</span>
   <h3><a href="../acoes/2026-11-basemed-sistema-digestorio.html">BASEMED — Estações de aprendizagem do sistema digestório</a></h3><p>Atividade prática do BASEMED sobre anatomia, fisiologia e integração metabólica do sistema digestório, realizada em 10 de novembro de 2026.</p></div>
 </article>
@@ -277,12 +277,12 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-10-basemed-hematose-escrita-cientifica.html">BASEMED — Hematose, integração biológica e escrita científica</a></h3><p>Atividade formativa do BASEMED que integrou sistemas respiratório e circulatório, metabolismo energético e elaboração de respostas discursivas.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-10-acelera-lider-ipatinga.html"><img src="../fotos/2026-10-acelera-lider-02.png" alt="Equipe da Afya Ipatinga reunida durante o treinamento Acelera Líder" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-10-acelera-lider-ipatinga.html"><img src="../fotos/2026-10-acelera-lider-02.png" alt="Equipe da Afya Ipatinga reunida durante o treinamento Acelera Líder" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">19/10/2026</div><span class="tag">Liderança e Gestão</span><span class="tag">Desenvolvimento Institucional</span>
   <h3><a href="../acoes/2026-10-acelera-lider-ipatinga.html">Acelera Líder — desenvolvimento de lideranças em Ipatinga</a></h3><p>Treinamento institucional de desenvolvimento de lideranças, realizado com participação de setores técnico-administrativos e parceria do NAPED com a coordenação.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-10-premiacao-docente.html"><img src="../fotos/2026-10-premiacao-docente-01.png" alt="Docente recebendo certificado de reconhecimento em premiação da Afya Ipatinga" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-10-premiacao-docente.html"><img src="../fotos/2026-10-premiacao-docente-01.png" alt="Docente recebendo certificado de reconhecimento em premiação da Afya Ipatinga" style="object-position: center 35%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">19/10/2026</div><span class="tag">Valorização Docente</span><span class="tag">Reconhecimento Institucional</span>
   <h3><a href="../acoes/2026-10-premiacao-docente.html">Valorização do profissional — Premiação docente</a></h3><p>Reconhecimento aos docentes de Enfermagem e Medicina da Afya Ipatinga, organizado por faixas de avaliações registradas.</p></div>
 </article>
@@ -292,7 +292,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-10-acreditacao-saeme-naped-institucional.html">Afya Ipatinga celebra acreditação SAEME</a></h3><p>Ação integrada do NAPED e do setor institucional para comunicar e valorizar a acreditação da Afya Ipatinga pelo SAEME-CFM.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-10-atendimentos-naped-corpo-docente.html"><img src="../fotos/2026-10-atendimentos-naped-corpo-docente.png" alt="Equipe reunida em registro fotográfico de atendimento e apoio do NAPED ao corpo docente da Afya Ipatinga" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-10-atendimentos-naped-corpo-docente.html"><img src="../fotos/2026-10-atendimentos-naped-corpo-docente.png" alt="Equipe reunida em registro fotográfico de atendimento e apoio do NAPED ao corpo docente da Afya Ipatinga" style="object-position: center 72%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">19/10/2026</div><span class="tag">Apoio Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-10-atendimentos-naped-corpo-docente.html">Atendimentos do NAPED junto ao corpo docente</a></h3><p>Registro de atendimento, escuta e apoio pedagógico do NAPED aos docentes da Afya Ipatinga.</p></div>
 </article>
@@ -322,7 +322,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-10-encontro-mentoria-gap-anemia.html">Encontro de Mentoria ENAMED — Gap de Anemia</a></h3><p>Encontro de mentoria do Projeto ENAMED sobre gap de anemia, conduzido por Marita de Novais Costa Salles de Almeida.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-10-openday-metodologias-ativas.html"><img src="../fotos/2026-10-openday-metodologias-ativas-01.png" alt="Professora do NAPED conduzindo atividade sobre metodologias ativas para estudantes durante o Open Day" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-10-openday-metodologias-ativas.html"><img src="../fotos/2026-10-openday-metodologias-ativas-01.png" alt="Professora do NAPED conduzindo atividade sobre metodologias ativas para estudantes durante o Open Day" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">05/10/2026</div><span class="tag">Formação Docente</span><span class="tag">Comunicação Institucional</span>
   <h3><a href="../acoes/2026-10-openday-metodologias-ativas.html">Open Day: metodologias ativas e aproximação com a comunidade</a></h3><p>Participação do NAPED no Open Day da Afya Ipatinga, com atividade sobre metodologias ativas para estudantes do 3º ano do Ensino Médio.</p></div>
 </article>
@@ -357,7 +357,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-09-xxii-jornada-academica-saude.html">XXII Jornada Acadêmica da Saúde</a></h3><p>Início da XXII Jornada Acadêmica da Saúde e do XII Congresso de Atualidades Médicas do Vale do Aço, com oficinas práticas e integração acadêmica.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-09-reuniao-alinhamento-equipe-naped.html"><img src="../fotos/2026-09-reuniao-alinhamento-naped.png" alt="Equipe do NAPED reunida em sala para alinhamento institucional" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-09-reuniao-alinhamento-equipe-naped.html"><img src="../fotos/2026-09-reuniao-alinhamento-naped.png" alt="Equipe do NAPED reunida em sala para alinhamento institucional" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">17/09/2026</div><span class="tag">Gestão Pedagógica</span><span class="tag">Comunicação Institucional</span>
   <h3><a href="../acoes/2026-09-reuniao-alinhamento-equipe-naped.html">Reunião de alinhamento da equipe NAPED</a></h3><p>Encontro da equipe para orientações sobre as Open Classes, seus processos de execução e outros alinhamentos pedagógicos e operacionais.</p></div>
 </article>
@@ -367,7 +367,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-09-treinamento-compartilhar-experiencias.html">Treinamento — Compartilhar experiências em eventos científicos</a></h3><p>Formação on-line para preceptores sobre produção, divulgação e compartilhamento de experiências em eventos científicos.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-09-participacao-64-cobem-marita-novais.html"><img src="../fotos/2026-09-cobem-marita-novais-01.png" alt="Docente Marita Novais no 64º Congresso Brasileiro de Educação Médica" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-09-participacao-64-cobem-marita-novais.html"><img src="../fotos/2026-09-cobem-marita-novais-01.png" alt="Docente Marita Novais no 64º Congresso Brasileiro de Educação Médica" style="object-position: center 50%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">17/09/2026</div><span class="tag">Formação Docente</span><span class="tag">Produção de Conhecimento</span>
   <h3><a href="../acoes/2026-09-participacao-64-cobem-marita-novais.html">Participação no 64º Congresso Brasileiro de Educação Médica</a></h3><p>A docente Marita Novais representou a Afya Ipatinga no 64º COBEM, realizado de 17 a 20 de setembro de 2026, na PUCRS, em Porto Alegre.</p></div>
 </article>
@@ -417,12 +417,12 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-09-feedback-mentoria-enamed.html">Feedback da Mentoria ENAMED</a></h3><p>Registro do retorno dos estudantes e mentores sobre a Mentoria ENAMED, às vésperas da prova.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-09-reuniao-quinzenal-alinhamento-naped.html"><img src="../fotos/2026-09-reuniao-quinzenal-alinhamento-naped.png" alt="Equipe NAPED reunida para alinhamento quinzenal" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-09-reuniao-quinzenal-alinhamento-naped.html"><img src="../fotos/2026-09-reuniao-quinzenal-alinhamento-naped.png" alt="Equipe NAPED reunida para alinhamento quinzenal" style="object-position: center 65%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/09/2026</div><span class="tag">Gestão Pedagógica</span><span class="tag">Comunicação Institucional</span>
   <h3><a href="../acoes/2026-09-reuniao-quinzenal-alinhamento-naped.html">Reunião quinzenal de alinhamento do NAPED</a></h3><p>Encontro quinzenal da equipe NAPED para alinhamento, planejamento e acompanhamento das ações pedagógicas.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-09-atendimento-canvas-equipe-naped.html"><img src="../fotos/2026-09-atendimento-canvas-equipe-naped.png" alt="Equipe NAPED reunida em atendimento sobre o Canvas" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-09-atendimento-canvas-equipe-naped.html"><img src="../fotos/2026-09-atendimento-canvas-equipe-naped.png" alt="Equipe NAPED reunida em atendimento sobre o Canvas" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/09/2026</div><span class="tag">Gestão Pedagógica</span><span class="tag">Tecnologias Educacionais</span>
   <h3><a href="../acoes/2026-09-atendimento-canvas-equipe-naped.html">Atendimento ao Canvas com a equipe NAPED</a></h3><p>Comprovação de atendimento e orientação à equipe acadêmica no uso do Canvas, com apoio do NAPED.</p></div>
 </article>
@@ -432,7 +432,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-09-mapeamento-olhar-docente-2026-2.html">Mapeamento Olhar Docente 2026.2</a></h3><p>Apresentação do diagnóstico institucional sobre desafios docentes e diretrizes de apoio pedagógico para o semestre 2026.2.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-09-reuniao-comite-enamed.html"><img src="../fotos/2026-09-reuniao-comite-enamed.png" alt="Integrantes do Comitê ENAMED reunidos na Afya Ipatinga" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-09-reuniao-comite-enamed.html"><img src="../fotos/2026-09-reuniao-comite-enamed.png" alt="Integrantes do Comitê ENAMED reunidos na Afya Ipatinga" style="object-position: center 70%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/09/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-09-reuniao-comite-enamed.html">Reunião do Comitê ENAMED</a></h3><p>Encontro do Comitê ENAMED para discutir, planejar e alinhar as ações institucionais de acompanhamento e preparação acadêmica.</p></div>
 </article>
@@ -497,7 +497,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-08-capacitacao-mentores-enamed.html">Mentoria ENAMED 2026 — estrutura do projeto e capacitação dos mentores</a></h3><p>Organização do projeto docente de mentoria para o ENAMED 2026 e capacitação dos professores mentores pelo NAPED.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-alinhamento-apg-2-periodo.html"><img src="../fotos/2026-08-alinhamento-apg-2-periodo.jpg" alt="Duas professoras trabalham juntas diante do computador na sala do NAPED" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-alinhamento-apg-2-periodo.html"><img src="../fotos/2026-08-alinhamento-apg-2-periodo.jpg" alt="Duas professoras trabalham juntas diante do computador na sala do NAPED" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-08-alinhamento-apg-2-periodo.html">Alinhamento de APG do 2º período</a></h3><p>Encontro do NAPED com docente do 2º período para alinhar a condução da Aprendizagem em Pequenos Grupos (APG).</p></div>
 </article>
@@ -507,17 +507,17 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-08-comunicacao-docentes-atendimento-naped.html">Comunicação com os docentes e horários de atendimento do NAPED</a></h3><p>Mensagens individuais aos professores, quadro de horários de atendimento presencial da equipe NAPED e passo a passo de acesso aos cursos do Canvas na UCA.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-ia-praticas-laboratorio.html"><img src="../fotos/2026-08-ia-praticas-laboratorio.jpg" alt="Duas professoras diante do computador durante atendimento sobre IA" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-ia-praticas-laboratorio.html"><img src="../fotos/2026-08-ia-praticas-laboratorio.jpg" alt="Duas professoras diante do computador durante atendimento sobre IA" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Inteligência Artificial</span><span class="tag">Desenvolvimento Docente</span>
   <h3><a href="../acoes/2026-08-ia-praticas-laboratorio.html">Atendimento docente: IA nas práticas de laboratório</a></h3><p>Atendimento individual do NAPED para demonstrar como usar inteligência artificial no planejamento das práticas de laboratório.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-reuniao-coordenacao-setores.html"><img src="../fotos/2026-08-reuniao-coordenacao-setores.jpg" alt="Equipe reunida em sala de reunião diante de uma projeção" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-reuniao-coordenacao-setores.html"><img src="../fotos/2026-08-reuniao-coordenacao-setores.jpg" alt="Equipe reunida em sala de reunião diante de uma projeção" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-08-reuniao-coordenacao-setores.html">Reunião com a coordenação acadêmica e todos os setores</a></h3><p>Encontro do NAPED com a coordenação acadêmica e os setores da instituição para alinhar o semestre 2026.2.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-reuniao-especialistas-eixo-coordenacao.html"><img src="../fotos/2026-08-reuniao-especialistas-eixo-coordenacao.jpg" alt="Especialistas e coordenação reunidos em torno da mesa" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-reuniao-especialistas-eixo-coordenacao.html"><img src="../fotos/2026-08-reuniao-especialistas-eixo-coordenacao.jpg" alt="Especialistas e coordenação reunidos em torno da mesa" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-08-reuniao-especialistas-eixo-coordenacao.html">Reunião com especialistas de eixo e coordenação</a></h3><p>Encontro do NAPED com os especialistas de eixo e a coordenação acadêmica para alinhar o trabalho pedagógico de 2026.2.</p></div>
 </article>
@@ -577,17 +577,17 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-07-reuniao-primeiro-ano-gaps.html">SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica</a></h3><p>Reunião de alinhamento sobre acolhimento, lacunas de aprendizagem e progressão acadêmica no primeiro ano.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-sdd-oficinas-formacao-docente.html"><img src="../fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Docentes reunidos durante a Semana de Desenvolvimento Docente da Afya Ipatinga" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-sdd-oficinas-formacao-docente.html"><img src="../fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Docentes reunidos durante a Semana de Desenvolvimento Docente da Afya Ipatinga" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">02/07/2026</div><span class="tag">Formação Docente</span><span class="tag">Tecnologias Educacionais</span><span class="tag">Pesquisa</span><span class="tag">Acolhimento e Permanência</span>
   <h3><a href="../acoes/2026-07-sdd-oficinas-formacao-docente.html">SDD — Oficinas de formação docente</a></h3><p>Programação integrada da SDD com oficinas sobre NotebookLM, produção científica e acolhimento, diversidade e permanência estudantil.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-boas-vindas-prof-carlos-augusto.html"><img src="../fotos/2026-07-boas-vindas-prof-carlos-augusto.jpg" alt="Novo professor Carlos Augusto com integrantes da equipe NAPED" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-boas-vindas-prof-carlos-augusto.html"><img src="../fotos/2026-07-boas-vindas-prof-carlos-augusto.jpg" alt="Novo professor Carlos Augusto com integrantes da equipe NAPED" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/07/2026</div><span class="tag">Acolhimento Docente</span><span class="tag">Desenvolvimento Docente</span>
   <h3><a href="../acoes/2026-07-boas-vindas-prof-carlos-augusto.html">Boas-vindas ao professor Carlos Augusto</a></h3><p>Acolhimento do NAPED ao novo professor Carlos Augusto, com apresentação da faculdade e da equipe.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-primeiro-simulado-trajetoria-enamed.html"><img src="../fotos/2026-07-simulado-trajetoria-enamed-01.png" alt="Estudantes realizando o primeiro simulado pós-férias do programa Trajetória ENAMED" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-primeiro-simulado-trajetoria-enamed.html"><img src="../fotos/2026-07-simulado-trajetoria-enamed-01.png" alt="Estudantes realizando o primeiro simulado pós-férias do programa Trajetória ENAMED" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/07/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
   <h3><a href="../acoes/2026-07-primeiro-simulado-trajetoria-enamed.html">Primeiro simulado pós-férias — Trajetória ENAMED</a></h3><p>Realização do primeiro simulado pós-férias do programa Trajetória ENAMED, voltado ao acompanhamento da evolução acadêmica e à preparação estratégica dos estudantes.</p></div>
 </article>
@@ -607,7 +607,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-07-sdd-enamed-exames-externos.html">SDD — ENAMED e exames externos</a></h3><p>Atividade da Semana de Desenvolvimento Docente sobre desafios, indicadores e compromisso com a formação do egresso.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-sdd-semana-desenvolvimento-docente.html"><img src="../fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Foto coletiva da equipe docente e do NAPED na Semana de Desenvolvimento Docente da Afya Ipatinga" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-sdd-semana-desenvolvimento-docente.html"><img src="../fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Foto coletiva da equipe docente e do NAPED na Semana de Desenvolvimento Docente da Afya Ipatinga" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/07/2026</div><span class="tag">Formação Docente</span><span class="tag">Comunicação Institucional</span>
   <h3><a href="../acoes/2026-07-sdd-semana-desenvolvimento-docente.html">SDD — Semana de Desenvolvimento Docente</a></h3><p>Identidade visual e programação da SDD 2026.1, com cards informativos da agenda, horários, atividades e responsáveis.</p></div>
 </article></div>

@@ -6,6 +6,7 @@ categories: ["Formação Docente", "Tecnologias Educacionais", "Pesquisa", "Acol
 status: "publicado"
 image: "fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg"
 image-alt: "Docentes reunidos durante a Semana de Desenvolvimento Docente da Afya Ipatinga"
+image-position: "center 55%"
 participantes: null
 horas: null
 minutos-capacitacao: 180

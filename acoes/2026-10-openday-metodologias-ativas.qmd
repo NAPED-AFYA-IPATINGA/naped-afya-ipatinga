@@ -7,6 +7,7 @@ categories: ["Formação Docente", "Comunicação Institucional"]
 status: "publicado"
 image: "fotos/2026-10-openday-metodologias-ativas-01.png"
 image-alt: "Professora do NAPED conduzindo atividade sobre metodologias ativas para estudantes durante o Open Day"
+image-position: "center 60%"
 participantes: null
 horas: null
 publico: "Estudantes do 3º ano do Ensino Médio e comunidade"

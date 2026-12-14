@@ -7,6 +7,7 @@ categories: ["Gestão Pedagógica", "Comunicação Institucional"]
 status: "publicado"
 image: "fotos/2026-09-reuniao-quinzenal-alinhamento-naped.png"
 image-alt: "Equipe NAPED reunida para alinhamento quinzenal"
+image-position: "center 65%"
 participantes: null
 horas: null
 publico: "Equipe NAPED"

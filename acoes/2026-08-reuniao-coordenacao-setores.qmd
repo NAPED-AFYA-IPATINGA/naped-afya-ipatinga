@@ -6,6 +6,7 @@ categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
 status: "publicado"
 image: "fotos/2026-08-reuniao-coordenacao-setores.jpg"
 image-alt: "Equipe reunida em sala de reunião diante de uma projeção"
+image-position: "center 60%"
 participantes: null
 horas: null
 publico: "Coordenação acadêmica e setores da Afya Ipatinga"

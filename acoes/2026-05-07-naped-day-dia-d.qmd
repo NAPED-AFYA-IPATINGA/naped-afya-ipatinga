@@ -6,6 +6,7 @@ categories: ["Formação Docente", "Inovação Pedagógica"]
 status: "publicado"
 image: "fotos/2026-05-07-naped-day-dia-d-01.jpg"
 image-alt: "Grupo de docentes e equipe reunidos com brindes do NAPED Day"
+image-position: "center 45%"
 participantes: null
 horas: null
 publico: "Docentes e equipe administrativa"

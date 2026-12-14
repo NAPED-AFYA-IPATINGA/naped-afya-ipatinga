@@ -6,6 +6,7 @@ categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
 status: "publicado"
 image: "fotos/2026-08-alinhamento-apg-2-periodo.jpg"
 image-alt: "Duas professoras trabalham juntas diante do computador na sala do NAPED"
+image-position: "center 60%"
 participantes: null
 horas: null
 publico: "Docentes do 2º período"

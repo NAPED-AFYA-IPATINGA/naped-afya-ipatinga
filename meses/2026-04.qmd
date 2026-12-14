@@ -6,7 +6,7 @@ description: "Ações do NAPED Afya Ipatinga em abril de 2026."
 <div class="page-kicker">Linha do tempo · 2026</div>
 
 <div class="action-grid"><article class="action-card">
-  <a class="card-image" href="../acoes/2026-04-24-treinamento-canvas-piepe.html"><img src="../fotos/2026-04-24-treinamento-canvas-piepe-01.jpg" alt="Selfie de docentes na sala de informática durante o treinamento de Canvas e PIEPE" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-04-24-treinamento-canvas-piepe.html"><img src="../fotos/2026-04-24-treinamento-canvas-piepe-01.jpg" alt="Selfie de docentes na sala de informática durante o treinamento de Canvas e PIEPE" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">24/04/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
   <h3><a href="../acoes/2026-04-24-treinamento-canvas-piepe.html">Treinamento de Canvas e PIEPE</a></h3><p>Treinamento de 24 de abril, na sala de informática, sobre o Canvas e a organização do PIEPE.</p></div>
 </article>

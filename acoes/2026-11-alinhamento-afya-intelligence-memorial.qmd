@@ -7,6 +7,7 @@ categories: ["Tecnologias Educacionais", "Gestão Pedagógica", "Articulação I
 status: "publicado"
 image: "fotos/2026-11-alinhamento-afya-intelligence-memorial.jpg"
 image-alt: "Integrantes das equipes diante de uma apresentação sobre o Afya Intelligence na Afya Ipatinga"
+image-position: "center 65%"
 participantes: null
 horas: null
 publico: "Coordenação Acadêmica de Medicina, NED e NAPED"

@@ -6,6 +6,7 @@ categories: ["Inteligência Artificial", "Desenvolvimento Docente"]
 status: "publicado"
 image: "fotos/2026-08-ia-praticas-laboratorio.jpg"
 image-alt: "Duas professoras diante do computador durante atendimento sobre IA"
+image-position: "center 60%"
 participantes: null
 horas: null
 publico: "Docentes de práticas de laboratório"

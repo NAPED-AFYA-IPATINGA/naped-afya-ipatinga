@@ -6,6 +6,7 @@ categories: ["Acolhimento Docente", "Desenvolvimento Docente"]
 status: "publicado"
 image: "fotos/2026-07-boas-vindas-prof-carlos-augusto.jpg"
 image-alt: "Novo professor Carlos Augusto com integrantes da equipe NAPED"
+image-position: "center 55%"
 participantes: null
 horas: null
 publico: "Novo docente"

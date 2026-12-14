@@ -11,7 +11,7 @@ description: "Ações do NAPED Afya Ipatinga em novembro de 2026."
   <h3><a href="../acoes/2026-11-afya-intelligence.html">Afya Intelligence no apoio ao trabalho docente</a></h3><p>Conheça a plataforma que reúne indicadores acadêmicos e recursos de inteligência artificial para apoiar o acompanhamento e o planejamento no curso de Medicina.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-11-alinhamento-afya-intelligence-memorial.html"><img src="../fotos/2026-11-alinhamento-afya-intelligence-memorial.jpg" alt="Integrantes das equipes diante de uma apresentação sobre o Afya Intelligence na Afya Ipatinga" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-11-alinhamento-afya-intelligence-memorial.html"><img src="../fotos/2026-11-alinhamento-afya-intelligence-memorial.jpg" alt="Integrantes das equipes diante de uma apresentação sobre o Afya Intelligence na Afya Ipatinga" style="object-position: center 65%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">Registro institucional</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Gestão Pedagógica</span><span class="tag">Articulação Institucional</span>
   <h3><a href="../acoes/2026-11-alinhamento-afya-intelligence-memorial.html">Coordenação, NED e NAPED alinham o uso do Afya Intelligence no Memorial</a></h3><p>Reunião da Coordenação Acadêmica de Medicina com o NED e o NAPED da Afya Ipatinga sobre o uso do Afya Intelligence no Memorial Acadêmico.</p></div>
 </article>
@@ -26,7 +26,7 @@ description: "Ações do NAPED Afya Ipatinga em novembro de 2026."
   <h3><a href="../acoes/2026-11-formacao-equipe-naped-okrs.html">Formação da equipe do NAPED em OKRs, indicadores e gestão ágil</a></h3><p>Conclusão da jornada formativa voltada a objetivos, indicadores, processos ágeis e comunicação de resultados.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-11-basemed-sistema-digestorio.html"><img src="../fotos/2026-11-basemed-sistema-digestorio-01.png" alt="Estudantes trabalham com modelos anatômicos e esquemas do sistema digestório em atividade do BASEMED" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-11-basemed-sistema-digestorio.html"><img src="../fotos/2026-11-basemed-sistema-digestorio-01.png" alt="Estudantes trabalham com modelos anatômicos e esquemas do sistema digestório em atividade do BASEMED" style="object-position: center 35%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">10/11/2026</div><span class="tag">Bases Biológicas</span><span class="tag">Sistemas Orgânicos Integrados</span><span class="tag">Metodologias Ativas</span>
   <h3><a href="../acoes/2026-11-basemed-sistema-digestorio.html">BASEMED — Estações de aprendizagem do sistema digestório</a></h3><p>Atividade prática do BASEMED sobre anatomia, fisiologia e integração metabólica do sistema digestório, realizada em 10 de novembro de 2026.</p></div>
 </article>

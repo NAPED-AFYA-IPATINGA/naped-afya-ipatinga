@@ -6,6 +6,7 @@ categories: ["Formação em Saúde", "Parcerias Institucionais"]
 status: "publicado"
 image: "fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg"
 image-alt: "Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar"
+image-position: "center 30%"
 participantes: null
 horas: null
 publico: "Profissionais de saúde da Prefeitura de Ipatinga"

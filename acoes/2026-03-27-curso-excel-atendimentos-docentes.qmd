@@ -6,6 +6,7 @@ categories: ["Formação Docente", "Tecnologias Educacionais"]
 status: "publicado"
 image: "fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg"
 image-alt: "Professoras sorriem em selfie durante o curso de Excel na sala de informática"
+image-position: "center 60%"
 participantes: null
 horas: null
 minutos-capacitacao: 120

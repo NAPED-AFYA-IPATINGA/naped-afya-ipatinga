@@ -7,6 +7,7 @@ categories: ["Apoio Docente", "Gestão Pedagógica"]
 status: "publicado"
 image: "fotos/2026-10-atendimentos-naped-corpo-docente.png"
 image-alt: "Equipe reunida em registro fotográfico de atendimento e apoio do NAPED ao corpo docente da Afya Ipatinga"
+image-position: "center 72%"
 participantes: null
 horas: null
 publico: "Corpo docente"

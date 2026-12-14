@@ -7,6 +7,7 @@ categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
 status: "publicado"
 image: "fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg"
 image-alt: "Integrantes do NAPED e docentes reunidas para foto"
+image-position: "center 30%"
 participantes: null
 horas: null
 publico: "Docentes de Medicina"

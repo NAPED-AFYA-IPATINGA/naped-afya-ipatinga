@@ -6,7 +6,7 @@ description: "Ações do NAPED Afya Ipatinga em junho de 2026."
 <div class="page-kicker">Linha do tempo · 2026</div>
 
 <div class="action-grid"><article class="action-card">
-  <a class="card-image" href="../acoes/2026-06-27-curso-acls.html"><img src="../fotos/2026-06-27-curso-acls-01.jpg" alt="Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-06-27-curso-acls.html"><img src="../fotos/2026-06-27-curso-acls-01.jpg" alt="Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS" style="object-position: center 38%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">27/06/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Metodologias Ativas</span>
   <h3><a href="../acoes/2026-06-27-curso-acls.html">Curso de ACLS — Suporte Avançado de Vida em Cardiologia</a></h3><p>Curso de ACLS de 27 de junho a 2 de julho, com teoria e simulações realísticas de emergências cardiovasculares.</p></div>
 </article>
@@ -16,7 +16,7 @@ description: "Ações do NAPED Afya Ipatinga em junho de 2026."
   <h3><a href="../acoes/2026-06-01-afya-em-acao-meio-ambiente.html">Afya em Ação pelo Meio Ambiente</a></h3><p>Manhã de 1º de junho sobre sustentabilidade e gestão ambiental, com a participação do Corpo de Bombeiros.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-06-afya-clima-copa-do-mundo.html"><img src="../fotos/2026-06-afya-clima-copa-do-mundo-01.jpg" alt="Colaboradores vestidos de verde e amarelo reunidos com a bandeira do Brasil" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-06-afya-clima-copa-do-mundo.html"><img src="../fotos/2026-06-afya-clima-copa-do-mundo-01.jpg" alt="Colaboradores vestidos de verde e amarelo reunidos com a bandeira do Brasil" style="object-position: center 50%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Integração</span><span class="tag">Valorização Profissional</span>
   <h3><a href="../acoes/2026-06-afya-clima-copa-do-mundo.html">Afya Ipatinga no clima da Copa do Mundo</a></h3><p>Colaboradores do administrativo vestidos com as cores do Brasil em dia de jogo da Seleção na Copa do Mundo de 2026.</p></div>
 </article>
@@ -26,7 +26,7 @@ description: "Ações do NAPED Afya Ipatinga em junho de 2026."
   <h3><a href="../acoes/2026-06-afycionados-por-ciencia.html">Afycionados por Ciência 2026 — projeto aprovado em POCUS</a></h3><p>Projeto de pesquisa sobre soluções de baixo custo em ultrassonografia point-of-care, orientado pelo prof. Fábio Araújo, aprovado no Programa Afycionados por Ciência.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html"><img src="../fotos/2026-06-atendimento-prof-pedro-sistemas-01.jpg" alt="Selfie do prof. Pedro com integrante da equipe NAPED durante o atendimento" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html"><img src="../fotos/2026-06-atendimento-prof-pedro-sistemas-01.jpg" alt="Selfie do prof. Pedro com integrante da equipe NAPED durante o atendimento" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html">Atendimento docente — acesso aos sistemas Afya</a></h3><p>Atendimento individual do NAPED ao prof. Pedro para orientar o acesso aos sistemas da Afya.</p></div>
 </article>

@@ -6,6 +6,7 @@ categories: ["Formação Docente", "Metodologias Ativas", "Tecnologias Educacion
 status: "publicado"
 image: "fotos/2026-05-projeto-move-metodologias-ativas-02.png"
 image-alt: "Participantes reunidos em encontro do Projeto MOVE na Afya Ipatinga"
+image-position: "center 45%"
 participantes: null
 horas: null
 publico: "Docentes participantes do Projeto MOVE"

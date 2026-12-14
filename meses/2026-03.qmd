@@ -6,7 +6,7 @@ description: "Ações do NAPED Afya Ipatinga em março de 2026."
 <div class="page-kicker">Linha do tempo · 2026</div>
 
 <div class="action-grid"><article class="action-card">
-  <a class="card-image" href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html"><img src="../fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg" alt="Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html"><img src="../fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg" alt="Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar" style="object-position: center 30%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">31/03/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
   <h3><a href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html">Treinamento da Prefeitura — Planejamento Familiar e Contracepção</a></h3><p>Capacitação de 31 de março para profissionais de saúde de Ipatinga, conduzida pela profa. Renata Xavier, do NAPED.</p></div>
 </article>
@@ -21,7 +21,7 @@ description: "Ações do NAPED Afya Ipatinga em março de 2026."
   <h3><a href="../acoes/2026-03-testes-diagnosticos-tipos-estudo.html">Palestra e oficina ENAMED — Testes diagnósticos e tipos de estudo</a></h3><p>Encontro do Trajetória ENAMED com a Dra. Ana Carolina Lisbôa sobre como acertar questões de testes diagnósticos e tipos de estudo na prática clínica.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html"><img src="../fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg" alt="Professoras sorriem em selfie durante o curso de Excel na sala de informática" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html"><img src="../fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg" alt="Professoras sorriem em selfie durante o curso de Excel na sala de informática" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">27/03/2026</div><span class="tag">Formação Docente</span><span class="tag">Tecnologias Educacionais</span>
   <h3><a href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html">Curso de Excel e atendimentos aos docentes</a></h3><p>Curso de Excel para professores em 27 de março e atendimentos sobre sistema de avaliação, Portal do Professor e Mini-CEX nas Clínicas Integradas.</p></div>
 </article>
@@ -56,7 +56,7 @@ description: "Ações do NAPED Afya Ipatinga em março de 2026."
   <h3><a href="../acoes/2026-03-preparacao-acreditacao-saeme.html">Preparação para a acreditação SAEME</a></h3><p>Ações do NAPED para envolver os docentes no processo de acreditação SAEME, com material de estudo, podcast e questionário.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-03-treinamento-canvas-qstione-itens.html"><img src="../fotos/2026-03-treinamento-canvas-qstione-itens-01.jpg" alt="Selfie de duas professoras durante o treinamento de Canvas, Qstione e itens" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-03-treinamento-canvas-qstione-itens.html"><img src="../fotos/2026-03-treinamento-canvas-qstione-itens-01.jpg" alt="Selfie de duas professoras durante o treinamento de Canvas, Qstione e itens" style="object-position: center 40%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
   <h3><a href="../acoes/2026-03-treinamento-canvas-qstione-itens.html">Treinamento Canvas, Qstione e itens com a profa. Thaygra</a></h3><p>Treinamentos organizados pelo NAPED a pedido dos docentes sobre Canvas, a plataforma Qstione e a elaboração de itens.</p></div>
 </article>

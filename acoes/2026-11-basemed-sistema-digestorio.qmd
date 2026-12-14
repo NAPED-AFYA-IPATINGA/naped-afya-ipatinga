@@ -6,6 +6,7 @@ categories: ["Bases Biológicas", "Sistemas Orgânicos Integrados", "Metodologia
 status: "publicado"
 image: "fotos/2026-11-basemed-sistema-digestorio-01.png"
 image-alt: "Estudantes trabalham com modelos anatômicos e esquemas do sistema digestório em atividade do BASEMED"
+image-position: "center 35%"
 participantes: null
 horas: null
 publico: "Estudantes de Medicina"

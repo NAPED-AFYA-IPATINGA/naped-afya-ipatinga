@@ -61,7 +61,7 @@ description: "Ações do NAPED Afya Ipatinga em agosto de 2026."
   <h3><a href="../acoes/2026-08-capacitacao-mentores-enamed.html">Mentoria ENAMED 2026 — estrutura do projeto e capacitação dos mentores</a></h3><p>Organização do projeto docente de mentoria para o ENAMED 2026 e capacitação dos professores mentores pelo NAPED.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-alinhamento-apg-2-periodo.html"><img src="../fotos/2026-08-alinhamento-apg-2-periodo.jpg" alt="Duas professoras trabalham juntas diante do computador na sala do NAPED" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-alinhamento-apg-2-periodo.html"><img src="../fotos/2026-08-alinhamento-apg-2-periodo.jpg" alt="Duas professoras trabalham juntas diante do computador na sala do NAPED" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-08-alinhamento-apg-2-periodo.html">Alinhamento de APG do 2º período</a></h3><p>Encontro do NAPED com docente do 2º período para alinhar a condução da Aprendizagem em Pequenos Grupos (APG).</p></div>
 </article>
@@ -71,17 +71,17 @@ description: "Ações do NAPED Afya Ipatinga em agosto de 2026."
   <h3><a href="../acoes/2026-08-comunicacao-docentes-atendimento-naped.html">Comunicação com os docentes e horários de atendimento do NAPED</a></h3><p>Mensagens individuais aos professores, quadro de horários de atendimento presencial da equipe NAPED e passo a passo de acesso aos cursos do Canvas na UCA.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-ia-praticas-laboratorio.html"><img src="../fotos/2026-08-ia-praticas-laboratorio.jpg" alt="Duas professoras diante do computador durante atendimento sobre IA" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-ia-praticas-laboratorio.html"><img src="../fotos/2026-08-ia-praticas-laboratorio.jpg" alt="Duas professoras diante do computador durante atendimento sobre IA" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Inteligência Artificial</span><span class="tag">Desenvolvimento Docente</span>
   <h3><a href="../acoes/2026-08-ia-praticas-laboratorio.html">Atendimento docente: IA nas práticas de laboratório</a></h3><p>Atendimento individual do NAPED para demonstrar como usar inteligência artificial no planejamento das práticas de laboratório.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-reuniao-coordenacao-setores.html"><img src="../fotos/2026-08-reuniao-coordenacao-setores.jpg" alt="Equipe reunida em sala de reunião diante de uma projeção" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-reuniao-coordenacao-setores.html"><img src="../fotos/2026-08-reuniao-coordenacao-setores.jpg" alt="Equipe reunida em sala de reunião diante de uma projeção" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-08-reuniao-coordenacao-setores.html">Reunião com a coordenação acadêmica e todos os setores</a></h3><p>Encontro do NAPED com a coordenação acadêmica e os setores da instituição para alinhar o semestre 2026.2.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-reuniao-especialistas-eixo-coordenacao.html"><img src="../fotos/2026-08-reuniao-especialistas-eixo-coordenacao.jpg" alt="Especialistas e coordenação reunidos em torno da mesa" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-reuniao-especialistas-eixo-coordenacao.html"><img src="../fotos/2026-08-reuniao-especialistas-eixo-coordenacao.jpg" alt="Especialistas e coordenação reunidos em torno da mesa" style="object-position: center 60%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-08-reuniao-especialistas-eixo-coordenacao.html">Reunião com especialistas de eixo e coordenação</a></h3><p>Encontro do NAPED com os especialistas de eixo e a coordenação acadêmica para alinhar o trabalho pedagógico de 2026.2.</p></div>
 </article>

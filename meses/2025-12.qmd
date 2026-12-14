@@ -6,7 +6,7 @@ description: "Ações do NAPED Afya Ipatinga em dezembro de 2025."
 <div class="page-kicker">Linha do tempo · 2025</div>
 
 <div class="action-grid"><article class="action-card">
-  <a class="card-image" href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html"><img src="../fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html"><img src="../fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento" style="object-position: center 45%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">06/12/2025</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html">Reunião geral de alinhamento 2026.1 — docentes de Medicina</a></h3><p>Reunião geral com os docentes de Medicina para preparar o semestre 2026.1, com falas da direção, apresentação da CPA e do NPS e oficinas práticas de Qstione, Canvas/RM e COPPEXI.</p></div>
 </article></div>

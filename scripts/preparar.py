@@ -98,12 +98,18 @@ def badges(record: dict) -> str:
     return "".join(f'<span class="tag">{escape(str(category))}</span>' for category in record["categories"])
 
 
+def position_style(record: dict) -> str:
+    """Enquadramento da capa: fotos centralizam nas pessoas; artes seguem pelo topo (título)."""
+    position = str(record.get("image-position") or "").strip()
+    return f' style="object-position: {escape(position)}"' if position else ""
+
+
 def action_card(record: dict, from_dir: Path = ROOT) -> str:
     image = record.get("image") or "fotos/hero-workshop-demo.png"
     image_path = image if from_dir == ROOT else "../" + image
     date_label = record.get("date-label") or record["when"].strftime('%d/%m/%Y')
     return f'''<article class="action-card">
-  <a class="card-image" href="{link(record, from_dir)}"><img src="{escape(image_path)}" alt="{escape(record.get('image-alt') or record['title'])}" loading="lazy"></a>
+  <a class="card-image" href="{link(record, from_dir)}"><img src="{escape(image_path)}" alt="{escape(record.get('image-alt') or record['title'])}"{position_style(record)} loading="lazy"></a>
   <div class="card-body"><div class="card-meta">{escape(str(date_label))}</div>{badges(record)}
   <h3><a href="{link(record, from_dir)}">{escape(record['title'])}</a></h3><p>{escape(record['description'])}</p></div>
 </article>'''

@@ -21,7 +21,7 @@ description: "Ações do NAPED Afya Ipatinga em fevereiro de 2026."
   <h3><a href="../acoes/2026-02-afya-folia-sala-professores.html">Afya Folia — Carnaval na sala dos professores</a></h3><p>Decoração de Carnaval preparada pelo NAPED na sala dos professores em fevereiro de 2026.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html"><img src="../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg" alt="Integrantes do NAPED e docentes reunidas para foto" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html"><img src="../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg" alt="Integrantes do NAPED e docentes reunidas para foto" style="object-position: center 30%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html">Atendimentos aos docentes — IESC, APG e Canvas</a></h3><p>Bate-papo sobre o IESC e apoio individual aos professores na condução da APG e no uso do Canvas.</p></div>
 </article>
@@ -41,12 +41,12 @@ description: "Ações do NAPED Afya Ipatinga em fevereiro de 2026."
   <h3><a href="../acoes/2026-02-mentoria-enamed-primeiro-encontro.html">Mentoria ENAMED — 1º encontro com o docente mentor</a></h3><p>Início da Mentoria ENAMED em 2026.1: convite ao primeiro encontro e encontros quinzenais dos 13 mentores com seus grupos de estudantes.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-02-pratica-sonosim-estudantes.html"><img src="../fotos/2026-02-pratica-sonosim-estudantes-01.jpg" alt="Estudantes de jaleco acompanham a prática com o simulador SonoSim" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-02-pratica-sonosim-estudantes.html"><img src="../fotos/2026-02-pratica-sonosim-estudantes-01.jpg" alt="Estudantes de jaleco acompanham a prática com o simulador SonoSim" style="object-position: center 15%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
   <h3><a href="../acoes/2026-02-pratica-sonosim-estudantes.html">Prática com SonoSim — estudantes de Medicina</a></h3><p>Primeiras aulas práticas dos estudantes com o simulador de ultrassonografia SonoSim, após o treinamento dos docentes.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-02-reuniao-especialistas-sdd-mentoria.html"><img src="../fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg" alt="Especialistas de eixo e equipe do NAPED reunidas em torno da mesa" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-02-reuniao-especialistas-sdd-mentoria.html"><img src="../fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg" alt="Especialistas de eixo e equipe do NAPED reunidas em torno da mesa" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
   <h3><a href="../acoes/2026-02-reuniao-especialistas-sdd-mentoria.html">Reunião com as especialistas — alinhamento da SDD e da Mentoria ENAMED</a></h3><p>Encontro do NAPED com as especialistas de eixo para alinhar a Semana de Desenvolvimento Docente e o projeto de Mentoria ENAMED.</p></div>
 </article></div>

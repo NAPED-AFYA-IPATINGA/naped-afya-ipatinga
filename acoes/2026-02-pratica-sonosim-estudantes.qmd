@@ -7,6 +7,7 @@ categories: ["Tecnologias Educacionais", "Formação Docente"]
 status: "publicado"
 image: "fotos/2026-02-pratica-sonosim-estudantes-01.jpg"
 image-alt: "Estudantes de jaleco acompanham a prática com o simulador SonoSim"
+image-position: "center 15%"
 participantes: null
 horas: null
 publico: "Estudantes de Medicina"

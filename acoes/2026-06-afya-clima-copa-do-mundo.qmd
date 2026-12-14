@@ -7,6 +7,7 @@ categories: ["Integração", "Valorização Profissional"]
 status: "publicado"
 image: "fotos/2026-06-afya-clima-copa-do-mundo-01.jpg"
 image-alt: "Colaboradores vestidos de verde e amarelo reunidos com a bandeira do Brasil"
+image-position: "center 50%"
 participantes: null
 horas: null
 publico: "Colaboradores da Afya Ipatinga"

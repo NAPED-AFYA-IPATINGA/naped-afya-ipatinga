@@ -7,6 +7,7 @@ categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
 status: "publicado"
 image: "fotos/2026-07-simulado-trajetoria-enamed-01.png"
 image-alt: "Estudantes realizando o primeiro simulado pós-férias do programa Trajetória ENAMED"
+image-position: "center 45%"
 participantes: null
 horas: null
 publico: "Estudantes de Medicina"

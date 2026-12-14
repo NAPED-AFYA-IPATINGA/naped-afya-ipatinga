@@ -6,6 +6,7 @@ categories: ["Formação em Saúde", "Metodologias Ativas"]
 status: "publicado"
 image: "fotos/2026-06-27-curso-acls-01.jpg"
 image-alt: "Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS"
+image-position: "center 38%"
 participantes: null
 horas: null
 publico: "Estudantes de Medicina"
