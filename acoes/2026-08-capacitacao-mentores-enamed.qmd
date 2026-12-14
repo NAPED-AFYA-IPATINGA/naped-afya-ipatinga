@@ -35,14 +35,22 @@ Cada bloco traz objetivos, o papel esperado do mentor e perguntas norteadoras pa
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .slides-grid}
 ![Mentores reunidos na capacitação on-line](../fotos/2026-08-capacitacao-mentores-enamed-01.jpg){fig-alt="Mosaico de participantes da capacitação on-line dos mentores do Projeto ENAMED"}
 
-![O mapa da jornada da mentoria](../fotos/2026-08-capacitacao-mentores-enamed-02.jpg){fig-alt="Slides com as características do mentor, o mapa da jornada em quatro blocos e a ideia de que mentoria não é uma aula"}
+![O que o mentor é — e o que não é](../fotos/2026-08-capacitacao-mentores-slide-1.jpg){fig-alt="Slide comparando o que o mentor não é e o que ele deve ser"}
 
-![Blocos 1 a 3 da mentoria](../fotos/2026-08-capacitacao-mentores-enamed-03.jpg){fig-alt="Slides com os objetivos e as perguntas norteadoras dos blocos de trajetória, saúde emocional e estratégia de preparação"}
+![O mapa da jornada em quatro blocos](../fotos/2026-08-capacitacao-mentores-slide-2.jpg){fig-alt="Slide com o mapa da jornada da mentoria em quatro blocos de encontros"}
 
-![Bloco 4 — identidade médica e projeção futura](../fotos/2026-08-capacitacao-mentores-enamed-04.jpg){fig-alt="Slide do quarto bloco da mentoria, sobre identidade médica, consolidação e projeção futura"}
+![Mentoria não é aula nem palestra](../fotos/2026-08-capacitacao-mentores-slide-3.jpg){fig-alt="Slide com as quatro etapas de um encontro: acolhimento, tema central, discussão e fecho"}
+
+![Bloco 1 — trajetória, pertencimento e sentido](../fotos/2026-08-capacitacao-mentores-slide-4.jpg){fig-alt="Slide do bloco 1, encontros 1 e 2, com objetivos, papel do mentor e pergunta norteadora"}
+
+![Bloco 2 — pressão, saúde emocional e preparação sustentável](../fotos/2026-08-capacitacao-mentores-slide-5.jpg){fig-alt="Slide do bloco 2, encontros 3 e 4"}
+
+![Bloco 3 — maturidade profissional e estratégia](../fotos/2026-08-capacitacao-mentores-slide-6.jpg){fig-alt="Slide do bloco 3, encontros 5 e 6"}
+
+![Bloco 4 — identidade médica e projeção futura](../fotos/2026-08-capacitacao-mentores-slide-7.jpg){fig-alt="Slide do bloco 4, encontros 7 e 8"}
 :::
 
 A lista de mentores e a distribuição dos estudantes por grupo estão registradas em [Comprovações](../comprovacoes.qmd).

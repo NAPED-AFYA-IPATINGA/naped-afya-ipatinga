@@ -53,6 +53,3 @@ O registro amplia a visibilidade da formação, organiza seus temas centrais e o
 
 O card institucional da Formação em Preceptoria é apresentado como comprovação da divulgação dos módulos e do prazo de conclusão.
 
-::: {.acao-figura}
-![Card oficial da Formação em Preceptoria do NAPED Afya](../fotos/2026-10-formacao-preceptoria-modulos.png){#fig-formacao-preceptoria-evidencia fig-alt="Card oficial do NAPED Afya com os módulos da Formação em Preceptoria e a data final de 30 de novembro de 2026"}
-:::

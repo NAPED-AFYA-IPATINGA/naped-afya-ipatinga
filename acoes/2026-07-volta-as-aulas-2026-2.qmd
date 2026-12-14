@@ -33,8 +33,11 @@ Início do semestre 2026.2 marcado por acolhimento institucional e comunicação
 
 ## Evidências
 
+::: {.action-evidence-grid .photo-grid .tres}
 ![Painel de boas-vindas](../fotos/2026-07-volta-as-aulas-2026-2-02.jpg){fig-alt="Registro do acolhimento de volta às aulas 2026.2"}
 
 ![Mensagem aos docentes](../fotos/2026-07-volta-as-aulas-2026-2-03.jpg){fig-alt="Material de boas-vindas aos docentes"}
 
 ![Acolhimento 2026.2](../fotos/2026-07-volta-as-aulas-2026-2-04.jpg){fig-alt="Registro adicional do acolhimento docente 2026.2"}
+:::
+

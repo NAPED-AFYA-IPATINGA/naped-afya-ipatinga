@@ -35,6 +35,9 @@ Registro público de reconhecimento às especialidades homenageadas e aos docent
 
 ## Evidências
 
+::: {.action-evidence-grid .photo-grid}
 ![Dia do Médico Pediatra](../fotos/2026-07-homenagem-pediatra.jpg){fig-alt="Cartaz do Dia do Médico Pediatra com retrato da Dra. Lara Saad"}
 
 ![Dia do Médico Cirurgião Geral](../fotos/2026-07-homenagem-cirurgiao-geral.jpg){fig-alt="Cartaz do Dia do Médico Cirurgião Geral com retrato do Dr. Felippe Hauck Mansur"}
+:::
+

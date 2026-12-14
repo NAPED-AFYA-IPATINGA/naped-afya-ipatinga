@@ -36,8 +36,11 @@ Reforço do compromisso da Afya Ipatinga com a inovação pedagógica e a forma�
 
 ## Evidências
 
+::: {.action-evidence-grid .photo-grid .tres}
 ![Estação da oficina OSTE](../fotos/2026-07-oficina-oste-sdd-02.jpg){fig-alt="Registro de estação da oficina OSTE"}
 
 ![Participação na oficina OSTE](../fotos/2026-07-oficina-oste-sdd-03.jpg){fig-alt="Docentes participando da oficina OSTE"}
 
 ![Feedback na oficina OSTE](../fotos/2026-07-oficina-oste-sdd-04.jpg){fig-alt="Momento de feedback na oficina OSTE"}
+:::
+

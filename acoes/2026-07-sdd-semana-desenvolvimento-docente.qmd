@@ -1,6 +1,6 @@
 ---
 title: "SDD — Semana de Desenvolvimento Docente"
-description: "Identidade visual e programação da SDD 2026.1, com cards informativos da agenda, horários, atividades e responsáveis."
+description: "Abertura do semestre 2026.2 com o tema Inteligência Artificial e Docência Sustentável: programação, palestras e registros da SDD de julho."
 date: 2026-07-01
 categories: ["Formação Docente", "Comunicação Institucional"]
 status: "publicado"
@@ -21,56 +21,34 @@ ordem: 10
 ![Foto coletiva da abertura da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg){#fig-sdd-2026-1 fig-alt="Grupo de docentes e equipe do NAPED posando em sala da Afya Ipatinga durante a Semana de Desenvolvimento Docente"}
 :::
 
-## Objetivo
+## Abertura do semestre 2026.2
 
-Organizar e divulgar a Semana de Desenvolvimento Docente (SDD 2026.1) do NAPED da Afya Faculdade de Ciências Médicas, alinhando identidade visual, programação e comunicação com o corpo docente.
+A Semana de Desenvolvimento Docente (SDD 2026.2) abriu o semestre na Afya Faculdade de Ciências Médicas de Ipatinga com o tema **Inteligência Artificial e Docência Sustentável**. A abertura reuniu os professores com o diretor Vinicius Lana, o coordenador acadêmico Rone Cesario e a equipe do NAPED para tratar de alinhamentos, desafios e perspectivas para o semestre.
 
-## Desenvolvimento
+## Programação
 
-O projeto consistiu na criação de uma série de cards informativos para divulgação da agenda do evento, organizando horários, atividades e responsáveis de forma clara e intuitiva.
+Em **1º de julho**, a sala 12 recebeu blocos sobre ENAMED e exames externos, as mudanças no sistema de avaliação, as mesas por eixo com a Matriz de Avaliação, a formação sobre a carreira docente e a oficina OSTE. O dia somou **6 horas de capacitação docente**. Cada atividade tem um relato próprio no portfólio.
 
-A abertura do primeiro dia tratou de alinhamento, desafios e perspectivas para o semestre, com a presença dos professores e abertura com o diretor Vinicius Lana, o Coordenador Acadêmico Rone Cesario e a equipe do NAPED.
+Para a divulgação, o NAPED criou uma série de cards com horários, atividades e responsáveis de cada dia, enviados ao corpo docente antes do evento.
 
-A programação de **1º de julho** soma **6 horas de capacitação docente**. O cálculo reúne os blocos sobre ENAMED e avaliação, as mesas por eixo, a formação sobre a carreira docente e a oficina OSTE. Os relatos de cada atividade documentam o mesmo dia e a carga horária é contabilizada aqui uma única vez.
+## Registros
 
-## Resultados e encaminhamentos
+::: {.action-evidence-grid .photo-grid .tres}
+![Palestra na programação da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-02.jpg){fig-alt="Palestrante com microfone diante dos docentes na sala 12"}
 
-Material de divulgação da SDD disponibilizado para a comunidade docente, com programação organizada e abertura institucional registrada.
+![Professor conduz atividade da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-03.jpg){fig-alt="Professor fala aos docentes durante atividade da Semana de Desenvolvimento Docente"}
 
-## Evidências
+![Apresentação com a identidade visual da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-04.jpg){fig-alt="Professora apresenta aos docentes com a tela da SDD ao fundo"}
+:::
 
-![Momento da programação da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-02.jpg){fig-alt="Registro adicional da Semana de Desenvolvimento Docente"}
+::: {.action-evidence-grid}
+![Programação de 1º de julho](../fotos/2026-07-sdd-semana-desenvolvimento-docente-05.jpg){fig-alt="Card com a programação da SDD 2026.2 de quarta-feira, 1º de julho, na sala 12"}
 
-![Atividade da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-03.jpg){fig-alt="Registro adicional da Semana de Desenvolvimento Docente"}
+![Programação de 2 de julho](../fotos/2026-07-sdd-semana-desenvolvimento-docente-06.jpg){fig-alt="Card com a programação da SDD 2026.2 de quinta-feira, 2 de julho, na sala 12"}
+:::
 
-![Programação](../fotos/2026-07-sdd-semana-desenvolvimento-docente-04.jpg){fig-alt="Programação da Semana de Desenvolvimento Docente"}
+::: {.acao-largura}
+![Docentes e equipe do NAPED no encerramento da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-08.jpg){fig-alt="Foto ampla dos docentes e da equipe do NAPED reunidos na sala"}
+:::
 
-![Programação](../fotos/2026-07-sdd-semana-desenvolvimento-docente-05.jpg){fig-alt="Programação da Semana de Desenvolvimento Docente"}
-
-## Objetivo
-
-Organizar e divulgar a Semana de Desenvolvimento Docente (SDD 2026.1) do NAPED da Afya Faculdade de Ciências Médicas, alinhando identidade visual, programação e comunicação com o corpo docente.
-
-## Desenvolvimento
-
-O projeto consistiu na criação de uma série de cards informativos para divulgação da agenda do evento, organizando horários, atividades e responsáveis de forma clara e intuitiva.
-
-A abertura do primeiro dia tratou de alinhamento, desafios e perspectivas para o semestre, com a presença dos professores e abertura com o diretor Vinicius Lana, o Coordenador Acadêmico Rone Cesario e a equipe do NAPED.
-
-## Resultados e encaminhamentos
-
-Material de divulgação da SDD disponibilizado para a comunidade docente, com programação organizada e abertura institucional registrada.
-
-## Evidências
-
-![Momento da programação da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-02.jpg){fig-alt="Registro adicional da Semana de Desenvolvimento Docente"}
-
-![Atividade da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-03.jpg){fig-alt="Registro adicional da Semana de Desenvolvimento Docente"}
-
-![Programação](../fotos/2026-07-sdd-semana-desenvolvimento-docente-04.jpg){fig-alt="Programação da Semana de Desenvolvimento Docente"}
-
-![Programação](../fotos/2026-07-sdd-semana-desenvolvimento-docente-05.jpg){fig-alt="Programação da Semana de Desenvolvimento Docente"}
-
-![Programação](../fotos/2026-07-sdd-semana-desenvolvimento-docente-06.jpg){fig-alt="Programação da Semana de Desenvolvimento Docente"}
-
-![Encerramento da programação da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-08.jpg){fig-alt="Registro amplo da Semana de Desenvolvimento Docente"}
+As listas de presença da SDD estão em [Comprovações](../comprovacoes.qmd).

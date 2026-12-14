@@ -329,3 +329,20 @@ a:focus-visible, button:focus-visible, .nav-link:focus-visible {
   .hero-panel .eyebrow, .hero-panel .lead-copy, .hero-photo figcaption { color: black; }
   .hero-links { display: none; }
 }
+
+/* Grade de slides: todos no mesmo formato 16:9, alinhados lado a lado */
+.slides-grid { align-items: stretch; }
+.slides-grid img { aspect-ratio: 16 / 9; object-fit: contain; background: #fff; }
+.slides-grid figcaption { margin-top: .45rem; }
+
+/* Grade de fotos: 2 ou 3 lado a lado, mesmo formato e corte nas pessoas */
+.photo-grid { align-items: stretch; }
+.photo-grid.tres { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.photo-grid img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 60%; }
+.photo-grid figcaption, .slides-grid figcaption { font-size: .85rem; color: $muted; margin-top: .45rem; line-height: 1.35; }
+.photo-grid .figure, .slides-grid .figure { margin: 0; }
+@media (max-width: 900px) { .photo-grid.tres { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 700px) { .photo-grid.tres, .photo-grid { grid-template-columns: 1fr; } }
+.acao-largura { clear: both; margin: 1rem 0 2rem; }
+.acao-largura img { width: 100%; height: auto; border-radius: .9rem; }
+.acao-largura figcaption { font-size: .85rem; color: $muted; }

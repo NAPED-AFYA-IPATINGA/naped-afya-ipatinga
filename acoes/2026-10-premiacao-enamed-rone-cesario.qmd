@@ -48,6 +48,3 @@ Que esta formação internacional amplie ainda mais as possibilidades de inovaç
 
 O card oficial da premiação integra este registro como comprovação do reconhecimento e das condições da formação concedida.
 
-::: {.acao-figura}
-![Card oficial da premiação ENAMED 2026 para os gestores acadêmicos reconhecidos](../fotos/2026-10-premiacao-enamed-rone-cesario.png){#fig-premiacao-enamed-rone-evidencia fig-alt="Card oficial da Afya ENAMED 2026 com a premiação de Rone Cesário da Silva, de Ipatinga, em formação internacional em Inteligência Artificial"}
-:::

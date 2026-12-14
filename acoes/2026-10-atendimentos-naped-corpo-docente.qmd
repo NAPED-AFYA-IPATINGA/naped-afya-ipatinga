@@ -39,6 +39,3 @@ A ação reforça a presença do NAPED junto ao corpo docente, favorece o acompa
 
 O registro fotográfico documenta um momento de integração e atendimento da equipe do NAPED junto ao corpo docente da Afya Ipatinga.
 
-::: {.acao-figura}
-![Registro fotográfico do atendimento do NAPED ao corpo docente](../fotos/2026-10-atendimentos-naped-corpo-docente.png){#fig-atendimentos-naped-corpo-docente-evidencia fig-alt="Registro fotográfico de integrantes do NAPED reunidas em momento de apoio e atendimento ao corpo docente"}
-:::

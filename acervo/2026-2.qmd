@@ -410,5 +410,5 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-07-sdd-semana-desenvolvimento-docente.html"><img src="../fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Foto coletiva da equipe docente e do NAPED na Semana de Desenvolvimento Docente da Afya Ipatinga" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/07/2026</div><span class="tag">Formação Docente</span><span class="tag">Comunicação Institucional</span>
-  <h3><a href="../acoes/2026-07-sdd-semana-desenvolvimento-docente.html">SDD — Semana de Desenvolvimento Docente</a></h3><p>Identidade visual e programação da SDD 2026.1, com cards informativos da agenda, horários, atividades e responsáveis.</p></div>
+  <h3><a href="../acoes/2026-07-sdd-semana-desenvolvimento-docente.html">SDD — Semana de Desenvolvimento Docente</a></h3><p>Abertura do semestre 2026.2 com o tema Inteligência Artificial e Docência Sustentável: programação, palestras e registros da SDD de julho.</p></div>
 </article></div>
