@@ -81,6 +81,14 @@ As oficinas de SonoSim, Memorial Acadêmico, Design Thinking e projetos interpro
 ![Apresentação do calendário acadêmico](../fotos/2026-12-sdd-2027-1-segundo-dia-01.png){fig-alt="Professora apresenta o calendário acadêmico aos docentes reunidos na sala 4 durante o segundo dia da SDD"}
 
 ![Programação de 7 de dezembro](../fotos/2026-12-sdd-2027-1-segundo-dia-02.png){.retrato fig-alt="Programação do segundo dia da SDD com alinhamento do primeiro período, práticas do EIMS I, novas matrizes SHE e integração de HAM I e IESC I"}
+
+![Apresentação aos docentes](../fotos/2026-12-sdd-2027-1-segundo-dia-03.jpg){fig-alt="Professora apresenta slides aos docentes na sala 4"}
+
+![Docentes na formação](../fotos/2026-12-sdd-2027-1-segundo-dia-04.jpg){fig-alt="Docentes acompanham a apresentação nas mesas"}
+
+![Momento da formação](../fotos/2026-12-sdd-2027-1-segundo-dia-05.jpg){fig-alt="Professora conduz a apresentação diante da turma"}
+
+![Turma atenta](../fotos/2026-12-sdd-2027-1-segundo-dia-06.jpg){.retrato fig-alt="Docentes acompanham a formação no segundo dia da SDD"}
 :::
 
 [Relembre o primeiro dia da SDD 2027.1](2026-12-reuniao-alinhamento-docente-2027-1.qmd) · [Siga para o terceiro dia](2026-12-sdd-2027-1-terceiro-dia.qmd).

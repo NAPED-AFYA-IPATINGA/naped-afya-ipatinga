@@ -229,6 +229,22 @@ Lista de presença da oficina conduzida pela nutricionista Renata Leão. O docum
 
 [Baixar a lista de presença da Oficina de Avaliação Antropométrica](Lista_de_Presenca_Avaliacao_Antropometrica.docx){.btn .btn-primary}
 
+Registros fotográficos da oficina:
+
+::: {.attendance-grid}
+[![Medida da envergadura na Oficina de Avaliação Antropométrica](fotos/oficina-antropometria-01.jpg)](fotos/oficina-antropometria-01.jpg){.attendance-document}
+
+[![Participantes da oficina na Oficina de Avaliação Antropométrica](fotos/oficina-antropometria-02.jpg)](fotos/oficina-antropometria-02.jpg){.attendance-document}
+
+[![Avaliação na balança na Oficina de Avaliação Antropométrica](fotos/oficina-antropometria-03.jpg)](fotos/oficina-antropometria-03.jpg){.attendance-document}
+
+[![Prática de medidas na Oficina de Avaliação Antropométrica](fotos/oficina-antropometria-04.jpg)](fotos/oficina-antropometria-04.jpg){.attendance-document}
+
+[![Medida com fita na Oficina de Avaliação Antropométrica](fotos/oficina-antropometria-05.jpg)](fotos/oficina-antropometria-05.jpg){.attendance-document}
+
+[![Avaliação em dupla na Oficina de Avaliação Antropométrica](fotos/oficina-antropometria-06.jpg)](fotos/oficina-antropometria-06.jpg){.attendance-document}
+:::
+
 ### Mentoria ENAMED — encontro de 06/10/2026
 
 Registro visual do encontro de mentoria sobre **Gap de Anemia**, conduzido pela Prof.ª Marita de Novais Costa Salles de Almeida, com duração de 1 hora e 30 minutos. A ficha organiza os participantes e convidados registrados, e as capturas documentam a realização da reunião on-line.

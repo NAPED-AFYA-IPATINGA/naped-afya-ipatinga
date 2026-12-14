@@ -40,3 +40,19 @@ A cerimônia encerrou o percurso formativo da turma e reconheceu publicamente os
 :::
 
 O convite institucional, as fotos da entrega dos certificados e a lista de presença enviadas ao grupo de evidências do NAPED documentam a realização da cerimônia.
+
+## Registros da cerimônia
+
+::: {.action-evidence-grid .tres}
+![Turma de preceptores formados](../fotos/2026-12-cerimonia-conclusao-preceptoria-03.jpg){fig-alt="Foto oficial da turma de preceptores no palco do auditório da Afya"}
+
+![Mesa de honra](../fotos/2026-12-cerimonia-conclusao-preceptoria-04.jpg){.retrato fig-alt="Mesa de honra da cerimônia no palco do auditório"}
+
+![Entrega dos certificados](../fotos/2026-12-cerimonia-conclusao-preceptoria-05.jpg){.retrato fig-alt="Preceptora recebe o certificado no palco"}
+
+![Momento da entrega](../fotos/2026-12-cerimonia-conclusao-preceptoria-06.jpg){.retrato fig-alt="Preceptoras e mesa de honra durante a entrega dos certificados"}
+
+![Fala na cerimônia](../fotos/2026-12-cerimonia-conclusao-preceptoria-07.jpg){.retrato fig-alt="Representante discursa para a plateia no auditório"}
+
+![Auditório da Afya](../fotos/2026-12-cerimonia-conclusao-preceptoria-08.jpg){fig-alt="Vista do palco e da plateia durante a cerimônia"}
+:::
