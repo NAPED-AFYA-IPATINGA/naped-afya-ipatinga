@@ -101,6 +101,63 @@ Registros de participação da Semana de Desenvolvimento Docente realizada em 01
 [![Lista de presença da SDD de 01/07/2026 — documento 8](fotos/sdd-2026-07-01-lista-presenca-08.png)](fotos/sdd-2026-07-01-lista-presenca-08.png){.attendance-document}
 :::
 
+### SDD — Listas de presença de 02/07/2026
+
+Registros de participação do segundo dia da Semana de Desenvolvimento Docente 2026.1, *Inteligência Artificial e Docência Sustentável*. [Acesse a ação das oficinas de formação docente](acoes/2026-07-sdd-oficinas-formacao-docente.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença da SDD de 02/07/2026 — documento 1](fotos/sdd-2026-07-02-lista-presenca-01.jpg)](fotos/sdd-2026-07-02-lista-presenca-01.jpg){.attendance-document}
+
+[![Lista de presença da SDD de 02/07/2026 — documento 2](fotos/sdd-2026-07-02-lista-presenca-02.jpg)](fotos/sdd-2026-07-02-lista-presenca-02.jpg){.attendance-document}
+
+[![Lista de presença da SDD de 02/07/2026 — documento 3](fotos/sdd-2026-07-02-lista-presenca-03.jpg)](fotos/sdd-2026-07-02-lista-presenca-03.jpg){.attendance-document}
+
+[![Lista de presença da SDD de 02/07/2026 — documento 4](fotos/sdd-2026-07-02-lista-presenca-04.jpg)](fotos/sdd-2026-07-02-lista-presenca-04.jpg){.attendance-document}
+
+[![Lista de presença da SDD de 02/07/2026 — documento 5](fotos/sdd-2026-07-02-lista-presenca-05.jpg)](fotos/sdd-2026-07-02-lista-presenca-05.jpg){.attendance-document}
+
+[![Lista de presença da SDD de 02/07/2026 — documento 6](fotos/sdd-2026-07-02-lista-presenca-06.jpg)](fotos/sdd-2026-07-02-lista-presenca-06.jpg){.attendance-document}
+
+[![Lista de presença da SDD de 02/07/2026 — documento 7](fotos/sdd-2026-07-02-lista-presenca-07.jpg)](fotos/sdd-2026-07-02-lista-presenca-07.jpg){.attendance-document}
+
+[![Lista de presença da SDD de 02/07/2026 — documento 8](fotos/sdd-2026-07-02-lista-presenca-08.jpg)](fotos/sdd-2026-07-02-lista-presenca-08.jpg){.attendance-document}
+:::
+
+### SDD — Reunião do 1º ano: listas de presença de 03/07/2026
+
+Registros de participação da Reunião do 1º ano — acolhimento, GAPS de aprendizagem e progressão acadêmica —, no terceiro dia da SDD 2026.1. [Acesse o texto da ação](acoes/2026-07-reuniao-primeiro-ano-gaps.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença da Reunião do 1º ano de 03/07/2026 — documento 1](fotos/sdd-2026-07-03-lista-presenca-01.jpg)](fotos/sdd-2026-07-03-lista-presenca-01.jpg){.attendance-document}
+
+[![Lista de presença da Reunião do 1º ano de 03/07/2026 — documento 2](fotos/sdd-2026-07-03-lista-presenca-02.jpg)](fotos/sdd-2026-07-03-lista-presenca-02.jpg){.attendance-document}
+:::
+
+### Projeto MOVE — 3º encontro e encerramento da turma 2026/1 (08/08/2026)
+
+Lista de presença do encontro de encerramento da primeira turma do Projeto MOVE. [Acesse o texto da ação](acoes/2026-08-terceiro-encontro-projeto-move.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença do 3º encontro do Projeto MOVE em 08/08/2026](fotos/2026-08-terceiro-encontro-move-lista-presenca.png)](fotos/2026-08-terceiro-encontro-move-lista-presenca.png){.attendance-document}
+:::
+
+### Treinamento da Prefeitura — Cardiotocografia (20/08/2026)
+
+Lista de presença do treinamento em cardiotocografia para a Atenção Primária, realizado às 14h na sala 12. [Acesse o texto da ação](acoes/2026-08-treinamento-cardiotocografia.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença do treinamento em cardiotocografia da Prefeitura em 20/08/2026](fotos/2026-08-treinamento-cardiotocografia-lista-presenca.jpg)](fotos/2026-08-treinamento-cardiotocografia-lista-presenca.jpg){.attendance-document}
+:::
+
+### Treinamento da Prefeitura — Capacitação em Ortopedia (lista datada de 26/08/2026)
+
+Lista de presença da Capacitação em Ortopedia para Médicos da Atenção Primária à Saúde. [Acesse o texto da ação](acoes/2026-08-capacitacao-ortopedia-atencao-primaria.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença da Capacitação em Ortopedia para Médicos da Atenção Primária à Saúde, datada de 26/08/2026](fotos/2026-08-capacitacao-ortopedia-lista-presenca.jpg)](fotos/2026-08-capacitacao-ortopedia-lista-presenca.jpg){.attendance-document}
+:::
+
+
 ## Outros registros de participação
 
 ### Oficina de Avaliação Antropométrica
@@ -120,3 +177,14 @@ Registro visual do encontro de mentoria sobre **Gap de Anemia**, conduzido pela 
 
 [![Segunda captura do encontro on-line de mentoria ENAMED](fotos/2026-10-mentoria-enamed-gap-anemia-encontro-02.jpg)](fotos/2026-10-mentoria-enamed-gap-anemia-encontro-02.jpg){.attendance-document}
 :::
+
+### Mentoria ENAMED 2026 — mentores e distribuição dos estudantes
+
+Evidência documental do **Projeto Docente Mentoria ENAMED 2026**. Aceitaram o convite para atuar como mentores os professores **Fábio, Aiala, Aiane, Renata, Letícia, Catarina, Lara Saad, Marita, Ivone, Rodrigo Rocha, Fernanda, Juliana e Rafaela**. As tabelas abaixo registram a distribuição dos estudantes do 10º e do 11º período entre os grupos de mentoria. [Acesse a ação de estrutura e capacitação dos mentores](acoes/2026-08-capacitacao-mentores-enamed.qmd).
+
+::: {.attendance-grid}
+[![Lista de estudantes distribuídos por mentor na Mentoria ENAMED 2026 — parte 1](fotos/2026-08-mentoria-enamed-distribuicao-alunos-01.jpg)](fotos/2026-08-mentoria-enamed-distribuicao-alunos-01.jpg){.attendance-document}
+
+[![Lista de estudantes distribuídos por mentor na Mentoria ENAMED 2026 — parte 2](fotos/2026-08-mentoria-enamed-distribuicao-alunos-02.jpg)](fotos/2026-08-mentoria-enamed-distribuicao-alunos-02.jpg){.attendance-document}
+:::
+

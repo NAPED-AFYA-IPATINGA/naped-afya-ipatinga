@@ -43,3 +43,5 @@ Cada bloco traz objetivos, o papel esperado do mentor e perguntas norteadoras pa
 
 ![Bloco 4 — identidade médica e projeção futura](../fotos/2026-08-capacitacao-mentores-enamed-04.jpg){fig-alt="Slide do quarto bloco da mentoria, sobre identidade médica, consolidação e projeção futura"}
 :::
+
+A lista de mentores e a distribuição dos estudantes por grupo estão registradas em [Comprovações](../comprovacoes.qmd).
