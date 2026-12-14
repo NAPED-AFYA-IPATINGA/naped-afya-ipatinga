@@ -1,7 +1,7 @@
 ---
 title: "Capacitação em Ortopedia para a Atenção Primária"
 description: "Capacitação para médicos da Atenção Primária à Saúde, realizada em parceria com a Prefeitura de Ipatinga."
-date: 2026-08-28
+date: 2026-08-26
 categories: ["Formação em Saúde", "Parcerias Institucionais"]
 status: "publicado"
 image: ""

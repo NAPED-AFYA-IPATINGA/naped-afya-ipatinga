@@ -149,7 +149,7 @@ Lista de presença do treinamento em cardiotocografia para a Atenção Primária
 [![Lista de presença do treinamento em cardiotocografia da Prefeitura em 20/08/2026](fotos/2026-08-treinamento-cardiotocografia-lista-presenca.jpg)](fotos/2026-08-treinamento-cardiotocografia-lista-presenca.jpg){.attendance-document}
 :::
 
-### Treinamento da Prefeitura — Capacitação em Ortopedia (lista datada de 26/08/2026)
+### Treinamento da Prefeitura — Capacitação em Ortopedia (26/08/2026)
 
 Lista de presença da Capacitação em Ortopedia para Médicos da Atenção Primária à Saúde. [Acesse o texto da ação](acoes/2026-08-capacitacao-ortopedia-atencao-primaria.qmd).
 

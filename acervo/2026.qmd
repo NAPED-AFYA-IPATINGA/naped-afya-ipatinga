@@ -268,7 +268,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html"><img src="../fotos/hero-workshop-demo.png" alt="Capacitação em Ortopedia para a Atenção Primária" loading="lazy"></a>
-  <div class="card-body"><div class="card-meta">28/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
+  <div class="card-body"><div class="card-meta">26/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
   <h3><a href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html">Capacitação em Ortopedia para a Atenção Primária</a></h3><p>Capacitação para médicos da Atenção Primária à Saúde, realizada em parceria com a Prefeitura de Ipatinga.</p></div>
 </article>
 <article class="action-card">
