@@ -35,7 +35,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2026-06-atendimento-prof-pedro-sistemas.html">Atendimento docente — acesso aos sistemas Afya</a></h3><p>Atendimento individual do NAPED ao prof. Pedro para orientar o acesso aos sistemas da Afya.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-06-projetos-piepe.html"><img src="../fotos/2026-06-projetos-piepe-01.jpg" alt="Grupo de estudantes reunidos durante a apresentação dos projetos do PIEPE" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-06-projetos-piepe.html"><img src="../fotos/2026-06-projetos-piepe-01.jpg" alt="Estudantes reunidos ao redor do banner do projeto na quadra do Sete de Outubro" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Extensão</span><span class="tag">Produção de Conhecimento</span>
   <h3><a href="../acoes/2026-06-projetos-piepe.html">Apresentação dos projetos do PIEPE</a></h3><p>Estudantes do 2º ao 7º período apresentaram os projetos do PIEPE no Centro Esportivo e Cultural Sete de Outubro, em Ipatinga.</p></div>
 </article>

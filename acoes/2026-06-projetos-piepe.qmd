@@ -6,7 +6,7 @@ date-format: "MMMM YYYY"
 categories: ["Extensão", "Produção de Conhecimento"]
 status: "publicado"
 image: "fotos/2026-06-projetos-piepe-01.jpg"
-image-alt: "Grupo de estudantes reunidos durante a apresentação dos projetos do PIEPE"
+image-alt: "Estudantes reunidos ao redor do banner do projeto na quadra do Sete de Outubro"
 participantes: null
 horas: null
 publico: "Estudantes do 2º ao 7º período e professores"
@@ -33,15 +33,15 @@ Parabéns a todos os estudantes e professores orientadores pelos excelentes trab
 ## Registros
 
 ::: {.action-evidence-grid .tres}
-![Estudantes e professores](../fotos/2026-06-projetos-piepe-01.jpg){fig-alt="Grupo de estudantes reunidos durante a apresentação dos projetos do PIEPE"}
+![Abertura das apresentações](../fotos/2026-06-projetos-piepe-02.jpg){fig-alt="Professora fala aos estudantes reunidos na quadra antes das apresentações"}
 
-![Apresentação dos trabalhos](../fotos/2026-06-projetos-piepe-02.jpg){fig-alt="Estudantes apresentam seus projetos diante dos banners"}
+![Conversa com a banca](../fotos/2026-06-projetos-piepe-03.jpg){fig-alt="Professora conversa com estudantes diante do banner de um projeto"}
 
-![Diálogo sobre os projetos](../fotos/2026-06-projetos-piepe-03.jpg){fig-alt="Estudantes conversam diante de um banner durante a apresentação"}
+![Grupo e seu projeto](../fotos/2026-06-projetos-piepe-01.jpg){fig-alt="Estudantes reunidos ao redor do banner do projeto na quadra do Sete de Outubro"}
 
-![Turma reunida](../fotos/2026-06-projetos-piepe-04.jpg){fig-alt="Estudantes reunidos para foto ao fim das apresentações do PIEPE"}
+![Projeto em destaque](../fotos/2026-06-projetos-piepe-05.jpg){fig-alt="Estudantes e professora ao lado do banner do projeto apresentado"}
 
-![Apresentações do PIEPE](../fotos/2026-06-projetos-piepe-05.jpg){fig-alt="Estudantes e docentes reunidos nas apresentações do PIEPE"}
+![Família na plateia](../fotos/2026-06-projetos-piepe-06.jpg){fig-alt="Grupo de estudantes com familiares ao lado do banner do projeto"}
 
-![Turma do PIEPE](../fotos/2026-06-projetos-piepe-06.jpg){fig-alt="Grupo de estudantes com os banners dos projetos"}
+![Estudantes na quadra](../fotos/2026-06-projetos-piepe-04.jpg){fig-alt="Grupo grande de estudantes reunidos para foto na quadra"}
 :::
