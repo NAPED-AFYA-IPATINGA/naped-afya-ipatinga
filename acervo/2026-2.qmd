@@ -8,6 +8,11 @@ description: "Ações do NAPED Afya Ipatinga no segundo semestre de 2026 (julho 
 Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as mais antigas. Cada ação entra no semestre pela data em que aconteceu; as ações de preparação de um semestre, como a SDD, entram no semestre a que se referem.
 
 <div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-producao-cientifica-2026.html"><img src="../fotos/2026-12-producao-cientifica-2026.png" alt="Card Produção Científica Afya Ipatinga 2026 com 85 publicações internacionais, 60 nacionais e os docentes com maior número de publicações" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">14/12/2026</div><span class="tag">Produção de Conhecimento</span><span class="tag">Pesquisa</span>
+  <h3><a href="../acoes/2026-12-producao-cientifica-2026.html">Produção científica da Afya Ipatinga em 2026: 145 publicações</a></h3><p>Em 2026, os docentes da Afya Ipatinga somaram 85 publicações internacionais e 60 nacionais, entre artigos, eventos e apresentações de trabalhos.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-12-confraternizacao-afya-ipatinga.html"><img src="../fotos/2026-12-confraternizacao-afya-ipatinga.png" alt="Convite da confraternização da Afya Faculdade de Ciências Médicas de Ipatinga em 11 de dezembro de 2026" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">11/12/2026</div><span class="tag">Comunicação Institucional</span><span class="tag">Integração</span>
   <h3><a href="../acoes/2026-12-confraternizacao-afya-ipatinga.html">Confraternização da Afya Faculdade de Ciências Médicas de Ipatinga</a></h3><p>Divulgação institucional do encontro de encerramento do ano, previsto para 11 de dezembro de 2026.</p></div>

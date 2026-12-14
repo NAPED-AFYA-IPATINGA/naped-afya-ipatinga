@@ -1,0 +1,40 @@
+---
+title: "Produção científica da Afya Ipatinga em 2026: 145 publicações"
+description: "Em 2026, os docentes da Afya Ipatinga somaram 85 publicações internacionais e 60 nacionais, entre artigos, eventos e apresentações de trabalhos."
+date: 2026-12-14
+categories: ["Produção de Conhecimento", "Pesquisa"]
+status: "publicado"
+image: "fotos/2026-12-producao-cientifica-2026.png"
+image-alt: "Card Produção Científica Afya Ipatinga 2026 com 85 publicações internacionais, 60 nacionais e os docentes com maior número de publicações"
+participantes: null
+horas: null
+publico: "Docentes da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Produção e divulgação científica"
+ordem: null
+---
+
+::: {.acao-figura}
+![Produção científica Afya Ipatinga 2026](../fotos/2026-12-producao-cientifica-2026.png){fig-alt="Card Produção Científica Afya Ipatinga 2026 com 85 publicações internacionais, 60 nacionais e os docentes com maior número de publicações"}
+:::
+
+## 145 publicações em um ano
+
+O ano de 2026 marcou um novo patamar para a pesquisa na Afya Ipatinga. Os docentes somaram **145 publicações**: **85 internacionais** e **60 nacionais**. Os números reúnem artigos em revistas, trabalhos apresentados em eventos internacionais presenciais, como o **Conima**, o **STHEM** e o **Afya Global**, e as participações na **Jornada Acadêmica** e em congressos nacionais.
+
+## Destaques do ano
+
+Nas publicações internacionais, os docentes com maior número de trabalhos foram **Analina Furtado Valadão** (20), **Melissa Araújo Ulhôa** (7), **Fabíola Andrade Maia Guimarães** (5) e **Maria Emília de Oliveira** (5).
+
+Nas publicações nacionais, destacaram-se **Analina Furtado Valadão** (13), **Aiala Xavier Felipe da Cruz** (7), **Fabíola Andrade Maia Guimarães** (7) e **Renato Lott Bezerra** (5).
+
+## Por que publicar e participar de eventos importa
+
+Cada publicação é a sala de aula indo além dos muros da faculdade. Quando um professor transforma sua prática em pesquisa e a apresenta em um congresso, ele submete o próprio trabalho ao olhar de outros pesquisadores, recebe críticas, aprende com outras instituições e volta para a turma com ideias novas. O ensino fica mais atualizado e mais baseado em evidências.
+
+Os eventos científicos também aproximam pessoas. Neles se formam parcerias, surgem projetos em conjunto e os estudantes ganham referências concretas de que a ciência é um caminho possível, muitas vezes como coautores dos próprios professores. Para a instituição, a produção científica fortalece a reputação acadêmica, sustenta os processos de avaliação e acreditação e mostra o compromisso da Afya Ipatinga com uma formação médica de qualidade.
+
+## Parabéns, docentes!
+
+O NAPED parabeniza todos os docentes que contribuíram para esse resultado. Cada artigo, resumo e apresentação representa horas de estudo, escrita e dedicação, e ajuda a construir uma cultura de pesquisa que inspira colegas e estudantes. Que 2027 venha com ainda mais ciência! 📚🌎👏

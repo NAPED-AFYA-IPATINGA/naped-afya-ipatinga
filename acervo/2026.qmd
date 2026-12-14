@@ -5,7 +5,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
 
 <div class="page-kicker">Acervo · 2026</div>
 
-<ul class="month-list"><li><a href="2026-1.html"><strong>2026.1 · Primeiro semestre</strong><span>39 ações</span><b>Ver ações →</b></a></li><li><a href="2026-2.html"><strong>2026.2 · Segundo semestre</strong><span>81 ações</span><b>Ver ações →</b></a></li></ul>
+<ul class="month-list"><li><a href="2026-1.html"><strong>2026.1 · Primeiro semestre</strong><span>39 ações</span><b>Ver ações →</b></a></li><li><a href="2026-2.html"><strong>2026.2 · Segundo semestre</strong><span>82 ações</span><b>Ver ações →</b></a></li></ul>
 
 <h2 id="s2026-1">2026.1 · Primeiro semestre</h2>
 <p class="filter-note">Janeiro a junho de 2026 · 39 ações</p>
@@ -205,8 +205,13 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html">Reunião geral de alinhamento 2026.1 — docentes de Medicina</a></h3><p>Reunião geral com os docentes de Medicina para preparar o semestre 2026.1, com falas da direção, apresentação da CPA e do NPS e oficinas práticas de Qstione, Canvas/RM e COPPEXI.</p></div>
 </article></div>
 <h2 id="s2026-2">2026.2 · Segundo semestre</h2>
-<p class="filter-note">Julho a dezembro de 2026 · 81 ações</p>
+<p class="filter-note">Julho a dezembro de 2026 · 82 ações</p>
 <div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-producao-cientifica-2026.html"><img src="../fotos/2026-12-producao-cientifica-2026.png" alt="Card Produção Científica Afya Ipatinga 2026 com 85 publicações internacionais, 60 nacionais e os docentes com maior número de publicações" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">14/12/2026</div><span class="tag">Produção de Conhecimento</span><span class="tag">Pesquisa</span>
+  <h3><a href="../acoes/2026-12-producao-cientifica-2026.html">Produção científica da Afya Ipatinga em 2026: 145 publicações</a></h3><p>Em 2026, os docentes da Afya Ipatinga somaram 85 publicações internacionais e 60 nacionais, entre artigos, eventos e apresentações de trabalhos.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-12-confraternizacao-afya-ipatinga.html"><img src="../fotos/2026-12-confraternizacao-afya-ipatinga.png" alt="Convite da confraternização da Afya Faculdade de Ciências Médicas de Ipatinga em 11 de dezembro de 2026" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">11/12/2026</div><span class="tag">Comunicação Institucional</span><span class="tag">Integração</span>
   <h3><a href="../acoes/2026-12-confraternizacao-afya-ipatinga.html">Confraternização da Afya Faculdade de Ciências Médicas de Ipatinga</a></h3><p>Divulgação institucional do encontro de encerramento do ano, previsto para 11 de dezembro de 2026.</p></div>
