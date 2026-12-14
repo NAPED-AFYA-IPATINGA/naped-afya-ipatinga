@@ -103,6 +103,20 @@ Na projeção, os tipos de estudo foram distribuídos ao longo das semanas do 2�
 
 O NAPED, os mentores e o ponto focal do ENAMED, com a Coordenação Acadêmica, refletiram sobre a jornada da mentoria em 2026 e compartilharam ideias para **engajar mais os estudantes em 2027**. O encontro dá continuidade ao [Projeto ENAMED](../projetos/projeto-enamed.qmd).
 
+Sentados em roda nas mesas da sala 4, com tablets e anotações à mão, mentores e equipe revisaram o que funcionou nos encontros com os estudantes ao longo do ano e o que precisa mudar para que mais alunos participem da mentoria no próximo ciclo.
+
+#### Registros da Mentoria ENAMED
+
+::: {.action-evidence-grid}
+![Mentores e equipe reunidos em roda na sala 4](../fotos/2026-12-sdd-2027-1-mentoria-enamed-01.jpg){fig-alt="Mentores do ENAMED, equipe do NAPED e coordenação sentados em roda nas mesas da sala 4, com tablets e cadernos"}
+
+![Visão geral do encontro de mentores](../fotos/2026-12-sdd-2027-1-mentoria-enamed-02.jpg){fig-alt="Vista ampla da sala 4 com os participantes da Mentoria ENAMED reunidos em torno das mesas"}
+
+![Mentores acompanham a discussão](../fotos/2026-12-sdd-2027-1-mentoria-enamed-03.jpg){fig-alt="Mentores sentados à mesa acompanham a conversa durante o encontro da Mentoria ENAMED"}
+
+![Troca de ideias para 2027](../fotos/2026-12-sdd-2027-1-mentoria-enamed-04.jpg){fig-alt="Participantes da Mentoria ENAMED conversam à mesa, com tablet e anotações, sobre o engajamento dos estudantes em 2027"}
+:::
+
 ### Clínicas Integradas, Afya Intelligence e Memorial
 
 Especialistas e NAPED alinharam com os docentes de Clínicas Integradas o uso do Afya Intelligence e a organização do Memorial Acadêmico, retomando para esse eixo as orientações apresentadas nos dias anteriores da SDD.
@@ -131,6 +145,6 @@ No mesmo horário, a especialista Catarina conduziu com os docentes de HAM uma a
 ![Programação do quarto dia da SDD 2027.1](../fotos/2026-12-sdd-2027-1-quarto-dia.png){fig-alt="Card roxo e rosa da SDD 2027.1 com a programação de quarta-feira, 9 de dezembro, na sala 4: horários, atividades, responsáveis e público de cada encontro"}
 :::
 
-O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos registram a simulação de feedback da autoavaliação, a seleção de artigos de MCM e SOI e o alinhamento dos eixos SOI e Clínicas Integradas, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
+O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos registram a simulação de feedback da autoavaliação, a seleção de artigos de MCM e SOI, a Mentoria ENAMED e o alinhamento dos eixos SOI e Clínicas Integradas, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
 
 [Volte ao terceiro dia da SDD 2027.1](2026-12-sdd-2027-1-terceiro-dia.qmd).
