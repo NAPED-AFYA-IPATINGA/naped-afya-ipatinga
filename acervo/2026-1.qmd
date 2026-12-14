@@ -19,8 +19,8 @@ Ações realizadas de **janeiro a junho de 2026**, das mais recentes para as mai
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-06-afya-clima-copa-do-mundo.html"><img src="../fotos/2026-06-afya-clima-copa-do-mundo-01.jpg" alt="Colaboradores vestidos de verde e amarelo reunidos com a bandeira do Brasil" style="object-position: center 50%" loading="lazy"></a>
-  <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Integração</span><span class="tag">Valorização Profissional</span>
-  <h3><a href="../acoes/2026-06-afya-clima-copa-do-mundo.html">Afya Ipatinga no clima da Copa do Mundo</a></h3><p>Colaboradores do administrativo vestidos com as cores do Brasil em dia de jogo da Seleção na Copa do Mundo de 2026.</p></div>
+  <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Comunicação Institucional</span><span class="tag">Integração</span>
+  <h3><a href="../acoes/2026-06-afya-clima-copa-do-mundo.html">Rumo ao Hexa: NAPED e equipe Afya Ipatinga no clima da Copa</a></h3><p>Ação de integração do NAPED: colaboradores da Afya Ipatinga vestiram as cores do Brasil e posaram com a bandeira em dia de jogo da Seleção na Copa do Mundo de 2026.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-06-afycionados-por-ciencia.html"><img src="../fotos/2026-06-afycionados-por-ciencia-01.jpg" alt="Card do Programa Afycionados por Ciência com o título do projeto, a linha de pesquisa, o orientador Fábio Araújo Gomes de Castro e o aluno Hudson Veiga de Carvalho" style="object-position: center 50%" loading="lazy"></a>

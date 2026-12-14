@@ -1,9 +1,9 @@
 ---
-title: "Afya Ipatinga no clima da Copa do Mundo"
-description: "Colaboradores do administrativo vestidos com as cores do Brasil em dia de jogo da Seleção na Copa do Mundo de 2026."
+title: "Rumo ao Hexa: NAPED e equipe Afya Ipatinga no clima da Copa"
+description: "Ação de integração do NAPED: colaboradores da Afya Ipatinga vestiram as cores do Brasil e posaram com a bandeira em dia de jogo da Seleção na Copa do Mundo de 2026."
 date: 2026-06-01
 date-format: "MMMM YYYY"
-categories: ["Integração", "Valorização Profissional"]
+categories: ["Comunicação Institucional", "Integração"]
 status: "publicado"
 image: "fotos/2026-06-afya-clima-copa-do-mundo-01.jpg"
 image-alt: "Colaboradores vestidos de verde e amarelo reunidos com a bandeira do Brasil"
@@ -13,13 +13,15 @@ horas: null
 publico: "Colaboradores da Afya Ipatinga"
 cursos: ["Medicina"]
 local: "Afya Ipatinga"
-projeto: null
+projeto: "Ação geral do NAPED"
 ordem: null
 ---
 
-Em **junho de 2026**, o time da Afya Ipatinga entrou no clima da **Copa do Mundo**. Os colaboradores do administrativo vestiram verde e amarelo, reuniram-se em torno da bandeira do Brasil e montaram a própria "escalação" para torcer pelo hexa.
+O time da Afya Ipatinga entrou em **clima de Copa do Mundo** em **junho de 2026**. Com o NAPED à frente da ação de integração, os colaboradores vestiram com orgulho as cores do Brasil 💚💛💙 e se reuniram diante do painel **"Rumo ao Hexa"**, com bandeira, balões e decoração em verde e amarelo.
 
-Assim como a Seleção, a equipe que faz a faculdade funcionar todos os dias tem um objetivo comum: vitórias dentro e fora de campo. Momentos de integração como esse fortalecem a união, o trabalho em equipe e o sentimento de pertencimento.
+A confiança no hexa é total. A "escalação" do administrativo reúne muitos colaboradores que fazem a faculdade acontecer todos os dias, com dedicação e trabalho em equipe. E, assim como a Seleção Brasileira, o objetivo é o mesmo: só queremos vitórias, dentro e fora de campo ⚽🔥
+
+Ações como essa fazem parte do cuidado do NAPED com o clima institucional. Um momento leve de torcida aproxima as equipes, valoriza quem trabalha nos bastidores e reforça o sentimento de pertencimento, que também se reflete na experiência de professores e estudantes.
 
 ## Registros
 
