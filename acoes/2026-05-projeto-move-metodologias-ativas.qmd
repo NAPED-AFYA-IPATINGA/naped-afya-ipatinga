@@ -1,6 +1,6 @@
 ---
 title: "Projeto MOVE — Oficinas de metodologias ativas"
-description: "Encontro do Projeto MOVE com oficinas sobre NotebookLM e aprendizagem em pequenos grupos, promovido pela equipe NAPED."
+description: "Primeiro encontro presencial do Projeto MOVE: professores do Ensino Médio vivenciaram metodologias ativas, jogos, tecnologia e inteligência artificial com a equipe do NAPED."
 date: 2026-05-30
 categories: ["Formação Docente", "Metodologias Ativas", "Tecnologias Educacionais"]
 status: "publicado"
@@ -9,47 +9,52 @@ image-alt: "Participantes reunidos em encontro do Projeto MOVE na Afya Ipatinga"
 image-position: "center 45%"
 participantes: null
 horas: null
-publico: "Docentes participantes do Projeto MOVE"
+publico: "Professores do Ensino Médio participantes do Projeto MOVE"
 cursos: []
 local: "Sala 12 — Afya Ipatinga"
 projeto: "Projeto MOVE — Professores em Movimento"
 ordem: 10
 ---
 
-::: {.acao-figura}
-![Participantes do encontro do Projeto MOVE](../fotos/2026-05-projeto-move-metodologias-ativas-02.png){#fig-move-metodologias-ativas fig-alt="Grupo de participantes reunido durante encontro do Projeto MOVE na Afya Ipatinga"}
-:::
+## Professores em movimento
 
-## Metodologias ativas em movimento
+No dia **30 de maio de 2026**, a Afya Ipatinga recebeu o **primeiro encontro presencial do Projeto MOVE — Professores em Movimento**. Professores do Ensino Médio passaram a manhã com a equipe do NAPED em troca de experiências, atualização pedagógica e construção coletiva do conhecimento. O coordenador acadêmico **Rone Cesario da Silva** participou da abertura.
 
-Em 30 de maio de 2026, o **Projeto MOVE — Professores em Movimento** promoveu um encontro dedicado ao compartilhamento de práticas pedagógicas e à experimentação de metodologias ativas. A atividade reuniu docentes e a equipe do NAPED em um espaço de troca, planejamento e aprendizagem entre pares.
+## O que foi trabalhado
 
-O encontro contou com a participação de **Rone Cesario da Silva** e com oficinas conduzidas por duas docentes integrantes do NAPED: **Tatiane Araújo**, sobre possibilidades de uso do **NotebookLM** na prática docente, e **Jaqueline Melo Soares**, sobre **aprendizagem em pequenos grupos**.
+A programação abordou temas centrais para os desafios da educação contemporânea:
 
-As oficinas aproximaram ferramentas e estratégias do cotidiano de quem ensina, valorizando a colaboração, a participação ativa e a construção coletiva de soluções pedagógicas. O registro reforça o Projeto MOVE como espaço contínuo de formação, experimentação e circulação de boas práticas entre docentes.
+- **metodologias ativas**, com a oficina de **aprendizagem em pequenos grupos** conduzida pela Prof.ª **Jaqueline Melo Soares**;
+- **inteligência artificial como ferramenta educacional**, com a oficina de **NotebookLM** conduzida pela Prof.ª **Tatiane Araújo**;
+- **aprendizagem baseada em jogos**, com materiais didáticos criados à mão;
+- **recursos tecnológicos aplicados ao ensino**, como a tela interativa com modelos anatômicos em 3D.
 
-## Evidências
+Os participantes também visitaram os laboratórios da faculdade e conheceram o **template de projetos** que vai orientar as próximas etapas da iniciativa nas escolas.
 
-::: {.acao-figura}
-![Oficina sobre NotebookLM conduzida por Tatiane Araújo](../fotos/2026-05-projeto-move-metodologias-ativas-01.png){fig-alt="Grupo de participantes da oficina sobre NotebookLM conduzida por Tatiane Araújo, integrante do NAPED" fig-cap="Oficina de NotebookLM com a Prof.ª Tatiane Araújo."}
-:::
+## Educação que coloca o estudante no centro
 
-::: {.acao-figura}
-![Oficina de aprendizagem em pequenos grupos conduzida por Jaqueline Melo Soares](../fotos/2026-05-projeto-move-metodologias-ativas-03.png){fig-alt="Jaqueline Melo Soares conduz atividade de aprendizagem em pequenos grupos com participantes do Projeto MOVE" fig-cap="Oficina de aprendizagem em pequenos grupos com a Prof.ª Jaqueline Melo Soares."}
-:::
+Mais do que um momento de formação, o encontro reforçou o compromisso com práticas inovadoras que colocam o estudante no centro da aprendizagem e fortalecem o papel transformador da educação. O Projeto MOVE segue em movimento, conectando pessoas, ideias e estratégias para construir novas possibilidades de ensinar e aprender. 🚀📚
 
-## Primeiro encontro presencial (30/05)
+A lista de presença do encontro está em [Comprovações](../comprovacoes.qmd).
+
+## Registros
 
 ::: {.action-evidence-grid .tres}
-![Card do Projeto MOVE](../fotos/2026-05-projeto-move-metodologias-ativas-04.jpg){.retrato fig-alt="Card do Projeto MOVE com data de 30 de maio, às 8h, no auditório da Afya Ipatinga"}
+![Professores e equipe do NAPED](../fotos/2026-05-projeto-move-metodologias-ativas-02.png){fig-alt="Grupo de professores participantes e equipe do NAPED reunidos na Afya Ipatinga"}
 
-![Recursos tecnológicos no ensino](../fotos/2026-05-projeto-move-metodologias-ativas-05.jpg){fig-alt="Professor apresenta um modelo de neurônio em tela interativa"}
+![Oficina de NotebookLM com a Prof.ª Tatiane Araújo](../fotos/2026-05-projeto-move-metodologias-ativas-01.png){.retrato fig-alt="Participantes da oficina sobre NotebookLM conduzida por Tatiane Araújo"}
 
-![Professores participantes](../fotos/2026-05-projeto-move-metodologias-ativas-06.jpg){fig-alt="Professoras do Ensino Médio reunidas no encontro"}
+![Aprendizagem em pequenos grupos com a Prof.ª Jaqueline Melo Soares](../fotos/2026-05-projeto-move-metodologias-ativas-03.png){fig-alt="Jaqueline Melo Soares conduz atividade em pequenos grupos"}
 
-![Aprendizagem baseada em jogos](../fotos/2026-05-projeto-move-metodologias-ativas-07.jpg){fig-alt="Mesa com materiais e jogos usados nas atividades"}
+![Tecnologia aplicada ao ensino](../fotos/2026-05-projeto-move-metodologias-ativas-05.jpg){fig-alt="Estudante apresenta um neurônio em 3D na tela interativa"}
+
+![Aprendizagem baseada em jogos](../fotos/2026-05-projeto-move-metodologias-ativas-07.jpg){fig-alt="Professora ao lado de jogos e materiais didáticos feitos à mão"}
+
+![Visita ao laboratório](../fotos/2026-05-projeto-move-metodologias-ativas-06.jpg){fig-alt="Professoras conhecem o laboratório de microscopia da Afya"}
 
 ![Troca de experiências](../fotos/2026-05-projeto-move-metodologias-ativas-08.jpg){fig-alt="Professoras participantes do Projeto MOVE"}
 
-![Entrega no encontro](../fotos/2026-05-projeto-move-metodologias-ativas-09.jpg){fig-alt="Participantes do Projeto MOVE em momento de entrega"}
+![Momento de entrega](../fotos/2026-05-projeto-move-metodologias-ativas-09.jpg){fig-alt="Participantes do Projeto MOVE em momento de entrega"}
+
+![Convite do encontro](../fotos/2026-05-projeto-move-metodologias-ativas-04.jpg){.retrato fig-alt="Card do Projeto MOVE com data de 30 de maio, às 8h, no auditório da Afya Ipatinga"}
 :::
