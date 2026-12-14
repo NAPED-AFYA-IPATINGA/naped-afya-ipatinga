@@ -15,18 +15,6 @@ projeto: "Projeto ENAMED"
 ordem: 11
 ---
 
-## Objetivo
+Na abertura da Semana de Desenvolvimento Docente, em **1º de julho de 2026**, o NAPED reuniu os professores para uma conversa sobre o **ENAMED e os demais exames externos**. A proposta foi olhar para esses resultados não como uma nota isolada, mas como um retrato da formação que a faculdade oferece: o desempenho dos estudantes reflete escolhas de currículo, o acompanhamento ao longo dos períodos e as práticas de cada sala de aula. Por isso, a responsabilidade pelo resultado é coletiva e começa muito antes do dia da prova.
 
-Promover o alinhamento do corpo docente sobre o ENAMED e outros exames externos, relacionando indicadores de desempenho à responsabilidade coletiva com a formação do egresso.
-
-## Desenvolvimento
-
-Realizada durante a Semana de Desenvolvimento Docente, a atividade abordou os desafios dos exames externos e seu uso como subsídio para reflexão sobre currículo, acompanhamento da aprendizagem e práticas formativas.
-
-## Resultados e encaminhamentos
-
-O encontro reforçou a importância do acompanhamento contínuo dos indicadores e da atuação articulada entre docentes, coordenação e NAPED.
-
-## Evidências
-
-A lista de presença da atividade integra a pasta documental da SDD em Comprovações.
+A partir dos indicadores, os docentes discutiram os principais desafios dessas avaliações e como usar os dados para planejar o semestre, com acompanhamento contínuo da aprendizagem e trabalho articulado entre professores, coordenação e NAPED. A lista de presença da atividade está em [Comprovações](../comprovacoes.qmd).
