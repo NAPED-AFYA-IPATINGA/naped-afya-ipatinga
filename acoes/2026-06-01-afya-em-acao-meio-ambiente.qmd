@@ -15,9 +15,21 @@ projeto: null
 ordem: null
 ---
 
-Em **1º de junho de 2026**, a Afya Ipatinga realizou o evento **"Afya em Ação pelo Meio Ambiente"**, reunindo **alunos, docentes e técnicos administrativos** para uma manhã de aprendizado, conscientização e troca de experiências sobre **sustentabilidade, gestão ambiental e preservação dos recursos naturais**.
+## Uma manhã dedicada ao planeta
 
-Especialistas compartilharam perspectivas sobre os desafios e as oportunidades da gestão ambiental, e o **Corpo de Bombeiros** apresentou sua atuação na preservação do meio ambiente. Painéis como "Do lixo aos brinquedos de criança" e "Sustentabilidade em ação: reciclagem" mostraram como pequenas práticas geram impacto. O encontro reforçou que cuidar do planeta é responsabilidade de todos — e que a transformação começa com informação, diálogo e ação.
+No dia **1º de junho de 2026**, a Afya Ipatinga realizou o evento **"Afya em Ação pelo Meio Ambiente"**, em alusão ao Dia Mundial do Meio Ambiente. A programação reuniu **alunos, docentes e técnicos administrativos** para uma manhã de aprendizado, conscientização e troca de experiências sobre **sustentabilidade, gestão ambiental e preservação dos recursos naturais**.
+
+## Especialistas e Corpo de Bombeiros
+
+Especialistas compartilharam conhecimentos e perspectivas sobre os desafios e as oportunidades da gestão ambiental. O **Corpo de Bombeiros** também participou e mostrou sua atuação na preservação do meio ambiente, da prevenção de incêndios florestais ao atendimento de ocorrências ambientais. Ao final, os convidados foram recebidos pela gestão da Afya Ipatinga com um agradecimento pela parceria.
+
+A faculdade também se vestiu para a data. O painel **"Sustentabilidade em ação: reciclagem"**, com a árvore de balões verdes, e a proposta **"Do lixo aos brinquedos de criança"** mostraram como materiais descartados podem ganhar nova vida.
+
+## Compromisso coletivo
+
+Mais do que promover conhecimento, o encontro reforçou a importância do **compromisso coletivo com práticas sustentáveis** e da construção de uma consciência ambiental capaz de gerar impactos positivos para a sociedade e para as futuras gerações. Para a formação em saúde, o tema tem um peso especial: ambiente equilibrado também é saúde da população.
+
+Porque cuidar do planeta é uma responsabilidade de todos, e a transformação começa com **informação, diálogo e ação**. 🌱
 
 ## Registros
 
@@ -28,5 +40,5 @@ Especialistas compartilharam perspectivas sobre os desafios e as oportunidades d
 
 ![Corpo de Bombeiros](../fotos/2026-06-01-afya-em-acao-meio-ambiente-03.jpg){fig-alt="Integrantes do Corpo de Bombeiros com a equipe da Afya diante do painel do evento"}
 
-![Homenagem aos convidados](../fotos/2026-06-01-afya-em-acao-meio-ambiente-04.jpg){fig-alt="Representantes da Afya e do Corpo de Bombeiros durante o evento"}
+![Agradecimento aos bombeiros](../fotos/2026-06-01-afya-em-acao-meio-ambiente-04.jpg){fig-alt="Representantes da Afya e do Corpo de Bombeiros durante o evento"}
 :::
