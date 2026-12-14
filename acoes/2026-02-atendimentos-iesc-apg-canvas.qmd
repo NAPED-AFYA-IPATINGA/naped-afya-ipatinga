@@ -1,0 +1,36 @@
+---
+title: "Atendimentos aos docentes — IESC, APG e Canvas"
+description: "Bate-papo sobre o IESC e apoio individual aos professores na condução da APG e no uso do Canvas."
+date: 2026-02-01
+date-format: "MMMM YYYY"
+categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg"
+image-alt: "Integrantes do NAPED e docentes reunidas para foto"
+participantes: null
+horas: null
+publico: "Docentes de Medicina"
+cursos: ["Medicina"]
+local: "Sala do NAPED · Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **fevereiro de 2026**, a equipe do NAPED realizou atendimentos individuais e em pequenos grupos com os docentes:
+
+- um **bate-papo sobre o IESC** (Interação em Saúde na Comunidade), para alinhar a proposta do eixo e as atividades com a comunidade;
+- **apoio na APG** (Aprendizagem em Pequenos Grupos) e no **Canvas**, ajudando os professores a organizar sessões, materiais e avaliações no ambiente virtual.
+
+O atendimento próximo permite partir da dúvida real de cada professor e resolver no momento o que poderia virar um obstáculo durante o semestre.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Equipe NAPED com docentes](../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg){fig-alt="Integrantes do NAPED e docentes reunidas para foto"}
+
+![Apoio na APG e no Canvas](../fotos/2026-02-atendimentos-iesc-apg-canvas-02.jpg){fig-alt="Selfie de docentes durante atendimento sobre APG e Canvas"}
+
+![Bate-papo sobre o IESC](../fotos/2026-02-atendimentos-iesc-apg-canvas-03.jpg){fig-alt="Duas professoras conversam sentadas durante o bate-papo sobre o IESC"}
+
+![Atendimento ao computador](../fotos/2026-02-atendimentos-iesc-apg-canvas-04.jpg){fig-alt="Professora trabalha ao computador durante atendimento do NAPED"}
+:::

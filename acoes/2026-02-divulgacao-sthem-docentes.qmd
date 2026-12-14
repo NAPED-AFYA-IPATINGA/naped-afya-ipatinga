@@ -1,0 +1,33 @@
+---
+title: "Divulgação do STHEM Brasil aos docentes"
+description: "Campanha do NAPED para divulgar aos professores as inscrições do STHEM Brasil e do XII Fórum Internacional de Inovação Acadêmica."
+date: 2026-02-01
+date-format: "MMMM YYYY"
+categories: ["Inovação Pedagógica", "Comunicação Institucional"]
+status: "publicado"
+image: "fotos/2026-02-divulgacao-sthem-docentes-01.jpg"
+image-alt: "Arte do NAPED avisando os docentes sobre as inscrições do STHEM"
+participantes: null
+horas: null
+publico: "Docentes da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Comunicação on-line"
+projeto: "Programa Educadores Multiplicadores"
+ordem: null
+---
+
+Em **fevereiro de 2026**, o NAPED divulgou aos docentes as **inscrições abertas do STHEM Brasil**, o consórcio de inovação acadêmica voltado a um ensino cooperativo e centrado no estudante, e o **XII Fórum Internacional de Inovação Acadêmica — Consórcio STHEM**.
+
+As peças enviadas aos professores explicavam quem pode participar, como submeter experiências e quais benefícios a participação traz para a prática docente. A divulgação fez parte do informativo *NAPED em Movimento* de fevereiro e seguiu nas mensagens aos docentes ao longo do semestre, sob o lema "Comunicação sempre ativa".
+
+Estimular a participação em redes como o STHEM dá visibilidade às boas práticas da Afya Ipatinga e aproxima os professores de experiências de outras instituições — caminho que levou docentes da casa a serem selecionados como educadores multiplicadores.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Atenção, docentes!](../fotos/2026-02-divulgacao-sthem-docentes-01.jpg){fig-alt="Arte do NAPED avisando os docentes sobre as inscrições do STHEM"}
+
+![XII Fórum STHEM](../fotos/2026-02-divulgacao-sthem-docentes-02.jpg){fig-alt="Card do XII Fórum Internacional de Inovação Acadêmica do Consórcio STHEM"}
+
+![STHEM Brasil](../fotos/2026-02-divulgacao-sthem-docentes-03.jpg){fig-alt="Arte do STHEM Brasil com chamada para envio de experiências pelos docentes"}
+:::

@@ -1,0 +1,56 @@
+---
+title: "Reunião geral de alinhamento 2026.1 — docentes de Medicina"
+description: "Reunião geral com os docentes de Medicina para preparar o semestre 2026.1, com falas da direção, apresentação da CPA e do NPS e oficinas práticas de Qstione, Canvas/RM e COPPEXI."
+date: 2025-12-06
+semestre: "2026.1"
+categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg"
+image-alt: "Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento"
+participantes: null
+horas: null
+publico: "Docentes do curso de Medicina"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Planejamento acadêmico"
+ordem: null
+---
+
+Em **6 de dezembro de 2025**, a Afya Ipatinga reuniu os docentes do curso de Medicina na **Reunião Geral de Alinhamento 2026.1**, um momento de integração e planejamento para começar o novo semestre. A manhã teve excelente participação, troca de experiências e forte engajamento nas oficinas e discussões.
+
+## Programação
+
+O encontro começou às **8h30**, com um momento de convivência e acolhimento durante o café. Na sequência:
+
+- o **diretor geral, prof. Vinícius**, fez a abertura oficial, reforçando a integração entre gestão, docentes e diretrizes institucionais;
+- o **diretor acadêmico, prof. Rone**, conduziu o alinhamento institucional sobre expectativas, resultados e a condução pedagógica comprometida com a qualidade formativa;
+- o **prof. Danilo, coordenador de Medicina**, apresentou os especialistas de eixo, a coordenadora do internato e os supervisores, falou sobre os diferenciais da Afya — com ênfase no uso da inteligência artificial no ensino da Medicina e no alinhamento às novas DCNs — e trouxe os informes das atividades discentes e as datas previstas para a SDD;
+- a **coordenadora do NAPED, Cristina Gonzaga**, explicou a importância da participação dos docentes na SDD e reforçou que todos procurem o NAPED para as capacitações necessárias;
+- a **coordenadora adjunta Gabriela Barros** tratou da documentação das aulas e do uso correto do calendário acadêmico, introduzindo os temas das oficinas;
+- o **prof. Leonardo Araújo** apresentou os resultados da **CPA** e do **NPS**, explicando os indicadores e como eles contribuem para a melhoria contínua da instituição.
+
+## Oficinas práticas
+
+Os docentes passaram por oficinas de **15 minutos** cada, em formato ativo e colaborativo:
+
+- **Qstione**, com Marita — uso da plataforma e envio de questões dentro dos prazos, com apoio do NAPED;
+- **Canvas/RM**, com Maria Emília e Jaque — rubricas e feedback;
+- **COPPEXI**, com Analina — STHEM, CONIMA, COBEM, metas de publicação e eventos internos.
+
+O encontro terminou reafirmando o compromisso coletivo com o fortalecimento do curso, a inovação pedagógica e a qualidade do ensino médico. As listas de presença estão em [Comprovações](../comprovacoes.qmd).
+
+## Registros
+
+::: {.action-evidence-grid}
+![Docentes reunidos na reunião de alinhamento](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg){fig-alt="Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento"}
+
+![Abertura do encontro](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-02.jpg){fig-alt="Integrantes da direção conversam diante do grupo durante a abertura da reunião"}
+
+![Apresentação aos docentes](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-03.jpg){fig-alt="Professor apresenta conteúdo projetado para os docentes sentados às mesas"}
+
+![Fala ao grupo](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-04.jpg){fig-alt="Professor fala aos docentes durante a reunião de alinhamento"}
+
+![Oficinas em grupos](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-05.jpg){fig-alt="Docentes reunidos em mesas durante as oficinas práticas"}
+
+![Docentes nas oficinas](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-06.jpg){fig-alt="Docentes sentados à mesa acompanham uma das oficinas práticas"}
+:::

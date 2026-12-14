@@ -1,0 +1,18 @@
+---
+title: "Programa de Iniciação à Docência — treinamento de monitores"
+description: "Palestra de 26 de março, em parceria com o NED, sobre monitoria acadêmica e os primeiros passos na prática docente."
+date: 2026-03-26
+categories: ["Formação Discente", "Desenvolvimento Docente"]
+status: "publicado"
+participantes: null
+horas: null
+publico: "Estudantes monitores"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **26 de março de 2026**, dentro do **PID — Programa de Iniciação à Docência 2026.1**, o NAPED e o **NED (Núcleo de Experiência Discente)** realizaram a palestra **"Monitoria Acadêmica: iniciando a jornada na prática docente"**, ministrada pela coordenadora do NAPED, **Cristina Gonzaga**.
+
+A formação preparou os estudantes monitores para apoiar os colegas e os professores: o papel do monitor, a postura diante da turma, a organização dos encontros e como ensinar ajuda a aprender. Investir nos monitores é também formar, desde a graduação, futuros docentes e preceptores. A lista de presença está em [Comprovações](../comprovacoes.qmd).

@@ -1,0 +1,35 @@
+---
+title: "SDD — Semana de Desenvolvimento Docente 2026.1"
+description: "Registros da Semana de Desenvolvimento Docente que preparou os professores de Medicina para o semestre 2026.1."
+date: 2026-01-01
+date-format: "MMMM YYYY"
+categories: ["Formação Docente", "Desenvolvimento Docente"]
+status: "publicado"
+image: "fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-01.jpg"
+image-alt: "Grande grupo de docentes de Medicina reunidos para foto durante a Semana de Desenvolvimento Docente"
+participantes: null
+horas: null
+publico: "Docentes de Medicina"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Planejamento acadêmico"
+ordem: null
+---
+
+O portfólio do NAPED registra a **Semana de Desenvolvimento Docente (SDD)** realizada para o semestre **2026.1**, com docentes de Medicina reunidos em sala para oficinas, apresentações e trabalho em grupos.
+
+A SDD é o momento em que o NAPED reúne o corpo docente antes do início das aulas para alinhar o planejamento do semestre, atualizar práticas pedagógicas e fortalecer a integração entre os eixos do curso. Os registros mostram os professores em atividades práticas, acompanhando apresentações e reunidos para a foto do grupo.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Docentes reunidos na SDD 2026.1](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-01.jpg){fig-alt="Grande grupo de docentes de Medicina reunidos para foto durante a Semana de Desenvolvimento Docente"}
+
+![Atividade em grupos](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-02.jpg){fig-alt="Docentes trabalham em mesas durante a SDD"}
+
+![Prática com simulador](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-03.jpg){fig-alt="Professor demonstra atividade prática com manequim durante a SDD"}
+
+![Docentes acompanham apresentação](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-04.jpg){fig-alt="Docentes sentados acompanham uma apresentação na sala"}
+
+![Equipe e convidados](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-05.jpg){fig-alt="Grupo de professores e equipe reunidos em pé para foto durante a SDD"}
+:::

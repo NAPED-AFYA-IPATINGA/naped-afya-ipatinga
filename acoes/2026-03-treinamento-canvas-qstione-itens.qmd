@@ -1,0 +1,27 @@
+---
+title: "Treinamento Canvas, Qstione e itens com a profa. Thaygra"
+description: "Treinamentos organizados pelo NAPED a pedido dos docentes sobre Canvas, a plataforma Qstione e a elaboração de itens."
+date: 2026-03-01
+date-format: "MMMM YYYY"
+categories: ["Tecnologias Educacionais", "Formação Docente"]
+status: "publicado"
+image: "fotos/2026-03-treinamento-canvas-qstione-itens-01.jpg"
+image-alt: "Selfie de duas professoras durante o treinamento de Canvas, Qstione e itens"
+participantes: null
+horas: null
+publico: "Docentes de Medicina"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Tecnologias educacionais"
+ordem: null
+---
+
+Atendendo às solicitações dos professores, o NAPED organizou em **março de 2026** uma série de treinamentos, incluindo um encontro sobre **Canvas, Qstione e elaboração de itens** com a profa. **Thaygra**.
+
+O **Qstione** é a plataforma usada para cadastrar e revisar as questões das provas, e o **Canvas** é o ambiente virtual em que ficam materiais, atividades e notas. Dominar as duas ferramentas — e saber construir um bom item — reduz atrasos no envio de questões e melhora a qualidade das avaliações. A mensagem enviada aos docentes convidava todos a aproveitar esses momentos para aperfeiçoar e enriquecer ainda mais a prática pedagógica.
+
+## Registros
+
+::: {.acao-figura}
+![Treinamento com a profa. Thaygra](../fotos/2026-03-treinamento-canvas-qstione-itens-01.jpg){fig-alt="Selfie de duas professoras durante o treinamento de Canvas, Qstione e itens"}
+:::

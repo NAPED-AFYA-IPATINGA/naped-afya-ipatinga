@@ -11,7 +11,7 @@ horas: null
 publico: "Docentes da Afya Ipatinga"
 cursos: ["Medicina"]
 local: "Afya Ipatinga e WhatsApp"
-projeto: null
+projeto: "Ação geral do NAPED"
 ordem: null
 ---
 

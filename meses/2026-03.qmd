@@ -6,7 +6,62 @@ description: "Ações do NAPED Afya Ipatinga em março de 2026."
 <div class="page-kicker">Linha do tempo · 2026</div>
 
 <div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html"><img src="../fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg" alt="Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">31/03/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
+  <h3><a href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html">Treinamento da Prefeitura — Planejamento Familiar e Contracepção</a></h3><p>Capacitação de 31 de março para profissionais de saúde de Ipatinga, conduzida pela profa. Renata Xavier, do NAPED.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-30-portaria-composicao-naped.html"><img src="../fotos/2026-03-30-portaria-composicao-naped-01.jpg" alt="Primeira página da Portaria DIREG nº 3, de 30 de março de 2026, sobre a composição do NAPED" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">30/03/2026</div><span class="tag">Gestão Institucional</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-03-30-portaria-composicao-naped.html">Portaria de nova composição do NAPED</a></h3><p>Portaria DIREG nº 3, de 30 de março de 2026, que atualiza a composição do Núcleo de Apoio Pedagógico e Experiência Docente.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-03-testes-diagnosticos-tipos-estudo.html"><img src="../fotos/2026-03-testes-diagnosticos-tipos-estudo.jpg" alt="Card da palestra Testes diagnósticos e tipos de estudo, com a Dra. Ana Carolina Lisbôa" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">30/03/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
   <h3><a href="../acoes/2026-03-testes-diagnosticos-tipos-estudo.html">Palestra e oficina ENAMED — Testes diagnósticos e tipos de estudo</a></h3><p>Encontro do Trajetória ENAMED com a Dra. Ana Carolina Lisbôa sobre como acertar questões de testes diagnósticos e tipos de estudo na prática clínica.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html"><img src="../fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg" alt="Professoras sorriem em selfie durante o curso de Excel na sala de informática" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">27/03/2026</div><span class="tag">Formação Docente</span><span class="tag">Tecnologias Educacionais</span>
+  <h3><a href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html">Curso de Excel e atendimentos aos docentes</a></h3><p>Curso de Excel para professores em 27 de março e atendimentos sobre sistema de avaliação, Portal do Professor e Mini-CEX nas Clínicas Integradas.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-26-pid-treinamento-monitores.html"><img src="../fotos/hero-workshop-demo.png" alt="Programa de Iniciação à Docência — treinamento de monitores" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">26/03/2026</div><span class="tag">Formação Discente</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-03-26-pid-treinamento-monitores.html">Programa de Iniciação à Docência — treinamento de monitores</a></h3><p>Palestra de 26 de março, em parceria com o NED, sobre monitoria acadêmica e os primeiros passos na prática docente.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-14-reuniao-alinhamento-docentes-2026-1.html"><img src="../fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-01.jpg" alt="Grande grupo de docentes reunidos durante a reunião de alinhamento de março" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">14/03/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-03-14-reuniao-alinhamento-docentes-2026-1.html">Reunião de alinhamento com os docentes — 14 de março</a></h3><p>Encontro de 14 de março de troca de experiências e alinhamento com o corpo docente no início do semestre 2026.1.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-09-treinamento-mini-cex.html"><img src="../fotos/2026-03-09-treinamento-mini-cex-01.jpg" alt="Grupo de professores do 6º ao 8º período reunidos para foto após o treinamento de Mini-CEX" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">09/03/2026</div><span class="tag">Avaliação</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-03-09-treinamento-mini-cex.html">Treinamento para aplicação do Mini-CEX — 6º, 7º e 8º períodos</a></h3><p>Capacitação de 9 de março com os professores do 6º ao 8º período para inserir o Mini-CEX nas atividades avaliativas.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-05-treinamento-apg-item-prova.html"><img src="../fotos/2026-03-05-treinamento-apg-item-prova-01.jpg" alt="Card do treinamento Revendo passos da APG e os componentes básicos de um item de prova, em 5 de março de 2026, às 13h, na sala 03, com Jaqueline Melo Soares" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">05/03/2026</div><span class="tag">Avaliação</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-03-05-treinamento-apg-item-prova.html">Treinamento para docentes — passos da APG e componentes de um item de prova</a></h3><p>Capacitação de 5 de março com a profa. Jaqueline Melo Soares sobre a condução da APG e a construção de itens de prova.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-napedrinhos-magicos.html"><img src="../fotos/2026-03-napedrinhos-magicos-01.jpg" alt="Arte do projeto Napedrinhos Mágicos com os temas SAEME, NPS e ENAMED e captura da reunião on-line com os padrinhos" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-03-napedrinhos-magicos.html">Napedrinhos Mágicos — padrinhos docentes por período</a></h3><p>Projeto em que 12 docentes representantes apadrinham os períodos do curso para aproximar estudantes de processos como SAEME, NPS e ENAMED.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-preparacao-acreditacao-saeme.html"><img src="../fotos/2026-03-preparacao-acreditacao-saeme-01.jpg" alt="Arte do podcast Pod Acredita sobre a acreditação SAEME" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Qualidade Acadêmica</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-03-preparacao-acreditacao-saeme.html">Preparação para a acreditação SAEME</a></h3><p>Ações do NAPED para envolver os docentes no processo de acreditação SAEME, com material de estudo, podcast e questionário.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-treinamento-canvas-qstione-itens.html"><img src="../fotos/2026-03-treinamento-canvas-qstione-itens-01.jpg" alt="Selfie de duas professoras durante o treinamento de Canvas, Qstione e itens" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-03-treinamento-canvas-qstione-itens.html">Treinamento Canvas, Qstione e itens com a profa. Thaygra</a></h3><p>Treinamentos organizados pelo NAPED a pedido dos docentes sobre Canvas, a plataforma Qstione e a elaboração de itens.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-treinamentos-uca.html"><img src="../fotos/2026-03-treinamentos-uca-01.jpg" alt="Card do NAPED reforçando a importância de concluir os treinamentos da UCA no prazo" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Formação Docente</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-03-treinamentos-uca.html">Treinamentos obrigatórios da UCA</a></h3><p>Mobilização dos docentes para concluir a trilha de treinamentos obrigatórios da Universidade Corporativa Afya.</p></div>
 </article></div>

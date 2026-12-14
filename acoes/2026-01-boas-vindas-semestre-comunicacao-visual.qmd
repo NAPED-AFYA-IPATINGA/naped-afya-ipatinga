@@ -1,0 +1,37 @@
+---
+title: "Boas-vindas ao semestre 2026.1 e comunicação visual com os professores"
+description: "Recepção aos professores no início do semestre 2026.1, com mensagens na sala dos professores, calendário institucional e reconhecimento pelo conceito 4 no ENAMED 2025."
+date: 2026-01-01
+date-format: "MMMM YYYY"
+categories: ["Comunicação Institucional", "Valorização Docente"]
+status: "publicado"
+image: "fotos/2026-01-boas-vindas-semestre-comunicacao-visual-01.jpg"
+image-alt: "Informativo NAPED em Movimento de janeiro de 2026 com fotos da recepção aos professores"
+participantes: null
+horas: null
+publico: "Docentes da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Sala dos professores · Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **janeiro de 2026**, o NAPED preparou a volta dos professores com a campanha **"Sejam bem-vindos a mais um semestre"**, registrada na edição 01/26 do informativo *NAPED em Movimento*.
+
+A sala dos professores recebeu peças de **comunicação visual**: a mensagem "Bem-vindo, professor", o **calendário institucional** com os principais eventos do semestre e um agradecimento ao corpo docente pelo **conceito 4 do curso de Medicina no ENAMED 2025**. Pequenas lembranças foram deixadas nos escaninhos, e a equipe recebeu os docentes pessoalmente.
+
+Comunicar com clareza e reconhecer o trabalho do professor logo no primeiro dia ajuda a criar um ambiente de acolhimento e deixa visíveis as datas e prioridades que vão orientar o semestre.
+
+## Registros
+
+::: {.action-evidence-grid}
+![NAPED em Movimento 01/26](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-01.jpg){fig-alt="Informativo NAPED em Movimento de janeiro de 2026 com fotos da recepção aos professores"}
+
+![Bem-vindo, professor](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-02.jpg){fig-alt="Peça rosa de boas-vindas aos professores exibida na sala dos professores"}
+
+![Conceito 4 no ENAMED 2025](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-03.jpg){fig-alt="Arte comemorando o conceito 4 do curso de Medicina da Afya Ipatinga no ENAMED 2025"}
+
+![Agradecimento aos professores](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-04.jpg){fig-alt="Arte agradecendo aos professores pelo compromisso que ajudou a alcançar a nota 4 no ENAMED"}
+
+![Calendário institucional](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-05.jpg){fig-alt="Calendário institucional do semestre com os principais eventos"}
+:::

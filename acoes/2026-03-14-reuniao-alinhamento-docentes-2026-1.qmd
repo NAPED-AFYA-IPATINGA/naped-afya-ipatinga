@@ -1,0 +1,32 @@
+---
+title: "Reunião de alinhamento com os docentes — 14 de março"
+description: "Encontro de 14 de março de troca de experiências e alinhamento com o corpo docente no início do semestre 2026.1."
+date: 2026-03-14
+categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-01.jpg"
+image-alt: "Grande grupo de docentes reunidos durante a reunião de alinhamento de março"
+participantes: null
+horas: null
+publico: "Docentes de Medicina"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Planejamento acadêmico"
+ordem: null
+---
+
+Em **14 de março de 2026**, o NAPED realizou a **Reunião de Alinhamento 2026.1** com os docentes, descrita no informativo *NAPED em Movimento* 03/26 como "um momento de troca de experiências e muito aprendizado".
+
+Os registros mostram os professores reunidos no auditório e, depois, em mesas de trabalho, com materiais impressos, cartazes e atividades em grupo. Com o semestre já em andamento, o encontro permitiu ajustar o planejamento a partir do que os docentes estavam vivendo em sala e reforçar os combinados de avaliação, documentação e uso das plataformas. As listas de presença estão em [Comprovações](../comprovacoes.qmd).
+
+## Registros
+
+::: {.action-evidence-grid}
+![Docentes reunidos](../fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-01.jpg){fig-alt="Grande grupo de docentes reunidos durante a reunião de alinhamento de março"}
+
+![Atividade em mesas](../fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-02.jpg){fig-alt="Docentes trabalham em mesas com materiais durante a reunião"}
+
+![Grupos de trabalho](../fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-03.jpg){fig-alt="Professores discutem em grupos durante o alinhamento"}
+
+![Construção coletiva](../fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-04.jpg){fig-alt="Docentes produzem cartazes em atividade de grupo"}
+:::

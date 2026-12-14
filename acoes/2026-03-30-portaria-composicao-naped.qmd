@@ -1,0 +1,26 @@
+---
+title: "Portaria de nova composição do NAPED"
+description: "Portaria DIREG nº 3, de 30 de março de 2026, que atualiza a composição do Núcleo de Apoio Pedagógico e Experiência Docente."
+date: 2026-03-30
+categories: ["Gestão Institucional", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-03-30-portaria-composicao-naped-01.jpg"
+image-alt: "Primeira página da Portaria DIREG nº 3, de 30 de março de 2026, sobre a composição do NAPED"
+participantes: null
+horas: null
+publico: "Comunidade acadêmica"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **30 de março de 2026**, o diretor geral da Afya Faculdade de Ciências Médicas de Ipatinga publicou a **Portaria DIREG nº 3**, que altera a composição do **NAPED — Núcleo de Apoio Pedagógico e Experiência Docente**.
+
+A portaria registra o desligamento da profa. **Maria Luiza Franco de Sales** do núcleo e nomeia as professoras **Renata Xavier de Almeida** e **Rafaela Drumond Araujo** como novas integrantes, além de listar a composição completa do NAPED a partir daquela data. A formalização dá respaldo institucional à equipe que conduz as ações de desenvolvimento docente da faculdade.
+
+## Registros
+
+::: {.acao-figura}
+![Portaria DIREG nº 3](../fotos/2026-03-30-portaria-composicao-naped-01.jpg){fig-alt="Primeira página da Portaria DIREG nº 3, de 30 de março de 2026, sobre a composição do NAPED"}
+:::

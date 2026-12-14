@@ -1,0 +1,34 @@
+---
+title: "Reunião on-line com os preceptores — benefícios, SAEME e pós-graduação"
+description: "Encontro on-line de 7 de abril com os preceptores do curso de Medicina e contato permanente sobre a pós-graduação, indicador do SAEME."
+date: 2026-04-07
+categories: ["Formação de Preceptores", "Qualidade Acadêmica"]
+status: "publicado"
+image: "fotos/2026-04-07-reuniao-online-preceptores-01.jpg"
+image-alt: "Card convidando os preceptores para a reunião on-line de 7 de abril, às 18h30, com pauta sobre benefícios, SAEME e pós-graduação"
+participantes: null
+horas: null
+publico: "Preceptores do curso de Medicina"
+cursos: ["Medicina"]
+local: "Reunião on-line"
+projeto: "Projeto Preceptoria"
+ordem: null
+---
+
+Em **7 de abril de 2026**, às **18h30**, o NAPED reuniu os **preceptores** do curso de Medicina em uma **reunião on-line**. A pauta tratou de três temas: os **benefícios** oferecidos aos preceptores, a **acreditação SAEME** e a **pós-graduação**.
+
+O acesso dos preceptores à pós-graduação é um dos indicadores avaliados pelo SAEME. Por isso, além da reunião, a equipe manteve **contato ativo e permanente** com cada preceptor, pedindo que acessassem a plataforma, oferecendo ajuda a quem tivesse dificuldade e lembrando que os que entraram no semestre também deviam participar. O encontro "Preceptores em foco" e as mensagens de acompanhamento fazem parte do trabalho que, no segundo semestre, culminou na cerimônia de conclusão da Pós-Graduação em Preceptoria.
+
+## Registros
+
+::: {.action-evidence-grid}
+![É amanhã: reunião on-line](../fotos/2026-04-07-reuniao-online-preceptores-01.jpg){fig-alt="Card convidando os preceptores para a reunião on-line de 7 de abril, às 18h30, com pauta sobre benefícios, SAEME e pós-graduação"}
+
+![Avaliações pelos preceptores](../fotos/2026-04-07-reuniao-online-preceptores-02.jpg){fig-alt="Captura da reunião on-line com slide sobre avaliações pelos preceptores"}
+
+![Preceptores na reunião](../fotos/2026-04-07-reuniao-online-preceptores-03.jpg){fig-alt="Captura de tela com os preceptores participando da reunião on-line"}
+
+![Pós-graduação para preceptores](../fotos/2026-04-07-reuniao-online-preceptores-04.jpg){fig-alt="Arte sobre a pós-graduação para preceptores e educação na saúde"}
+
+![Preceptores em foco](../fotos/2026-04-07-reuniao-online-preceptores-05.jpg){fig-alt="Card Preceptores em Foco, reunião de alinhamento"}
+:::

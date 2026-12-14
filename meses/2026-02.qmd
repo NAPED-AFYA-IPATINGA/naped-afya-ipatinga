@@ -1,0 +1,37 @@
+---
+title: "Fevereiro de 2026"
+description: "Ações do NAPED Afya Ipatinga em fevereiro de 2026."
+---
+
+<div class="page-kicker">Linha do tempo · 2026</div>
+
+<div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-24-planejamento-estrategico-enamed-2026.html"><img src="../fotos/2026-02-24-planejamento-estrategico-enamed-2026-01.jpg" alt="Registro do planejamento estratégico ENAMED 2026 com fotos da reunião e mensagem enviada aos colegas" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">24/02/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-02-24-planejamento-estrategico-enamed-2026.html">Planejamento estratégico ENAMED 2026</a></h3><p>Reunião de 24 de fevereiro para definir as estratégias de engajamento e acompanhamento de docentes e estudantes rumo ao ENAMED 2026.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-acolhimento-novos-docentes.html"><img src="../fotos/2026-02-acolhimento-novos-docentes-01.jpg" alt="Arte de boas-vindas aos novos docentes com fotos dos professores recebidos" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Acolhimento Docente</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-02-acolhimento-novos-docentes.html">Acolhimento dos novos docentes</a></h3><p>Recepção a cinco novos docentes, com boas-vindas da equipe NAPED e apoio no cadastro facial para acesso à faculdade.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-afya-folia-sala-professores.html"><img src="../fotos/2026-02-afya-folia-sala-professores-01.jpg" alt="Informativo de fevereiro de 2026 com a decoração Afya Folia na sala dos professores e outras ações do mês" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Valorização Docente</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-02-afya-folia-sala-professores.html">Afya Folia — Carnaval na sala dos professores</a></h3><p>Decoração de Carnaval preparada pelo NAPED na sala dos professores em fevereiro de 2026.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html"><img src="../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg" alt="Integrantes do NAPED e docentes reunidas para foto" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html">Atendimentos aos docentes — IESC, APG e Canvas</a></h3><p>Bate-papo sobre o IESC e apoio individual aos professores na condução da APG e no uso do Canvas.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-divulgacao-sthem-docentes.html"><img src="../fotos/2026-02-divulgacao-sthem-docentes-01.jpg" alt="Arte do NAPED avisando os docentes sobre as inscrições do STHEM" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Inovação Pedagógica</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-02-divulgacao-sthem-docentes.html">Divulgação do STHEM Brasil aos docentes</a></h3><p>Campanha do NAPED para divulgar aos professores as inscrições do STHEM Brasil e do XII Fórum Internacional de Inovação Acadêmica.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-implantacao-sonosim-soi-ham.html"><img src="../fotos/2026-02-implantacao-sonosim-soi-ham-01.jpg" alt="Professores sorriem enquanto testam o simulador SonoSim diante da tela interativa" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-02-implantacao-sonosim-soi-ham.html">Implantação do SonoSim — treinamento dos docentes de SOI e HAM</a></h3><p>Início do uso do simulador de ultrassonografia SonoSim nas aulas de Medicina, com treinamento prático dos professores de SOI e HAM.</p></div>
+</article></div>

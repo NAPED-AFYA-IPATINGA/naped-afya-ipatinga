@@ -1,0 +1,30 @@
+---
+title: "Treinamento para aplicação do Mini-CEX — 6º, 7º e 8º períodos"
+description: "Capacitação de 9 de março com os professores do 6º ao 8º período para inserir o Mini-CEX nas atividades avaliativas."
+date: 2026-03-09
+categories: ["Avaliação", "Formação Docente"]
+status: "publicado"
+image: "fotos/2026-03-09-treinamento-mini-cex-01.jpg"
+image-alt: "Grupo de professores do 6º ao 8º período reunidos para foto após o treinamento de Mini-CEX"
+participantes: null
+horas: null
+publico: "Docentes do 6º, 7º e 8º períodos"
+cursos: ["Medicina"]
+local: "Sala 06 · Afya Ipatinga"
+projeto: "Formação docente em avaliação"
+ordem: null
+---
+
+Em **9 de março de 2026**, às **19h**, na **sala 06**, o NAPED realizou o **treinamento para aplicação do Mini-CEX** com os professores do **6º, 7º e 8º períodos**.
+
+O **Mini-CEX** (*Mini Clinical Evaluation Exercise*) é uma avaliação em que o professor observa o estudante em um atendimento real ou simulado — anamnese, exame físico, raciocínio clínico, comunicação — e, em seguida, oferece um feedback imediato e estruturado. Por ser curto e repetível, ele acompanha a evolução do estudante ao longo do período.
+
+O encontro foi um momento de alinhamento e fortalecimento das práticas de **avaliação formativa**, contribuindo para o desenvolvimento das competências clínicas dos estudantes. Nas semanas seguintes, o NAPED seguiu discutindo com os docentes de Clínicas Integradas o uso do instrumento e o lançamento das notas no Canvas. A lista de presença está em [Comprovações](../comprovacoes.qmd).
+
+## Registros
+
+::: {.action-evidence-grid}
+![Professores após o treinamento](../fotos/2026-03-09-treinamento-mini-cex-01.jpg){fig-alt="Grupo de professores do 6º ao 8º período reunidos para foto após o treinamento de Mini-CEX"}
+
+![Card do treinamento](../fotos/2026-03-09-treinamento-mini-cex-02.jpg){fig-alt="Card do treinamento para aplicação do Mini-CEX em 9 de março de 2026, às 19h, na sala 06"}
+:::

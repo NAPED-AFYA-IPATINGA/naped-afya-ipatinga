@@ -1,0 +1,29 @@
+---
+title: "Preparação para a acreditação SAEME"
+description: "Ações do NAPED para envolver os docentes no processo de acreditação SAEME, com material de estudo, podcast e questionário."
+date: 2026-03-01
+date-format: "MMMM YYYY"
+categories: ["Qualidade Acadêmica", "Comunicação Institucional"]
+status: "publicado"
+image: "fotos/2026-03-preparacao-acreditacao-saeme-01.jpg"
+image-alt: "Arte do podcast Pod Acredita sobre a acreditação SAEME"
+participantes: null
+horas: null
+publico: "Docentes da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Afya Ipatinga e on-line"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Durante o semestre 2026.1, o NAPED preparou os professores para a **acreditação SAEME** (Sistema de Acreditação de Escolas Médicas). A equipe enviou aos docentes o material **"SAEME Docentes"**, divulgou o podcast **"Pod Acredita"** e aplicou um **questionário** para verificar o conhecimento sobre o processo.
+
+A acreditação avalia a escola como um todo, e o professor participa dela no dia a dia: no planejamento, na avaliação, no acompanhamento dos estudantes. Informar com antecedência, em formatos variados, ajuda cada docente a entender o próprio papel. O trabalho preparou o caminho para a conquista da acreditação, celebrada em outubro.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Pod Acredita](../fotos/2026-03-preparacao-acreditacao-saeme-01.jpg){fig-alt="Arte do podcast Pod Acredita sobre a acreditação SAEME"}
+
+![Questionário SAEME](../fotos/2026-03-preparacao-acreditacao-saeme-02.jpg){fig-alt="Captura do questionário sobre acreditação SAEME enviado aos docentes"}
+:::

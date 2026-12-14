@@ -11,7 +11,7 @@ horas: null
 publico: "Equipe do NAPED"
 cursos: ["Medicina"]
 local: "Reunião on-line"
-projeto: null
+projeto: "Ação geral do NAPED"
 ordem: null
 ---
 

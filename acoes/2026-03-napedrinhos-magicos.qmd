@@ -1,0 +1,29 @@
+---
+title: "Napedrinhos Mágicos — padrinhos docentes por período"
+description: "Projeto em que 12 docentes representantes apadrinham os períodos do curso para aproximar estudantes de processos como SAEME, NPS e ENAMED."
+date: 2026-03-01
+date-format: "MMMM YYYY"
+categories: ["Acompanhamento Acadêmico", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-03-napedrinhos-magicos-01.jpg"
+image-alt: "Arte do projeto Napedrinhos Mágicos com os temas SAEME, NPS e ENAMED e captura da reunião on-line com os padrinhos"
+participantes: null
+horas: null
+publico: "Docentes representantes e estudantes de Medicina"
+cursos: ["Medicina"]
+local: "Afya Ipatinga e encontros on-line"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **março de 2026**, o NAPED lançou os **"Napedrinhos Mágicos"**, o projeto de padrinhos da Afya Ipatinga. A equipe realizou uma reunião de alinhamento com **12 representantes docentes**, que passaram a atuar como "padrinhos" dos períodos do curso e de suas turmas.
+
+No encontro, foram definidos a melhor forma e o momento de abordar os estudantes, o alinhamento de informações e as estratégias de escuta. O objetivo é **esclarecer, disseminar e acolher** processos institucionais que impactam diretamente a experiência do aluno — como o **SAEME**, o **NPS** e o **ENAMED** —, com um docente de referência por período. Os participantes também trouxeram sugestões para melhorar a proposta, pensada como um projeto robusto e de continuidade.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Projeto Padrinhos de Turmas](../fotos/2026-03-napedrinhos-magicos-01.jpg){fig-alt="Arte do projeto Napedrinhos Mágicos com os temas SAEME, NPS e ENAMED e captura da reunião on-line com os padrinhos"}
+
+![Mensagem aos docentes](../fotos/2026-03-napedrinhos-magicos-02.jpg){fig-alt="Mensagem do NAPED explicando a proposta do docente referência por período"}
+:::

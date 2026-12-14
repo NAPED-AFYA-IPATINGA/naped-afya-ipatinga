@@ -11,7 +11,7 @@ horas: null
 publico: "Equipe do NAPED"
 cursos: ["Medicina"]
 local: "On-line e presencial"
-projeto: null
+projeto: "Programa Educadores Multiplicadores"
 ordem: null
 ---
 

@@ -1,0 +1,27 @@
+---
+title: "Afya Folia — Carnaval na sala dos professores"
+description: "Decoração de Carnaval preparada pelo NAPED na sala dos professores em fevereiro de 2026."
+date: 2026-02-01
+date-format: "MMMM YYYY"
+categories: ["Valorização Docente", "Comunicação Institucional"]
+status: "publicado"
+image: "fotos/2026-02-afya-folia-sala-professores-01.jpg"
+image-alt: "Informativo de fevereiro de 2026 com a decoração Afya Folia na sala dos professores e outras ações do mês"
+participantes: null
+horas: null
+publico: "Docentes da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Sala dos professores · Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **fevereiro de 2026**, o clima de Carnaval chegou à sala dos professores com o **Afya Folia**. O NAPED decorou o espaço com guarda-chuvas de frevo, confetes e a marca da campanha, criando um ambiente leve para a rotina de quem passa o dia entre aulas e reuniões.
+
+Ações simples de ambientação fazem parte do cuidado com o bem-estar docente e reforçam a sala dos professores como um espaço de encontro e convivência. O registro integra o informativo *NAPED em Movimento* 02/26.
+
+## Registros
+
+::: {.acao-figura}
+![NAPED em Movimento 02/26](../fotos/2026-02-afya-folia-sala-professores-01.jpg){fig-alt="Informativo de fevereiro de 2026 com a decoração Afya Folia na sala dos professores e outras ações do mês"}
+:::

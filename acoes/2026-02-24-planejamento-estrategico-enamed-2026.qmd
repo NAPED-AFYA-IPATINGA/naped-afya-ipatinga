@@ -1,0 +1,26 @@
+---
+title: "Planejamento estratégico ENAMED 2026"
+description: "Reunião de 24 de fevereiro para definir as estratégias de engajamento e acompanhamento de docentes e estudantes rumo ao ENAMED 2026."
+date: 2026-02-24
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-02-24-planejamento-estrategico-enamed-2026-01.jpg"
+image-alt: "Registro do planejamento estratégico ENAMED 2026 com fotos da reunião e mensagem enviada aos colegas"
+participantes: null
+horas: null
+publico: "Direção, coordenação, NAPED, NED, CPA e ponto focal ENAMED"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+Em **24 de fevereiro de 2026**, a Afya Ipatinga realizou o **Planejamento Estratégico ENAMED 2026**, conduzido pelo **diretor acadêmico Rone Cesário**. Participaram o coordenador de Medicina **Danilo Miranda**, a ponto focal do ENAMED **Giani Martins**, a coordenadora do NAPED **Cristina Gonzaga**, as equipes do **NED** e da **CPA** e o diretor administrativo **Marcelo Campara**.
+
+O grupo alinhou as principais estratégias para **engajar e acompanhar docentes e discentes**, com foco na qualidade pedagógica e na excelência nos resultados. Foi a partir desse planejamento que se organizaram as ações do ano — mentoria, simulados, aulões e reuniões de acompanhamento — reunidas no Projeto ENAMED.
+
+## Registros
+
+::: {.acao-figura}
+![Planejamento das ações ENAMED](../fotos/2026-02-24-planejamento-estrategico-enamed-2026-01.jpg){fig-alt="Registro do planejamento estratégico ENAMED 2026 com fotos da reunião e mensagem enviada aos colegas"}
+:::

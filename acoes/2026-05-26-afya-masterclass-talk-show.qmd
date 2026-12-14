@@ -1,0 +1,26 @@
+---
+title: "Afya Masterclass Talk Show — o futuro da Medicina e a IA"
+description: "Talk show de 26 de maio com a médica Luma Maria Tavares de Sousa sobre IA na saúde, medicina global e carreira internacional."
+date: 2026-05-26
+categories: ["Formação em Saúde", "Inteligência Artificial"]
+status: "publicado"
+image: "fotos/2026-05-26-afya-masterclass-talk-show-01.jpg"
+image-alt: "Card do Afya Masterclass Talk Show com Luma Maria Tavares de Sousa, em 26 de maio, às 19h30, ao vivo"
+participantes: null
+horas: null
+publico: "Estudantes de Medicina"
+cursos: ["Medicina"]
+local: "Transmissão ao vivo"
+projeto: null
+ordem: null
+---
+
+Em **26 de maio de 2026**, às **19h30**, aconteceu mais uma edição do **Afya Masterclass Talk Show**, com o tema *"Médico do futuro já existe: IA, medicina global e o novo perfil do profissional de saúde"*. A convidada foi **Luma Maria Tavares de Sousa**, médica formada pela UFCE, mestre em Cardiologia e *incoming* PGY1 em Medicina Interna na University of Miami/Jackson Memorial Hospital.
+
+O encontro discutiu a **IA aplicada à saúde**, a **medicina global e a carreira internacional**, as **novas competências** exigidas do profissional de saúde e **como se preparar para o futuro da Medicina** — um futuro cada vez mais tecnológico, global e conectado à inteligência artificial.
+
+## Registros
+
+::: {.acao-figura}
+![Card do Masterclass Talk Show](../fotos/2026-05-26-afya-masterclass-talk-show-01.jpg){fig-alt="Card do Afya Masterclass Talk Show com Luma Maria Tavares de Sousa, em 26 de maio, às 19h30, ao vivo"}
+:::

@@ -1,0 +1,26 @@
+---
+title: "Treinamento da Prefeitura — Planejamento Familiar e Contracepção"
+description: "Capacitação de 31 de março para profissionais de saúde de Ipatinga, conduzida pela profa. Renata Xavier, do NAPED."
+date: 2026-03-31
+categories: ["Formação em Saúde", "Parcerias Institucionais"]
+status: "publicado"
+image: "fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg"
+image-alt: "Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar"
+participantes: null
+horas: null
+publico: "Profissionais de saúde da Prefeitura de Ipatinga"
+cursos: ["Medicina"]
+local: "Afya Faculdade de Ciências Médicas de Ipatinga"
+projeto: null
+ordem: null
+---
+
+Em **31 de março de 2026**, a **Prefeitura de Ipatinga** realizou, na Afya Faculdade de Ciências Médicas, um treinamento para os profissionais de saúde do município sobre **Planejamento Familiar e Contracepção**.
+
+A capacitação foi conduzida pela profa. **Renata Xavier**, docente e integrante do NAPED Ipatinga, que apresentou as principais novidades e práticas da área. Ao abrir suas salas e oferecer a experiência de seus docentes à rede municipal, a faculdade reforça a parceria com a gestão pública e o compromisso com a qualidade do atendimento à população. As listas de presença estão em [Comprovações](../comprovacoes.qmd).
+
+## Registros
+
+::: {.acao-figura}
+![Profissionais no treinamento](../fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg){fig-alt="Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar"}
+:::

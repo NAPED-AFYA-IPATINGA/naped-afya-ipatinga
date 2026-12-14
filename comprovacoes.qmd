@@ -158,6 +158,54 @@ Lista de presença da Capacitação em Ortopedia para Médicos da Atenção Prim
 :::
 
 
+## Registros de participação — semestre 2026.1
+
+### Reunião geral de alinhamento 2026.1 (06/12/2025)
+
+Listas de presença da reunião geral com os docentes de Medicina que preparou o semestre 2026.1. [Acesse o texto da ação](acoes/2025-12-reuniao-geral-alinhamento-2026-1.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença — Reunião geral de alinhamento 2026.1 (06/12/2025) — documento 1](fotos/2025-12-06-alinhamento-lista-presenca-01.jpg)](fotos/2025-12-06-alinhamento-lista-presenca-01.jpg){.attendance-document}
+
+[![Lista de presença — Reunião geral de alinhamento 2026.1 (06/12/2025) — documento 2](fotos/2025-12-06-alinhamento-lista-presenca-02.jpg)](fotos/2025-12-06-alinhamento-lista-presenca-02.jpg){.attendance-document}
+:::
+
+### Treinamento para aplicação do Mini-CEX (09/03/2026)
+
+Lista de presença dos professores do 6º, 7º e 8º períodos no treinamento de Mini-CEX. [Acesse o texto da ação](acoes/2026-03-09-treinamento-mini-cex.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença — Treinamento para aplicação do Mini-CEX (09/03/2026) — documento 1](fotos/2026-03-09-mini-cex-lista-presenca.jpg)](fotos/2026-03-09-mini-cex-lista-presenca.jpg){.attendance-document}
+:::
+
+### Reunião de alinhamento com os docentes (14/03/2026)
+
+Listas de presença da reunião de alinhamento de março. [Acesse o texto da ação](acoes/2026-03-14-reuniao-alinhamento-docentes-2026-1.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença — Reunião de alinhamento com os docentes (14/03/2026) — documento 1](fotos/2026-03-14-alinhamento-lista-presenca-01.jpg)](fotos/2026-03-14-alinhamento-lista-presenca-01.jpg){.attendance-document}
+
+[![Lista de presença — Reunião de alinhamento com os docentes (14/03/2026) — documento 2](fotos/2026-03-14-alinhamento-lista-presenca-02.jpg)](fotos/2026-03-14-alinhamento-lista-presenca-02.jpg){.attendance-document}
+:::
+
+### PID — treinamento de monitores (26/03/2026)
+
+Lista de presença da palestra Monitoria Acadêmica: iniciando a jornada na prática docente, do Programa de Iniciação à Docência 2026.1. [Acesse o texto da ação](acoes/2026-03-26-pid-treinamento-monitores.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença — PID — treinamento de monitores (26/03/2026) — documento 1](fotos/2026-03-26-pid-monitores-lista-presenca.jpg)](fotos/2026-03-26-pid-monitores-lista-presenca.jpg){.attendance-document}
+:::
+
+### Treinamento da Prefeitura — Planejamento Familiar e Contracepção (31/03/2026)
+
+Listas de presença dos profissionais de saúde do município no treinamento conduzido pela profa. Renata Xavier. [Acesse o texto da ação](acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.qmd).
+
+::: {.attendance-grid}
+[![Lista de presença — Treinamento da Prefeitura — Planejamento Familiar e Contracepção (31/03/2026) — documento 1](fotos/2026-03-31-planejamento-familiar-lista-presenca-01.jpg)](fotos/2026-03-31-planejamento-familiar-lista-presenca-01.jpg){.attendance-document}
+
+[![Lista de presença — Treinamento da Prefeitura — Planejamento Familiar e Contracepção (31/03/2026) — documento 2](fotos/2026-03-31-planejamento-familiar-lista-presenca-02.jpg)](fotos/2026-03-31-planejamento-familiar-lista-presenca-02.jpg){.attendance-document}
+:::
+
 ## Outros registros de participação
 
 ### Oficina de Avaliação Antropométrica

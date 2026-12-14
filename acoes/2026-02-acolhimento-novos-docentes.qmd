@@ -1,0 +1,33 @@
+---
+title: "Acolhimento dos novos docentes"
+description: "Recepção a cinco novos docentes, com boas-vindas da equipe NAPED e apoio no cadastro facial para acesso à faculdade."
+date: 2026-02-01
+date-format: "MMMM YYYY"
+categories: ["Acolhimento Docente", "Desenvolvimento Docente"]
+status: "publicado"
+image: "fotos/2026-02-acolhimento-novos-docentes-01.jpg"
+image-alt: "Arte de boas-vindas aos novos docentes com fotos dos professores recebidos"
+participantes: null
+horas: null
+publico: "Novos docentes"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **fevereiro de 2026**, o NAPED recebeu **cinco novos docentes** na Afya Ipatinga. Cada professor foi acolhido pela equipe, apresentado aos espaços da faculdade e acompanhado no **cadastro facial** que libera o acesso às dependências da instituição.
+
+Os primeiros dias definem muito da experiência de um professor recém-chegado. Ter alguém de referência para resolver questões práticas — como acesso, sistemas e rotinas — e para apresentar o projeto pedagógico do curso facilita a integração e permite que o docente se concentre, desde cedo, nas aulas.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Boas-vindas aos novos docentes](../fotos/2026-02-acolhimento-novos-docentes-01.jpg){fig-alt="Arte de boas-vindas aos novos docentes com fotos dos professores recebidos"}
+
+![Novo docente com a equipe NAPED](../fotos/2026-02-acolhimento-novos-docentes-02.jpg){fig-alt="Integrante do NAPED tira selfie com novo docente"}
+
+![Acolhimento](../fotos/2026-02-acolhimento-novos-docentes-03.jpg){fig-alt="Integrante do NAPED e nova docente sorriem em selfie"}
+
+![Cadastro facial](../fotos/2026-02-acolhimento-novos-docentes-04.jpg){fig-alt="Novo docente realiza o cadastro facial para acesso à faculdade"}
+:::

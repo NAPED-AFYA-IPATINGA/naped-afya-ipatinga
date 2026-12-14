@@ -1,0 +1,32 @@
+---
+title: "NAPED Day 2026 — Dia D na Afya Ipatinga"
+description: "Apresentação, em 7 de maio, da programação do NAPED Day 2026, com o tema Inteligência Artificial e Docência Sustentável."
+date: 2026-05-07
+categories: ["Formação Docente", "Inovação Pedagógica"]
+status: "publicado"
+image: "fotos/2026-05-07-naped-day-dia-d-01.jpg"
+image-alt: "Grupo de docentes e equipe reunidos com brindes do NAPED Day"
+participantes: null
+horas: null
+publico: "Docentes e equipe administrativa"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Na quinta-feira, **7 de maio de 2026**, a Afya Ipatinga realizou o **Dia D do NAPED Day**, um momento de apresentação da programação aos docentes e à equipe administrativa, com uma prévia da experiência preparada para esta edição.
+
+Com o tema **"Inteligência Artificial e Docência Sustentável"**, o **NAPED Day 2026** — em sua **7ª edição** — promove uma imersão em inovação acadêmica, atualização pedagógica e desenvolvimento docente, com oficinas práticas, palestras e trilhas temáticas sobre as transformações do ensino superior. O evento reúne unidades Afya de todo o Brasil em um movimento colaborativo de troca de experiências e de construção de uma docência cada vez mais inovadora, humana e sustentável.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Equipe e docentes no Dia D](../fotos/2026-05-07-naped-day-dia-d-01.jpg){fig-alt="Grupo de docentes e equipe reunidos com brindes do NAPED Day"}
+
+![Lançamento do NAPED Day](../fotos/2026-05-07-naped-day-dia-d-02.jpg){fig-alt="Integrantes da equipe sorriem durante o Dia D do NAPED Day"}
+
+![Comunidade acadêmica reunida](../fotos/2026-05-07-naped-day-dia-d-03.jpg){fig-alt="Docentes e colaboradores reunidos para foto no Dia D do NAPED Day"}
+
+![Clima de celebração](../fotos/2026-05-07-naped-day-dia-d-04.jpg){fig-alt="Participantes com balões e placas do NAPED Day 2026"}
+:::

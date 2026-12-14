@@ -9,4 +9,34 @@ description: "Ações do NAPED Afya Ipatinga em maio de 2026."
   <a class="card-image" href="../acoes/2026-05-projeto-move-metodologias-ativas.html"><img src="../fotos/2026-05-projeto-move-metodologias-ativas-02.png" alt="Participantes reunidos em encontro do Projeto MOVE na Afya Ipatinga" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">30/05/2026</div><span class="tag">Formação Docente</span><span class="tag">Metodologias Ativas</span><span class="tag">Tecnologias Educacionais</span>
   <h3><a href="../acoes/2026-05-projeto-move-metodologias-ativas.html">Projeto MOVE — Oficinas de metodologias ativas</a></h3><p>Encontro do Projeto MOVE com oficinas sobre NotebookLM e aprendizagem em pequenos grupos, promovido pela equipe NAPED.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-29-pocus-ham-iii.html"><img src="../fotos/2026-05-29-pocus-ham-iii-01.jpg" alt="Estudantes de jaleco praticam ultrassonografia à beira-leito com orientação dos professores" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">29/05/2026</div><span class="tag">Metodologias Ativas</span><span class="tag">Formação em Saúde</span>
+  <h3><a href="../acoes/2026-05-29-pocus-ham-iii.html">POCUS — ultrassonografia à beira-leito na aula de HAM III</a></h3><p>Aula de 29 de maio em que os estudantes de HAM III praticaram o POCUS como extensão do exame físico, em simulador e em modelo humano.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-26-afya-masterclass-talk-show.html"><img src="../fotos/2026-05-26-afya-masterclass-talk-show-01.jpg" alt="Card do Afya Masterclass Talk Show com Luma Maria Tavares de Sousa, em 26 de maio, às 19h30, ao vivo" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">26/05/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Inteligência Artificial</span>
+  <h3><a href="../acoes/2026-05-26-afya-masterclass-talk-show.html">Afya Masterclass Talk Show — o futuro da Medicina e a IA</a></h3><p>Talk show de 26 de maio com a médica Luma Maria Tavares de Sousa sobre IA na saúde, medicina global e carreira internacional.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-22-avaliacao-docente-cpa-mural-top-10.html"><img src="../fotos/2026-05-22-avaliacao-docente-cpa-mural-top-10-01.jpg" alt="Mural Top CPA com as fotos dos 10 docentes mais bem avaliados" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">22/05/2026</div><span class="tag">Avaliação Institucional</span><span class="tag">Valorização Docente</span>
+  <h3><a href="../acoes/2026-05-22-avaliacao-docente-cpa-mural-top-10.html">Avaliação Docente da CPA e mural dos 10 docentes mais bem avaliados</a></h3><p>Mobilização para a Avaliação Docente da CPA, de 4 a 22 de maio, e mural com os 10 professores mais bem avaliados.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-18-naped-day-docentes-palestrantes.html"><img src="../fotos/2026-05-18-naped-day-docentes-palestrantes-01.jpg" alt="Card do NAPED Day 2026, 18 de maio, com as professoras Ana Carolina Lisboa e Rafaela Drumond Araújo como palestrantes" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">18/05/2026</div><span class="tag">Valorização Docente</span><span class="tag">Inovação Pedagógica</span>
+  <h3><a href="../acoes/2026-05-18-naped-day-docentes-palestrantes.html">NAPED Day 2026 — docentes da Afya Ipatinga como palestrantes</a></h3><p>Em 18 de maio, as professoras Ana Carolina Lisboa e Rafaela Drumond Araújo palestraram no NAPED Day 2026.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-07-naped-day-dia-d.html"><img src="../fotos/2026-05-07-naped-day-dia-d-01.jpg" alt="Grupo de docentes e equipe reunidos com brindes do NAPED Day" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">07/05/2026</div><span class="tag">Formação Docente</span><span class="tag">Inovação Pedagógica</span>
+  <h3><a href="../acoes/2026-05-07-naped-day-dia-d.html">NAPED Day 2026 — Dia D na Afya Ipatinga</a></h3><p>Apresentação, em 7 de maio, da programação do NAPED Day 2026, com o tema Inteligência Artificial e Docência Sustentável.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-divulgacao-xxii-jornada-academica.html"><img src="../fotos/2026-05-divulgacao-xxii-jornada-academica-01.jpg" alt="Card da XXII Jornada Acadêmica da Saúde e XII Congresso de Atualidades Médicas do Vale do Aço, 26 e 27 de agosto" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/05/2026</div><span class="tag">Produção de Conhecimento</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-05-divulgacao-xxii-jornada-academica.html">Divulgação da XXII Jornada Acadêmica da Saúde — submissão de resumos</a></h3><p>Divulgação do edital da XXII Jornada Acadêmica da Saúde, com submissão de resumos até 10 de junho.</p></div>
 </article></div>

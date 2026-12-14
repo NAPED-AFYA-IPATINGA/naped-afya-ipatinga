@@ -5,19 +5,169 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
 
 <div class="page-kicker">Acervo · 2026</div>
 
-<ul class="month-list"><li><a href="2026-1.html"><strong>2026.1 · Primeiro semestre</strong><span>2 ações</span><b>Ver ações →</b></a></li><li><a href="2026-2.html"><strong>2026.2 · Segundo semestre</strong><span>81 ações</span><b>Ver ações →</b></a></li></ul>
+<ul class="month-list"><li><a href="2026-1.html"><strong>2026.1 · Primeiro semestre</strong><span>32 ações</span><b>Ver ações →</b></a></li><li><a href="2026-2.html"><strong>2026.2 · Segundo semestre</strong><span>81 ações</span><b>Ver ações →</b></a></li></ul>
 
 <h2 id="s2026-1">2026.1 · Primeiro semestre</h2>
-<p class="filter-note">Janeiro a junho de 2026 · 2 ações</p>
+<p class="filter-note">Janeiro a junho de 2026 · 32 ações</p>
 <div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2026-06-27-curso-acls.html"><img src="../fotos/2026-06-27-curso-acls-01.jpg" alt="Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">27/06/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Metodologias Ativas</span>
+  <h3><a href="../acoes/2026-06-27-curso-acls.html">Curso de ACLS — Suporte Avançado de Vida em Cardiologia</a></h3><p>Curso de ACLS de 27 de junho a 2 de julho, com teoria e simulações realísticas de emergências cardiovasculares.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-06-01-afya-em-acao-meio-ambiente.html"><img src="../fotos/2026-06-01-afya-em-acao-meio-ambiente-01.jpg" alt="Grande grupo de estudantes, docentes e técnicos reunidos no evento Afya em Ação pelo Meio Ambiente" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/06/2026</div><span class="tag">Extensão</span><span class="tag">Projetos Institucionais</span>
+  <h3><a href="../acoes/2026-06-01-afya-em-acao-meio-ambiente.html">Afya em Ação pelo Meio Ambiente</a></h3><p>Manhã de 1º de junho sobre sustentabilidade e gestão ambiental, com a participação do Corpo de Bombeiros.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-05-projeto-move-metodologias-ativas.html"><img src="../fotos/2026-05-projeto-move-metodologias-ativas-02.png" alt="Participantes reunidos em encontro do Projeto MOVE na Afya Ipatinga" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">30/05/2026</div><span class="tag">Formação Docente</span><span class="tag">Metodologias Ativas</span><span class="tag">Tecnologias Educacionais</span>
   <h3><a href="../acoes/2026-05-projeto-move-metodologias-ativas.html">Projeto MOVE — Oficinas de metodologias ativas</a></h3><p>Encontro do Projeto MOVE com oficinas sobre NotebookLM e aprendizagem em pequenos grupos, promovido pela equipe NAPED.</p></div>
 </article>
 <article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-29-pocus-ham-iii.html"><img src="../fotos/2026-05-29-pocus-ham-iii-01.jpg" alt="Estudantes de jaleco praticam ultrassonografia à beira-leito com orientação dos professores" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">29/05/2026</div><span class="tag">Metodologias Ativas</span><span class="tag">Formação em Saúde</span>
+  <h3><a href="../acoes/2026-05-29-pocus-ham-iii.html">POCUS — ultrassonografia à beira-leito na aula de HAM III</a></h3><p>Aula de 29 de maio em que os estudantes de HAM III praticaram o POCUS como extensão do exame físico, em simulador e em modelo humano.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-26-afya-masterclass-talk-show.html"><img src="../fotos/2026-05-26-afya-masterclass-talk-show-01.jpg" alt="Card do Afya Masterclass Talk Show com Luma Maria Tavares de Sousa, em 26 de maio, às 19h30, ao vivo" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">26/05/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Inteligência Artificial</span>
+  <h3><a href="../acoes/2026-05-26-afya-masterclass-talk-show.html">Afya Masterclass Talk Show — o futuro da Medicina e a IA</a></h3><p>Talk show de 26 de maio com a médica Luma Maria Tavares de Sousa sobre IA na saúde, medicina global e carreira internacional.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-22-avaliacao-docente-cpa-mural-top-10.html"><img src="../fotos/2026-05-22-avaliacao-docente-cpa-mural-top-10-01.jpg" alt="Mural Top CPA com as fotos dos 10 docentes mais bem avaliados" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">22/05/2026</div><span class="tag">Avaliação Institucional</span><span class="tag">Valorização Docente</span>
+  <h3><a href="../acoes/2026-05-22-avaliacao-docente-cpa-mural-top-10.html">Avaliação Docente da CPA e mural dos 10 docentes mais bem avaliados</a></h3><p>Mobilização para a Avaliação Docente da CPA, de 4 a 22 de maio, e mural com os 10 professores mais bem avaliados.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-18-naped-day-docentes-palestrantes.html"><img src="../fotos/2026-05-18-naped-day-docentes-palestrantes-01.jpg" alt="Card do NAPED Day 2026, 18 de maio, com as professoras Ana Carolina Lisboa e Rafaela Drumond Araújo como palestrantes" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">18/05/2026</div><span class="tag">Valorização Docente</span><span class="tag">Inovação Pedagógica</span>
+  <h3><a href="../acoes/2026-05-18-naped-day-docentes-palestrantes.html">NAPED Day 2026 — docentes da Afya Ipatinga como palestrantes</a></h3><p>Em 18 de maio, as professoras Ana Carolina Lisboa e Rafaela Drumond Araújo palestraram no NAPED Day 2026.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-07-naped-day-dia-d.html"><img src="../fotos/2026-05-07-naped-day-dia-d-01.jpg" alt="Grupo de docentes e equipe reunidos com brindes do NAPED Day" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">07/05/2026</div><span class="tag">Formação Docente</span><span class="tag">Inovação Pedagógica</span>
+  <h3><a href="../acoes/2026-05-07-naped-day-dia-d.html">NAPED Day 2026 — Dia D na Afya Ipatinga</a></h3><p>Apresentação, em 7 de maio, da programação do NAPED Day 2026, com o tema Inteligência Artificial e Docência Sustentável.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-05-divulgacao-xxii-jornada-academica.html"><img src="../fotos/2026-05-divulgacao-xxii-jornada-academica-01.jpg" alt="Card da XXII Jornada Acadêmica da Saúde e XII Congresso de Atualidades Médicas do Vale do Aço, 26 e 27 de agosto" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/05/2026</div><span class="tag">Produção de Conhecimento</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-05-divulgacao-xxii-jornada-academica.html">Divulgação da XXII Jornada Acadêmica da Saúde — submissão de resumos</a></h3><p>Divulgação do edital da XXII Jornada Acadêmica da Saúde, com submissão de resumos até 10 de junho.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-04-24-treinamento-canvas-piepe.html"><img src="../fotos/2026-04-24-treinamento-canvas-piepe-01.jpg" alt="Selfie de docentes na sala de informática durante o treinamento de Canvas e PIEPE" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">24/04/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-04-24-treinamento-canvas-piepe.html">Treinamento de Canvas e PIEPE</a></h3><p>Treinamento de 24 de abril, na sala de informática, sobre o Canvas e a organização do PIEPE.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-04-07-reuniao-online-preceptores.html"><img src="../fotos/2026-04-07-reuniao-online-preceptores-01.jpg" alt="Card convidando os preceptores para a reunião on-line de 7 de abril, às 18h30, com pauta sobre benefícios, SAEME e pós-graduação" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">07/04/2026</div><span class="tag">Formação de Preceptores</span><span class="tag">Qualidade Acadêmica</span>
+  <h3><a href="../acoes/2026-04-07-reuniao-online-preceptores.html">Reunião on-line com os preceptores — benefícios, SAEME e pós-graduação</a></h3><p>Encontro on-line de 7 de abril com os preceptores do curso de Medicina e contato permanente sobre a pós-graduação, indicador do SAEME.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html"><img src="../fotos/2026-03-31-treinamento-prefeitura-planejamento-familiar-01.jpg" alt="Montagem de fotos dos profissionais de saúde da Prefeitura durante o treinamento de planejamento familiar" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">31/03/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
+  <h3><a href="../acoes/2026-03-31-treinamento-prefeitura-planejamento-familiar.html">Treinamento da Prefeitura — Planejamento Familiar e Contracepção</a></h3><p>Capacitação de 31 de março para profissionais de saúde de Ipatinga, conduzida pela profa. Renata Xavier, do NAPED.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-30-portaria-composicao-naped.html"><img src="../fotos/2026-03-30-portaria-composicao-naped-01.jpg" alt="Primeira página da Portaria DIREG nº 3, de 30 de março de 2026, sobre a composição do NAPED" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">30/03/2026</div><span class="tag">Gestão Institucional</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-03-30-portaria-composicao-naped.html">Portaria de nova composição do NAPED</a></h3><p>Portaria DIREG nº 3, de 30 de março de 2026, que atualiza a composição do Núcleo de Apoio Pedagógico e Experiência Docente.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-03-testes-diagnosticos-tipos-estudo.html"><img src="../fotos/2026-03-testes-diagnosticos-tipos-estudo.jpg" alt="Card da palestra Testes diagnósticos e tipos de estudo, com a Dra. Ana Carolina Lisbôa" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">30/03/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
   <h3><a href="../acoes/2026-03-testes-diagnosticos-tipos-estudo.html">Palestra e oficina ENAMED — Testes diagnósticos e tipos de estudo</a></h3><p>Encontro do Trajetória ENAMED com a Dra. Ana Carolina Lisbôa sobre como acertar questões de testes diagnósticos e tipos de estudo na prática clínica.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html"><img src="../fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg" alt="Professoras sorriem em selfie durante o curso de Excel na sala de informática" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">27/03/2026</div><span class="tag">Formação Docente</span><span class="tag">Tecnologias Educacionais</span>
+  <h3><a href="../acoes/2026-03-27-curso-excel-atendimentos-docentes.html">Curso de Excel e atendimentos aos docentes</a></h3><p>Curso de Excel para professores em 27 de março e atendimentos sobre sistema de avaliação, Portal do Professor e Mini-CEX nas Clínicas Integradas.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-26-pid-treinamento-monitores.html"><img src="../fotos/hero-workshop-demo.png" alt="Programa de Iniciação à Docência — treinamento de monitores" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">26/03/2026</div><span class="tag">Formação Discente</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-03-26-pid-treinamento-monitores.html">Programa de Iniciação à Docência — treinamento de monitores</a></h3><p>Palestra de 26 de março, em parceria com o NED, sobre monitoria acadêmica e os primeiros passos na prática docente.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-14-reuniao-alinhamento-docentes-2026-1.html"><img src="../fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-01.jpg" alt="Grande grupo de docentes reunidos durante a reunião de alinhamento de março" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">14/03/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-03-14-reuniao-alinhamento-docentes-2026-1.html">Reunião de alinhamento com os docentes — 14 de março</a></h3><p>Encontro de 14 de março de troca de experiências e alinhamento com o corpo docente no início do semestre 2026.1.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-09-treinamento-mini-cex.html"><img src="../fotos/2026-03-09-treinamento-mini-cex-01.jpg" alt="Grupo de professores do 6º ao 8º período reunidos para foto após o treinamento de Mini-CEX" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">09/03/2026</div><span class="tag">Avaliação</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-03-09-treinamento-mini-cex.html">Treinamento para aplicação do Mini-CEX — 6º, 7º e 8º períodos</a></h3><p>Capacitação de 9 de março com os professores do 6º ao 8º período para inserir o Mini-CEX nas atividades avaliativas.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-05-treinamento-apg-item-prova.html"><img src="../fotos/2026-03-05-treinamento-apg-item-prova-01.jpg" alt="Card do treinamento Revendo passos da APG e os componentes básicos de um item de prova, em 5 de março de 2026, às 13h, na sala 03, com Jaqueline Melo Soares" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">05/03/2026</div><span class="tag">Avaliação</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-03-05-treinamento-apg-item-prova.html">Treinamento para docentes — passos da APG e componentes de um item de prova</a></h3><p>Capacitação de 5 de março com a profa. Jaqueline Melo Soares sobre a condução da APG e a construção de itens de prova.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-napedrinhos-magicos.html"><img src="../fotos/2026-03-napedrinhos-magicos-01.jpg" alt="Arte do projeto Napedrinhos Mágicos com os temas SAEME, NPS e ENAMED e captura da reunião on-line com os padrinhos" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-03-napedrinhos-magicos.html">Napedrinhos Mágicos — padrinhos docentes por período</a></h3><p>Projeto em que 12 docentes representantes apadrinham os períodos do curso para aproximar estudantes de processos como SAEME, NPS e ENAMED.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-preparacao-acreditacao-saeme.html"><img src="../fotos/2026-03-preparacao-acreditacao-saeme-01.jpg" alt="Arte do podcast Pod Acredita sobre a acreditação SAEME" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Qualidade Acadêmica</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-03-preparacao-acreditacao-saeme.html">Preparação para a acreditação SAEME</a></h3><p>Ações do NAPED para envolver os docentes no processo de acreditação SAEME, com material de estudo, podcast e questionário.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-treinamento-canvas-qstione-itens.html"><img src="../fotos/2026-03-treinamento-canvas-qstione-itens-01.jpg" alt="Selfie de duas professoras durante o treinamento de Canvas, Qstione e itens" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-03-treinamento-canvas-qstione-itens.html">Treinamento Canvas, Qstione e itens com a profa. Thaygra</a></h3><p>Treinamentos organizados pelo NAPED a pedido dos docentes sobre Canvas, a plataforma Qstione e a elaboração de itens.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-03-treinamentos-uca.html"><img src="../fotos/2026-03-treinamentos-uca-01.jpg" alt="Card do NAPED reforçando a importância de concluir os treinamentos da UCA no prazo" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/03/2026</div><span class="tag">Formação Docente</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-03-treinamentos-uca.html">Treinamentos obrigatórios da UCA</a></h3><p>Mobilização dos docentes para concluir a trilha de treinamentos obrigatórios da Universidade Corporativa Afya.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-24-planejamento-estrategico-enamed-2026.html"><img src="../fotos/2026-02-24-planejamento-estrategico-enamed-2026-01.jpg" alt="Registro do planejamento estratégico ENAMED 2026 com fotos da reunião e mensagem enviada aos colegas" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">24/02/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-02-24-planejamento-estrategico-enamed-2026.html">Planejamento estratégico ENAMED 2026</a></h3><p>Reunião de 24 de fevereiro para definir as estratégias de engajamento e acompanhamento de docentes e estudantes rumo ao ENAMED 2026.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-acolhimento-novos-docentes.html"><img src="../fotos/2026-02-acolhimento-novos-docentes-01.jpg" alt="Arte de boas-vindas aos novos docentes com fotos dos professores recebidos" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Acolhimento Docente</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-02-acolhimento-novos-docentes.html">Acolhimento dos novos docentes</a></h3><p>Recepção a cinco novos docentes, com boas-vindas da equipe NAPED e apoio no cadastro facial para acesso à faculdade.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-afya-folia-sala-professores.html"><img src="../fotos/2026-02-afya-folia-sala-professores-01.jpg" alt="Informativo de fevereiro de 2026 com a decoração Afya Folia na sala dos professores e outras ações do mês" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Valorização Docente</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-02-afya-folia-sala-professores.html">Afya Folia — Carnaval na sala dos professores</a></h3><p>Decoração de Carnaval preparada pelo NAPED na sala dos professores em fevereiro de 2026.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html"><img src="../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg" alt="Integrantes do NAPED e docentes reunidas para foto" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-02-atendimentos-iesc-apg-canvas.html">Atendimentos aos docentes — IESC, APG e Canvas</a></h3><p>Bate-papo sobre o IESC e apoio individual aos professores na condução da APG e no uso do Canvas.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-divulgacao-sthem-docentes.html"><img src="../fotos/2026-02-divulgacao-sthem-docentes-01.jpg" alt="Arte do NAPED avisando os docentes sobre as inscrições do STHEM" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Inovação Pedagógica</span><span class="tag">Comunicação Institucional</span>
+  <h3><a href="../acoes/2026-02-divulgacao-sthem-docentes.html">Divulgação do STHEM Brasil aos docentes</a></h3><p>Campanha do NAPED para divulgar aos professores as inscrições do STHEM Brasil e do XII Fórum Internacional de Inovação Acadêmica.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-02-implantacao-sonosim-soi-ham.html"><img src="../fotos/2026-02-implantacao-sonosim-soi-ham-01.jpg" alt="Professores sorriem enquanto testam o simulador SonoSim diante da tela interativa" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/02/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Formação Docente</span>
+  <h3><a href="../acoes/2026-02-implantacao-sonosim-soi-ham.html">Implantação do SonoSim — treinamento dos docentes de SOI e HAM</a></h3><p>Início do uso do simulador de ultrassonografia SonoSim nas aulas de Medicina, com treinamento prático dos professores de SOI e HAM.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-01-boas-vindas-semestre-comunicacao-visual.html"><img src="../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-01.jpg" alt="Informativo NAPED em Movimento de janeiro de 2026 com fotos da recepção aos professores" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/01/2026</div><span class="tag">Comunicação Institucional</span><span class="tag">Valorização Docente</span>
+  <h3><a href="../acoes/2026-01-boas-vindas-semestre-comunicacao-visual.html">Boas-vindas ao semestre 2026.1 e comunicação visual com os professores</a></h3><p>Recepção aos professores no início do semestre 2026.1, com mensagens na sala dos professores, calendário institucional e reconhecimento pelo conceito 4 no ENAMED 2025.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-01-sdd-semana-desenvolvimento-docente-2026-1.html"><img src="../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos para foto durante a Semana de Desenvolvimento Docente" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/01/2026</div><span class="tag">Formação Docente</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-01-sdd-semana-desenvolvimento-docente-2026-1.html">SDD — Semana de Desenvolvimento Docente 2026.1</a></h3><p>Registros da Semana de Desenvolvimento Docente que preparou os professores de Medicina para o semestre 2026.1.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html"><img src="../fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">06/12/2025</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html">Reunião geral de alinhamento 2026.1 — docentes de Medicina</a></h3><p>Reunião geral com os docentes de Medicina para preparar o semestre 2026.1, com falas da direção, apresentação da CPA e do NPS e oficinas práticas de Qstione, Canvas/RM e COPPEXI.</p></div>
 </article></div>
 <h2 id="s2026-2">2026.2 · Segundo semestre</h2>
 <p class="filter-note">Julho a dezembro de 2026 · 81 ações</p>

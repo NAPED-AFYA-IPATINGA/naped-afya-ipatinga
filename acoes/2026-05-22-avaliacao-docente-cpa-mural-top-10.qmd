@@ -1,0 +1,28 @@
+---
+title: "Avaliação Docente da CPA e mural dos 10 docentes mais bem avaliados"
+description: "Mobilização para a Avaliação Docente da CPA, de 4 a 22 de maio, e mural com os 10 professores mais bem avaliados."
+date: 2026-05-22
+categories: ["Avaliação Institucional", "Valorização Docente"]
+status: "publicado"
+image: "fotos/2026-05-22-avaliacao-docente-cpa-mural-top-10-01.jpg"
+image-alt: "Mural Top CPA com as fotos dos 10 docentes mais bem avaliados"
+participantes: null
+horas: null
+publico: "Docentes e estudantes"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+De **4 a 22 de maio de 2026**, a Afya Ipatinga realizou o período de **Avaliação Docente da CPA** (Comissão Própria de Avaliação). O NAPED divulgou o período e incentivou a participação, entendendo que o engajamento ativo do corpo docente é a melhor forma de alcançar resultados e consolidar a excelência do ensino.
+
+Encerrado o período, a equipe montou um **mural com os 10 docentes mais bem avaliados** na CPA. Dar visibilidade ao reconhecimento dos estudantes valoriza o trabalho em sala e transforma a avaliação institucional em um momento de celebração, e não apenas de cobrança.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Mural Top 10 CPA](../fotos/2026-05-22-avaliacao-docente-cpa-mural-top-10-01.jpg){fig-alt="Mural Top CPA com as fotos dos 10 docentes mais bem avaliados"}
+
+![Avaliação Docente da CPA](../fotos/2026-05-22-avaliacao-docente-cpa-mural-top-10-02.jpg){fig-alt="Card da Avaliação Docente da CPA, de 4 a 22 de maio"}
+:::

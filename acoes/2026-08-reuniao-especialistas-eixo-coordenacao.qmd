@@ -11,7 +11,7 @@ horas: null
 publico: "Especialistas de eixo e coordenação acadêmica"
 cursos: ["Medicina"]
 local: "Afya Ipatinga"
-projeto: null
+projeto: "Planejamento acadêmico"
 ordem: null
 ---
 

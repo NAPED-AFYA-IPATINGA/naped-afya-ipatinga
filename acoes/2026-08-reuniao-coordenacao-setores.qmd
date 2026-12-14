@@ -11,7 +11,7 @@ horas: null
 publico: "Coordenação acadêmica e setores da Afya Ipatinga"
 cursos: ["Medicina"]
 local: "Afya Ipatinga"
-projeto: null
+projeto: "Planejamento acadêmico"
 ordem: null
 ---
 

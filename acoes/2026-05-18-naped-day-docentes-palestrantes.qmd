@@ -1,0 +1,26 @@
+---
+title: "NAPED Day 2026 — docentes da Afya Ipatinga como palestrantes"
+description: "Em 18 de maio, as professoras Ana Carolina Lisboa e Rafaela Drumond Araújo palestraram no NAPED Day 2026."
+date: 2026-05-18
+categories: ["Valorização Docente", "Inovação Pedagógica"]
+status: "publicado"
+image: "fotos/2026-05-18-naped-day-docentes-palestrantes-01.jpg"
+image-alt: "Card do NAPED Day 2026, 18 de maio, com as professoras Ana Carolina Lisboa e Rafaela Drumond Araújo como palestrantes"
+participantes: null
+horas: null
+publico: "Docentes da rede Afya"
+cursos: ["Medicina"]
+local: "NAPED Day 2026 (evento nacional)"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **18 de maio de 2026**, a Afya Ipatinga esteve representada entre os palestrantes do **NAPED Day 2026**, que completou **7 anos**. As professoras **Ana Carolina Lisboa** e **Rafaela Drumond Araújo** levaram conhecimento, inovação e protagonismo para um dos maiores eventos da rede sobre educação, tecnologia e docência sustentável.
+
+Ver docentes da casa compartilhando suas experiências com professores de todo o país é motivo de orgulho e reforça o papel do NAPED em valorizar quem inspira, ensina e faz a diferença todos os dias.
+
+## Registros
+
+::: {.acao-figura}
+![Tem docente da Afya Ipatinga palestrando](../fotos/2026-05-18-naped-day-docentes-palestrantes-01.jpg){fig-alt="Card do NAPED Day 2026, 18 de maio, com as professoras Ana Carolina Lisboa e Rafaela Drumond Araújo como palestrantes"}
+:::

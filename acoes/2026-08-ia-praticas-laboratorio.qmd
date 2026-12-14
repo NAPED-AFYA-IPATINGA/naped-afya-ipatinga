@@ -11,7 +11,7 @@ horas: null
 publico: "Docentes de práticas de laboratório"
 cursos: ["Medicina"]
 local: "Sala do NAPED · Afya Ipatinga"
-projeto: null
+projeto: "Tecnologias educacionais"
 ordem: null
 ---
 

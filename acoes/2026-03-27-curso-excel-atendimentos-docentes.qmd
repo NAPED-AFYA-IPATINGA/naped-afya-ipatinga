@@ -1,0 +1,37 @@
+---
+title: "Curso de Excel e atendimentos aos docentes"
+description: "Curso de Excel para professores em 27 de março e atendimentos sobre sistema de avaliação, Portal do Professor e Mini-CEX nas Clínicas Integradas."
+date: 2026-03-27
+categories: ["Formação Docente", "Tecnologias Educacionais"]
+status: "publicado"
+image: "fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg"
+image-alt: "Professoras sorriem em selfie durante o curso de Excel na sala de informática"
+participantes: null
+horas: null
+publico: "Docentes de Medicina"
+cursos: ["Medicina"]
+local: "Sala de informática · Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+Em **27 de março de 2026**, às **8h**, na **sala de informática**, o NAPED ofereceu um **curso de Excel para docentes**, com a profa. **Ana Carolina Vale Campos Lisboa**. Planilhas bem organizadas ajudam o professor a acompanhar notas, frequência e desempenho da turma com menos retrabalho.
+
+No mesmo período, a equipe manteve os **atendimentos individuais**:
+
+- **dúvidas sobre o sistema de avaliação**, as datas do calendário e o **Portal do Professor**;
+- **discussão sobre o Mini-CEX nas Clínicas Integradas** e o lançamento das notas no Canvas, dando continuidade ao treinamento de 9 de março.
+
+A programação de março também anunciou o **treinamento de Canvas de 24 de abril**, às 8h, na mesma sala.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Curso de Excel para docentes](../fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg){fig-alt="Professoras sorriem em selfie durante o curso de Excel na sala de informática"}
+
+![Atendimento sobre o sistema de avaliação](../fotos/2026-03-27-curso-excel-atendimentos-docentes-02.jpg){fig-alt="Integrantes do NAPED durante atendimento sobre sistema de avaliação e Portal do Professor"}
+
+![Mini-CEX nas Clínicas Integradas](../fotos/2026-03-27-curso-excel-atendimentos-docentes-03.jpg){fig-alt="Docentes reunidas à mesa discutem o Mini-CEX nas Clínicas Integradas"}
+
+![Programação de treinamentos](../fotos/2026-03-27-curso-excel-atendimentos-docentes-04.jpg){fig-alt="Card com o treinamento de Excel em 27/3 e o treinamento de Canvas em 24/4, às 8h, na sala de informática"}
+:::

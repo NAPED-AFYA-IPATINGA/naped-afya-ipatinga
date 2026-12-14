@@ -1,0 +1,29 @@
+---
+title: "Treinamentos obrigatórios da UCA"
+description: "Mobilização dos docentes para concluir a trilha de treinamentos obrigatórios da Universidade Corporativa Afya."
+date: 2026-03-01
+date-format: "MMMM YYYY"
+categories: ["Formação Docente", "Comunicação Institucional"]
+status: "publicado"
+image: "fotos/2026-03-treinamentos-uca-01.jpg"
+image-alt: "Card do NAPED reforçando a importância de concluir os treinamentos da UCA no prazo"
+participantes: null
+horas: null
+publico: "Docentes da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Universidade Corporativa Afya (on-line)"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+No semestre 2026.1, o NAPED acompanhou de perto a **trilha de treinamentos obrigatórios da UCA** (Universidade Corporativa Afya). A trilha reúne ferramentas, orientações e atualizações para apoiar o dia a dia em sala de aula, e sua conclusão integra as metas institucionais da faculdade.
+
+A equipe enviou mensagens individuais a cada professor com o link de acesso e o prazo, divulgou a campanha **"Trilhas de Aprendizado — Cresça, aprenda, evolua!"** e acompanhou quem ainda tinha pendências. Lembrar, explicar e oferecer ajuda de forma personalizada aumenta a adesão e mostra que o treinamento faz parte do crescimento profissional, e não apenas de uma exigência.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Treinamentos UCA](../fotos/2026-03-treinamentos-uca-01.jpg){fig-alt="Card do NAPED reforçando a importância de concluir os treinamentos da UCA no prazo"}
+
+![Trilhas de Aprendizado UCA](../fotos/2026-03-treinamentos-uca-02.jpg){fig-alt="Arte da campanha Trilhas de Aprendizado da UCA: cresça, aprenda, evolua"}
+:::

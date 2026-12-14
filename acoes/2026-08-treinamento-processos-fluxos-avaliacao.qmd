@@ -11,7 +11,7 @@ horas: null
 publico: "Docentes e equipe acadêmica"
 cursos: ["Medicina"]
 local: "Encontro on-line"
-projeto: null
+projeto: "Formação docente em avaliação"
 ordem: null
 ---
 

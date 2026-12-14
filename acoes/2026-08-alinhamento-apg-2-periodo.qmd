@@ -11,7 +11,7 @@ horas: null
 publico: "Docentes do 2º período"
 cursos: ["Medicina"]
 local: "Sala do NAPED · Afya Ipatinga"
-projeto: null
+projeto: "Planejamento acadêmico"
 ordem: null
 ---
 

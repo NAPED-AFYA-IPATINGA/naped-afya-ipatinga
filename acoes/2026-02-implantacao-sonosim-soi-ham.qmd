@@ -1,0 +1,39 @@
+---
+title: "Implantação do SonoSim — treinamento dos docentes de SOI e HAM"
+description: "Início do uso do simulador de ultrassonografia SonoSim nas aulas de Medicina, com treinamento prático dos professores de SOI e HAM."
+date: 2026-02-01
+date-format: "MMMM YYYY"
+categories: ["Tecnologias Educacionais", "Formação Docente"]
+status: "publicado"
+image: "fotos/2026-02-implantacao-sonosim-soi-ham-01.jpg"
+image-alt: "Professores sorriem enquanto testam o simulador SonoSim diante da tela interativa"
+participantes: null
+horas: null
+publico: "Docentes de SOI e HAM"
+cursos: ["Medicina"]
+local: "Laboratórios · Afya Ipatinga"
+projeto: "Tecnologias educacionais"
+ordem: null
+---
+
+Em **fevereiro de 2026**, a Afya Ipatinga começou a **implantar o SonoSim** nas aulas do curso de Medicina, e o NAPED organizou o **treinamento dos docentes de SOI (Sistemas Orgânicos Integrados) e de HAM (Habilidades e Atitudes Médicas)**.
+
+O SonoSim é uma plataforma de simulação de ultrassonografia: o professor movimenta um transdutor sobre um modelo e a imagem correspondente aparece na tela, como em um exame real. No treinamento, os docentes experimentaram o equipamento em duplas, diante da tela interativa, relacionando a posição do transdutor com as estruturas anatômicas exibidas — o mesmo raciocínio que vão propor aos estudantes em aula.
+
+A implantação foi divulgada no grupo de mensagens do NAPED e no informativo *NAPED em Movimento* de fevereiro. Capacitar os professores antes de levar a tecnologia para a turma garante que a ferramenta seja usada com intenção pedagógica, integrando anatomia, imagem e exame físico.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Docentes experimentam o SonoSim](../fotos/2026-02-implantacao-sonosim-soi-ham-01.jpg){fig-alt="Professores sorriem enquanto testam o simulador SonoSim diante da tela interativa"}
+
+![Treinamento em dupla](../fotos/2026-02-implantacao-sonosim-soi-ham-02.jpg){fig-alt="Professora manuseia o transdutor do SonoSim enquanto outro docente observa a imagem na tela"}
+
+![Imagem na tela interativa](../fotos/2026-02-implantacao-sonosim-soi-ham-03.jpg){fig-alt="Docentes analisam na tela interativa a imagem de ultrassonografia gerada pelo simulador"}
+
+![Treinamento dos docentes de HAM](../fotos/2026-02-implantacao-sonosim-soi-ham-04.jpg){fig-alt="Docentes de HAM praticam com o SonoSim diante da tela"}
+
+![Prática guiada](../fotos/2026-02-implantacao-sonosim-soi-ham-05.jpg){fig-alt="Professores acompanham a demonstração do simulador de ultrassonografia"}
+
+![Divulgação da implantação](../fotos/2026-02-implantacao-sonosim-soi-ham-06.jpg){fig-alt="Arte do NAPED divulgando a implantação do SonoSim nas aulas de Medicina"}
+:::

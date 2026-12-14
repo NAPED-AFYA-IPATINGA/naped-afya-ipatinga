@@ -1,0 +1,27 @@
+---
+title: "Divulgação da XXII Jornada Acadêmica da Saúde — submissão de resumos"
+description: "Divulgação do edital da XXII Jornada Acadêmica da Saúde, com submissão de resumos até 10 de junho."
+date: 2026-05-01
+date-format: "MMMM YYYY"
+categories: ["Produção de Conhecimento", "Comunicação Institucional"]
+status: "publicado"
+image: "fotos/2026-05-divulgacao-xxii-jornada-academica-01.jpg"
+image-alt: "Card da XXII Jornada Acadêmica da Saúde e XII Congresso de Atualidades Médicas do Vale do Aço, 26 e 27 de agosto"
+participantes: null
+horas: null
+publico: "Estudantes e docentes"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Jornada Acadêmica da Saúde"
+ordem: null
+---
+
+Em **maio de 2026**, a Afya Ipatinga divulgou o edital da **XXII Jornada Acadêmica da Saúde**, marcada para **26 e 27 de agosto de 2026**, com o tema **"Saúde em Transformação: desafios contemporâneos e inovação no cuidado"**, junto ao XII Congresso de Atualidades Médicas do Vale do Aço. A **submissão de resumos foi aberta até 10 de junho**.
+
+A chamada convidou estudantes e professores a participar de um espaço de construção coletiva do conhecimento, marcado pela inovação, pela troca de experiências e pela excelência acadêmica. A Jornada aconteceu no segundo semestre e também está registrada no portfólio.
+
+## Registros
+
+::: {.acao-figura}
+![Card da XXII Jornada](../fotos/2026-05-divulgacao-xxii-jornada-academica-01.jpg){fig-alt="Card da XXII Jornada Acadêmica da Saúde e XII Congresso de Atualidades Médicas do Vale do Aço, 26 e 27 de agosto"}
+:::

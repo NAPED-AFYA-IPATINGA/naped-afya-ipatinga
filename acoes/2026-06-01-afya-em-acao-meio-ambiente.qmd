@@ -1,0 +1,32 @@
+---
+title: "Afya em Ação pelo Meio Ambiente"
+description: "Manhã de 1º de junho sobre sustentabilidade e gestão ambiental, com a participação do Corpo de Bombeiros."
+date: 2026-06-01
+categories: ["Extensão", "Projetos Institucionais"]
+status: "publicado"
+image: "fotos/2026-06-01-afya-em-acao-meio-ambiente-01.jpg"
+image-alt: "Grande grupo de estudantes, docentes e técnicos reunidos no evento Afya em Ação pelo Meio Ambiente"
+participantes: null
+horas: null
+publico: "Estudantes, docentes e técnicos administrativos"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: null
+ordem: null
+---
+
+Em **1º de junho de 2026**, a Afya Ipatinga realizou o evento **"Afya em Ação pelo Meio Ambiente"**, reunindo **alunos, docentes e técnicos administrativos** para uma manhã de aprendizado, conscientização e troca de experiências sobre **sustentabilidade, gestão ambiental e preservação dos recursos naturais**.
+
+Especialistas compartilharam perspectivas sobre os desafios e as oportunidades da gestão ambiental, e o **Corpo de Bombeiros** apresentou sua atuação na preservação do meio ambiente. Painéis como "Do lixo aos brinquedos de criança" e "Sustentabilidade em ação: reciclagem" mostraram como pequenas práticas geram impacto. O encontro reforçou que cuidar do planeta é responsabilidade de todos — e que a transformação começa com informação, diálogo e ação.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Participantes do evento](../fotos/2026-06-01-afya-em-acao-meio-ambiente-01.jpg){fig-alt="Grande grupo de estudantes, docentes e técnicos reunidos no evento Afya em Ação pelo Meio Ambiente"}
+
+![Painel de sustentabilidade](../fotos/2026-06-01-afya-em-acao-meio-ambiente-02.jpg){fig-alt="Participantes diante do painel Sustentabilidade em ação, do lixo aos brinquedos de criança"}
+
+![Corpo de Bombeiros](../fotos/2026-06-01-afya-em-acao-meio-ambiente-03.jpg){fig-alt="Integrantes do Corpo de Bombeiros com a equipe da Afya diante do painel do evento"}
+
+![Homenagem aos convidados](../fotos/2026-06-01-afya-em-acao-meio-ambiente-04.jpg){fig-alt="Representantes da Afya e do Corpo de Bombeiros durante o evento"}
+:::

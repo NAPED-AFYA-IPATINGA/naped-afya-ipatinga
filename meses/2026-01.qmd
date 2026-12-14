@@ -1,0 +1,17 @@
+---
+title: "Janeiro de 2026"
+description: "Ações do NAPED Afya Ipatinga em janeiro de 2026."
+---
+
+<div class="page-kicker">Linha do tempo · 2026</div>
+
+<div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2026-01-boas-vindas-semestre-comunicacao-visual.html"><img src="../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-01.jpg" alt="Informativo NAPED em Movimento de janeiro de 2026 com fotos da recepção aos professores" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/01/2026</div><span class="tag">Comunicação Institucional</span><span class="tag">Valorização Docente</span>
+  <h3><a href="../acoes/2026-01-boas-vindas-semestre-comunicacao-visual.html">Boas-vindas ao semestre 2026.1 e comunicação visual com os professores</a></h3><p>Recepção aos professores no início do semestre 2026.1, com mensagens na sala dos professores, calendário institucional e reconhecimento pelo conceito 4 no ENAMED 2025.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-01-sdd-semana-desenvolvimento-docente-2026-1.html"><img src="../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-01.jpg" alt="Grande grupo de docentes de Medicina reunidos para foto durante a Semana de Desenvolvimento Docente" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/01/2026</div><span class="tag">Formação Docente</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-01-sdd-semana-desenvolvimento-docente-2026-1.html">SDD — Semana de Desenvolvimento Docente 2026.1</a></h3><p>Registros da Semana de Desenvolvimento Docente que preparou os professores de Medicina para o semestre 2026.1.</p></div>
+</article></div>

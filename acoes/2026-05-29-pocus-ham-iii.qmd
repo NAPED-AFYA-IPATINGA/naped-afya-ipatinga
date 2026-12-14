@@ -1,0 +1,32 @@
+---
+title: "POCUS — ultrassonografia à beira-leito na aula de HAM III"
+description: "Aula de 29 de maio em que os estudantes de HAM III praticaram o POCUS como extensão do exame físico, em simulador e em modelo humano."
+date: 2026-05-29
+categories: ["Metodologias Ativas", "Formação em Saúde"]
+status: "publicado"
+image: "fotos/2026-05-29-pocus-ham-iii-01.jpg"
+image-alt: "Estudantes de jaleco praticam ultrassonografia à beira-leito com orientação dos professores"
+participantes: null
+horas: null
+publico: "Estudantes de HAM III"
+cursos: ["Medicina"]
+local: "Laboratório de habilidades · Afya Ipatinga"
+projeto: "Tecnologias educacionais"
+ordem: null
+---
+
+Na sexta-feira, **29 de maio de 2026**, na última aula da disciplina **Habilidades e Atitudes Médicas III (HAM III)**, os professores **Flávia Magalhães** e **Fábio Castro** conduziram uma atividade de **POCUS** (*Point-of-Care Ultrasound*) — a ultrassonografia à beira-leito como extensão do exame físico.
+
+Os estudantes exploraram aplicações nas avaliações **abdominal, pulmonar e vascular** e compreenderam como a insonação contribui para uma abordagem clínica mais precisa, segura e baseada em evidências. Para consolidar o aprendizado, a atividade combinou **treinamento em simulador** e **prática em modelo humano real**, aproximando os alunos dos desafios da prática médica contemporânea. A experiência dialoga com a implantação do SonoSim e com o treinamento dos docentes de HAM no início do semestre.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Estudantes na prática de POCUS](../fotos/2026-05-29-pocus-ham-iii-01.jpg){fig-alt="Estudantes de jaleco praticam ultrassonografia à beira-leito com orientação dos professores"}
+
+![Prática em modelo humano](../fotos/2026-05-29-pocus-ham-iii-02.jpg){fig-alt="Estudante realiza ultrassom em modelo humano durante a aula de HAM III"}
+
+![Orientação do professor](../fotos/2026-05-29-pocus-ham-iii-03.jpg){fig-alt="Professor orienta estudantes durante a prática de POCUS"}
+
+![Treinamento em simulador](../fotos/2026-05-29-pocus-ham-iii-04.jpg){fig-alt="Estudantes acompanham a imagem de ultrassom durante o treinamento"}
+:::
