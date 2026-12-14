@@ -23,7 +23,7 @@ A prática simulada permite errar, repetir e discutir cada imagem com o professo
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Estudantes no laboratório](../fotos/2026-02-pratica-sonosim-estudantes-01.jpg){fig-alt="Estudantes de jaleco acompanham a prática com o simulador SonoSim"}
 
 ![Demonstração na tela](../fotos/2026-02-pratica-sonosim-estudantes-02.jpg){fig-alt="Estudantes observam a imagem de ultrassonografia projetada durante a aula"}

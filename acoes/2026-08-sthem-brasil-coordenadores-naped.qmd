@@ -27,12 +27,14 @@ A participação fortaleceu a troca de experiências entre instituições, o apr
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Reunião on-line do STHEM](../fotos/2026-08-sthem-brasil-coordenadores-naped-01.jpg){fig-alt="Tela de reunião on-line com o logotipo do consórcio STHEM de inovação acadêmica"}
 
 ![Encontro STHEM Brasil](../fotos/2026-08-sthem-brasil-coordenadores-naped-02.jpg){fig-alt="Selfie de participantes do STHEM Brasil reunidos em auditório"}
 
 ![Participantes em atividade](../fotos/2026-08-sthem-brasil-coordenadores-naped-03.jpg){fig-alt="Grupo de participantes sorrindo em torno de mesas durante o STHEM Brasil"}
 
-![Representantes no STHEM Brasil](../fotos/2026-08-sthem-brasil-coordenadores-naped-04.jpg){fig-alt="Selfie de dois participantes durante o encontro STHEM Brasil"}
+![Representantes no STHEM Brasil](../fotos/2026-08-sthem-brasil-coordenadores-naped-04.jpg){.retrato fig-alt="Selfie de dois participantes durante o encontro STHEM Brasil"}
+
+![Coordenadores NAPED no STHEM Brasil](../fotos/2026-08-sthem-brasil-coordenadores-naped-05.jpg){fig-alt="Foto coletiva dos coordenadores do NAPED no encontro STHEM Brasil"}
 :::

@@ -22,7 +22,7 @@ Com o tema **"Inteligência Artificial e Docência Sustentável"**, o **NAPED Da
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Equipe e docentes no Dia D](../fotos/2026-05-07-naped-day-dia-d-01.jpg){fig-alt="Grupo de docentes e equipe reunidos com brindes do NAPED Day"}
 
 ![Lançamento do NAPED Day](../fotos/2026-05-07-naped-day-dia-d-02.jpg){fig-alt="Integrantes da equipe sorriem durante o Dia D do NAPED Day"}

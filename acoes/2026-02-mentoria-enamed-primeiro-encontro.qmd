@@ -24,7 +24,7 @@ Os mentores registrados no portfólio são: **Juliana Vasconcelos, Letícia Guim
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Convite para o 1º encontro](../fotos/2026-02-mentoria-enamed-primeiro-encontro-01.jpg){fig-alt="Card Mentoria: 1º encontro com seu docente mentor ENAMED, com os objetivos do encontro"}
 
 ![Mentora Juliana Vasconcelos](../fotos/2026-02-mentoria-enamed-primeiro-encontro-02.jpg){fig-alt="Captura de encontro on-line da mentora Juliana Vasconcelos com estudantes"}
@@ -33,13 +33,13 @@ Os mentores registrados no portfólio são: **Juliana Vasconcelos, Letícia Guim
 
 ![Mentora Lara Saad](../fotos/2026-02-mentoria-enamed-primeiro-encontro-04.jpg){fig-alt="Captura de encontro on-line da mentora Lara Saad com estudantes"}
 
-![Mentora Catarina](../fotos/2026-02-mentoria-enamed-primeiro-encontro-05.jpg){fig-alt="Mentora Catarina em selfie com estudantes em encontro presencial"}
+![Mentora Catarina](../fotos/2026-02-mentoria-enamed-primeiro-encontro-05.jpg){.retrato fig-alt="Mentora Catarina em selfie com estudantes em encontro presencial"}
 
 ![Mentor Rodrigo Rocha](../fotos/2026-02-mentoria-enamed-primeiro-encontro-06.jpg){fig-alt="Mentor Rodrigo Rocha em encontro com estudantes"}
 
-![Encontro on-line](../fotos/2026-02-mentoria-enamed-primeiro-encontro-07.jpg){fig-alt="Captura de tela de encontro on-line da mentoria"}
+![Encontro on-line](../fotos/2026-02-mentoria-enamed-primeiro-encontro-07.jpg){.retrato fig-alt="Captura de tela de encontro on-line da mentoria"}
 
-![Mentoria a distância](../fotos/2026-02-mentoria-enamed-primeiro-encontro-08.jpg){fig-alt="Notebook com encontro on-line da mentoria em andamento"}
+![Mentoria a distância](../fotos/2026-02-mentoria-enamed-primeiro-encontro-08.jpg){.retrato fig-alt="Notebook com encontro on-line da mentoria em andamento"}
 
 ![Mentor em encontro on-line](../fotos/2026-02-mentoria-enamed-primeiro-encontro-09.jpg){fig-alt="Mentor participando do encontro on-line"}
 :::

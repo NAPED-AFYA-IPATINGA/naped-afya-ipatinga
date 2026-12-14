@@ -46,11 +46,11 @@ O NAPED e a Coordenação de Medicina articularam a programação para apoiar os
 ::: {.action-evidence-grid}
 ![Docentes reunidos na abertura da SDD 2027.1](../fotos/2026-12-sdd-2027-1-dia-1.jpg){fig-alt="Foto coletiva dos docentes da Afya Ipatinga com mensagem de agradecimento pela participação na SDD 2027.1"}
 
-![Programação da manhã de 5 de dezembro](../fotos/2026-12-sdd-2027-1-dia-1-01.png){fig-alt="Programação do primeiro dia da SDD 2027.1 com café de boas-vindas, matriz AI First, Novo ENAMED, rubricas no Canvas e Afya Intelligence"}
+![Programação da manhã de 5 de dezembro](../fotos/2026-12-sdd-2027-1-dia-1-01.png){.retrato fig-alt="Programação do primeiro dia da SDD 2027.1 com café de boas-vindas, matriz AI First, Novo ENAMED, rubricas no Canvas e Afya Intelligence"}
 
-![Proposta de ciclo de aprendizagem entre avaliações](../fotos/2026-12-sdd-2027-1-dia-1-02.png){fig-alt="Apresentação aos docentes de uma proposta de ciclo de aprendizagem entre avaliações para 2027.1"}
+![Proposta de ciclo de aprendizagem entre avaliações](../fotos/2026-12-sdd-2027-1-dia-1-02.png){.retrato fig-alt="Apresentação aos docentes de uma proposta de ciclo de aprendizagem entre avaliações para 2027.1"}
 
-![Docentes durante a formação na sala 4](../fotos/2026-12-sdd-2027-1-dia-1-03.png){fig-alt="Docentes acompanham uma apresentação projetada em sala durante a abertura da SDD na Afya Ipatinga"}
+![Docentes durante a formação na sala 4](../fotos/2026-12-sdd-2027-1-dia-1-03.png){.retrato fig-alt="Docentes acompanham uma apresentação projetada em sala durante a abertura da SDD na Afya Ipatinga"}
 :::
 
 ### Vídeo da abertura

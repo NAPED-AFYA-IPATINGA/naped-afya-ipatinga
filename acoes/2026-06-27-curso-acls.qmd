@@ -16,20 +16,28 @@ projeto: null
 ordem: null
 ---
 
-De **27 de junho a 2 de julho de 2026**, a Afya Ipatinga sediou o curso de **Suporte Avançado de Vida em Cardiologia (ACLS)**, uma capacitação essencial na formação médica para reconhecer e manejar as principais emergências cardiovasculares — **parada cardiorrespiratória, arritmias, síndrome coronariana aguda e acidente vascular cerebral**.
+## Emergência cardiovascular em simulação
 
-Com **treinamentos teóricos e simulações realísticas**, o curso fortalece a tomada de decisão clínica, o trabalho em equipe, a comunicação eficaz e a aplicação de protocolos baseados em evidências. Além de preparar profissionais mais seguros para situações críticas — em que intervenções rápidas aumentam as chances de sobrevida —, o ACLS estimula o raciocínio clínico, a liderança e a atuação interdisciplinar.
+De **27 de junho a 2 de julho de 2026**, a Afya Ipatinga sediou o curso de **Suporte Avançado de Vida em Cardiologia (ACLS)**. A capacitação prepara para reconhecer e manejar as principais emergências cardiovasculares: **parada cardiorrespiratória, arritmias, síndrome coronariana aguda e acidente vascular cerebral**.
+
+O curso combina **aulas teóricas e simulações realísticas** no laboratório. Em cada estação, a equipe atende um manequim monitorizado: identifica o ritmo, define as condutas, divide as funções e executa o protocolo em tempo real. Os instrutores acompanham cada decisão e discutem com o grupo o que funcionou e o que pode melhorar.
+
+## Por que o ACLS importa na formação médica
+
+Em uma parada cardiorrespiratória, cada minuto conta. Profissionais treinados agem com mais rapidez e segurança, e isso aumenta as chances de sobrevida e reduz complicações para o paciente. O ACLS fortalece a **tomada de decisão clínica**, o **trabalho em equipe**, a **comunicação eficaz** e a aplicação de **protocolos baseados em evidências científicas**.
+
+Além da técnica, o curso desenvolve o raciocínio clínico, a liderança e a atuação interdisciplinar, competências que o médico leva para qualquer cenário assistencial, do pronto-socorro à enfermaria.
 
 ## Registros
 
-::: {.action-evidence-grid}
-![Turma do ACLS](../fotos/2026-06-27-curso-acls-01.jpg){fig-alt="Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS"}
+::: {.action-evidence-grid .tres}
+![Turma do ACLS](../fotos/2026-06-27-curso-acls-01.jpg){.retrato fig-alt="Instrutores e estudantes reunidos no laboratório de simulação do curso de ACLS"}
 
-![Simulação realística](../fotos/2026-06-27-curso-acls-02.jpg){fig-alt="Estudantes atendem um manequim em cenário de emergência"}
+![Simulação realística](../fotos/2026-06-27-curso-acls-02.jpg){.retrato fig-alt="Estudantes atendem um manequim em cenário de emergência"}
 
-![Treino em equipe](../fotos/2026-06-27-curso-acls-03.jpg){fig-alt="Equipe de estudantes durante estação de simulação do ACLS"}
+![Treino em equipe](../fotos/2026-06-27-curso-acls-03.jpg){.retrato fig-alt="Equipe de estudantes durante estação de simulação do ACLS"}
 
-![Estação de prática](../fotos/2026-06-27-curso-acls-04.jpg){fig-alt="Estudantes praticam manobras em manequim durante o curso"}
+![Estação de prática](../fotos/2026-06-27-curso-acls-04.jpg){.retrato fig-alt="Estudantes praticam manobras em manequim durante o curso"}
 
-![Simulação no ACLS](../fotos/2026-06-27-curso-acls-05.jpg){fig-alt="Estudantes em simulação realística no curso de ACLS"}
+![Simulação no ACLS](../fotos/2026-06-27-curso-acls-05.jpg){.retrato fig-alt="Estudantes em simulação realística no curso de ACLS"}
 :::

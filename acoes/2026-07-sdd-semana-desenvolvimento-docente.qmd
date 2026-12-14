@@ -33,7 +33,7 @@ Para a divulgação, o NAPED criou uma série de cards com horários, atividades
 
 ## Registros
 
-::: {.action-evidence-grid .photo-grid .tres}
+::: {.action-evidence-grid .tres}
 ![Palestra na programação da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-02.jpg){fig-alt="Palestrante com microfone diante dos docentes na sala 12"}
 
 ![Professor conduz atividade da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-03.jpg){fig-alt="Professor fala aos docentes durante atividade da Semana de Desenvolvimento Docente"}
@@ -41,10 +41,12 @@ Para a divulgação, o NAPED criou uma série de cards com horários, atividades
 ![Apresentação com a identidade visual da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-04.jpg){fig-alt="Professora apresenta aos docentes com a tela da SDD ao fundo"}
 :::
 
-::: {.action-evidence-grid}
-![Programação de 1º de julho](../fotos/2026-07-sdd-semana-desenvolvimento-docente-05.jpg){fig-alt="Card com a programação da SDD 2026.2 de quarta-feira, 1º de julho, na sala 12"}
+::: {.action-evidence-grid .tres}
+![Programação de 1º de julho](../fotos/2026-07-sdd-semana-desenvolvimento-docente-05.jpg){.retrato fig-alt="Card com a programação da SDD 2026.2 de quarta-feira, 1º de julho, na sala 12"}
 
-![Programação de 2 de julho](../fotos/2026-07-sdd-semana-desenvolvimento-docente-06.jpg){fig-alt="Card com a programação da SDD 2026.2 de quinta-feira, 2 de julho, na sala 12"}
+![Programação de 2 de julho](../fotos/2026-07-sdd-semana-desenvolvimento-docente-06.jpg){.retrato fig-alt="Card com a programação da SDD 2026.2 de quinta-feira, 2 de julho, na sala 12"}
+
+![Docentes na abertura da SDD](../fotos/2026-07-sdd-semana-desenvolvimento-docente-09.jpg){fig-alt="Docentes reunidos nas mesas durante a abertura da SDD na sala 12"}
 :::
 
 ::: {.acao-largura}

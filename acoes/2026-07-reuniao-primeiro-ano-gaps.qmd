@@ -39,12 +39,16 @@ As mesas trabalharam com perguntas escritas em cartões. Uma delas resume bem o 
 
 Os grupos registraram as ideias em post-its e em painéis desenhados à mão. Em um deles, o estudante aparece entre o **laboratório** e a **sala de aula**, lembrando que a progressão no primeiro ano depende da integração entre teoria e prática, e não de cada espaço isolado.
 
-::: {.action-evidence-grid .photo-grid}
+::: {.action-evidence-grid .tres}
 ![World Café em andamento](../fotos/2026-07-reuniao-primeiro-ano-gaps-01.jpg){fig-alt="Docentes conversam em torno de uma mesa durante o World Café, com o coordenador acadêmico de pé ao centro"}
 
 ![Painel construído pelo grupo](../fotos/2026-07-reuniao-primeiro-ano-gaps-03.jpg){fig-alt="Docentes diante de um flipchart com o desenho de um estudante entre o laboratório e a sala de aula"}
 
 ![Mesa de trabalho do World Café](../fotos/2026-07-reuniao-primeiro-ano-gaps-04.jpg){fig-alt="Docentes e coordenador reunidos em uma mesa com post-its e materiais do World Café"}
+
+![Rodada do World Café](../fotos/2026-07-reuniao-primeiro-ano-gaps-05.jpg){.retrato fig-alt="Coordenador conduz a rodada do World Café diante dos docentes"}
+
+![Conversa na mesa](../fotos/2026-07-reuniao-primeiro-ano-gaps-06.jpg){fig-alt="Docentes conversam em uma das mesas do World Café, com o coordenador ao lado"}
 :::
 
 ## O que o encontro deixa

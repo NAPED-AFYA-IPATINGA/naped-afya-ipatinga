@@ -43,14 +43,14 @@ O encontro terminou reafirmando o compromisso coletivo com o fortalecimento do c
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Docentes reunidos na reunião de alinhamento](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg){fig-alt="Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento"}
 
-![Abertura do encontro](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-02.jpg){fig-alt="Integrantes da direção conversam diante do grupo durante a abertura da reunião"}
+![Abertura do encontro](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-02.jpg){.retrato fig-alt="Integrantes da direção conversam diante do grupo durante a abertura da reunião"}
 
-![Apresentação aos docentes](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-03.jpg){fig-alt="Professor apresenta conteúdo projetado para os docentes sentados às mesas"}
+![Apresentação aos docentes](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-03.jpg){.retrato fig-alt="Professor apresenta conteúdo projetado para os docentes sentados às mesas"}
 
-![Fala ao grupo](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-04.jpg){fig-alt="Professor fala aos docentes durante a reunião de alinhamento"}
+![Fala ao grupo](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-04.jpg){.retrato fig-alt="Professor fala aos docentes durante a reunião de alinhamento"}
 
 ![Oficinas em grupos](../fotos/2025-12-reuniao-geral-alinhamento-2026-1-05.jpg){fig-alt="Docentes reunidos em mesas durante as oficinas práticas"}
 

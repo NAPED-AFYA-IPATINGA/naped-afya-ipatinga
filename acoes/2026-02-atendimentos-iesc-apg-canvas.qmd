@@ -27,11 +27,11 @@ O atendimento próximo permite partir da dúvida real de cada professor e resolv
 ## Registros
 
 ::: {.action-evidence-grid}
-![Equipe NAPED com docentes](../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg){fig-alt="Integrantes do NAPED e docentes reunidas para foto"}
+![Equipe NAPED com docentes](../fotos/2026-02-atendimentos-iesc-apg-canvas-01.jpg){.retrato fig-alt="Integrantes do NAPED e docentes reunidas para foto"}
 
 ![Apoio na APG e no Canvas](../fotos/2026-02-atendimentos-iesc-apg-canvas-02.jpg){fig-alt="Selfie de docentes durante atendimento sobre APG e Canvas"}
 
-![Bate-papo sobre o IESC](../fotos/2026-02-atendimentos-iesc-apg-canvas-03.jpg){fig-alt="Duas professoras conversam sentadas durante o bate-papo sobre o IESC"}
+![Bate-papo sobre o IESC](../fotos/2026-02-atendimentos-iesc-apg-canvas-03.jpg){.retrato fig-alt="Duas professoras conversam sentadas durante o bate-papo sobre o IESC"}
 
-![Atendimento ao computador](../fotos/2026-02-atendimentos-iesc-apg-canvas-04.jpg){fig-alt="Professora trabalha ao computador durante atendimento do NAPED"}
+![Atendimento ao computador](../fotos/2026-02-atendimentos-iesc-apg-canvas-04.jpg){.retrato fig-alt="Professora trabalha ao computador durante atendimento do NAPED"}
 :::

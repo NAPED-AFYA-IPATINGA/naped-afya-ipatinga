@@ -46,9 +46,9 @@ A visualização compartilhada permite que o professor discuta com a turma a rel
 #### Registros da oficina
 
 ::: {.action-evidence-grid}
-![Demonstração do SonoSim em sala](../fotos/2026-12-oficina-sonosim.png){fig-alt="Docentes acompanham a imagem projetada pelo SonoSim enquanto utilizam um modelo anatômico em sala"}
+![Demonstração do SonoSim em sala](../fotos/2026-12-oficina-sonosim.png){.retrato fig-alt="Docentes acompanham a imagem projetada pelo SonoSim enquanto utilizam um modelo anatômico em sala"}
 
-![Prática com o transdutor de simulação](../fotos/2026-12-oficina-sonosim-01.png){fig-alt="Participante utiliza o transdutor de simulação sobre um modelo anatômico com apoio dos colegas"}
+![Prática com o transdutor de simulação](../fotos/2026-12-oficina-sonosim-01.png){.retrato fig-alt="Participante utiliza o transdutor de simulação sobre um modelo anatômico com apoio dos colegas"}
 :::
 
 #### Vídeo da atividade
@@ -76,12 +76,12 @@ Para o professor, informações organizadas no Canvas podem apoiar a leitura do 
 
 #### Registros da apresentação
 
-::: {.action-evidence-grid}
-![Apresentação sobre o Memorial Acadêmico](../fotos/2026-12-memorial-academico-pai.jpg){fig-alt="Apresentação em sala sobre o papel do Canvas e do Afya Intelligence no acompanhamento do Memorial Acadêmico"}
+::: {.action-evidence-grid .tres}
+![Apresentação sobre o Memorial Acadêmico](../fotos/2026-12-memorial-academico-pai.jpg){.retrato fig-alt="Apresentação em sala sobre o papel do Canvas e do Afya Intelligence no acompanhamento do Memorial Acadêmico"}
 
 ![Orientações sobre o encontro individual](../fotos/2026-12-memorial-academico-pai-01.png){fig-alt="Docentes da Afya Ipatinga acompanham a apresentação sobre o encontro individual do Memorial Acadêmico"}
 
-![Orientação de acesso ao Memorial](../fotos/2026-12-memorial-academico-pai-02.png){fig-alt="Docente apresenta as orientações para conferir o vínculo no Portal RM, acessar o Canvas e preparar a devolutiva"}
+![Orientação de acesso ao Memorial](../fotos/2026-12-memorial-academico-pai-02.png){.retrato fig-alt="Docente apresenta as orientações para conferir o vínculo no Portal RM, acessar o Canvas e preparar a devolutiva"}
 :::
 
 #### Vídeo do encontro
@@ -118,8 +118,8 @@ Em um projeto do PIEPE sobre baixa adesão a uma atividade de extensão, por exe
 
 #### Registros da formação
 
-::: {.action-evidence-grid}
-![O Duplo Diamante nos projetos de extensão](../fotos/2026-12-design-thinking-piepe-01.png){fig-alt="Docente apresenta as quatro etapas do Duplo Diamante aplicadas a um projeto de extensão"}
+::: {.action-evidence-grid .tres}
+![O Duplo Diamante nos projetos de extensão](../fotos/2026-12-design-thinking-piepe-01.png){.retrato fig-alt="Docente apresenta as quatro etapas do Duplo Diamante aplicadas a um projeto de extensão"}
 
 ![Discussão sobre a matriz de priorização](../fotos/2026-12-design-thinking-piepe.png){fig-alt="Duas docentes conduzem a discussão sobre o posicionamento das ideias na Matriz de Impacto × Esforço"}
 
@@ -131,7 +131,7 @@ Em um projeto do PIEPE sobre baixa adesão a uma atividade de extensão, por exe
 
 ![Elaboração das propostas](../fotos/2026-12-design-thinking-piepe-05.png){fig-alt="Docentes em grupo trocam ideias e preenchem as fichas de trabalho da oficina"}
 
-![Abertura da oficina de IESC e PIEPE](../fotos/2026-12-design-thinking-piepe-06.png){fig-alt="Facilitadora apresenta o tema Design Thinking na extensão, com o slide de abertura projetado"}
+![Abertura da oficina de IESC e PIEPE](../fotos/2026-12-design-thinking-piepe-06.png){.retrato fig-alt="Facilitadora apresenta o tema Design Thinking na extensão, com o slide de abertura projetado"}
 :::
 
 #### Vídeo da oficina
@@ -154,7 +154,7 @@ Em uma ação de extensão, cada área pode contribuir com uma perspectiva para 
 ::: {.action-evidence-grid}
 ![Apresentação sobre extensão interprofissional](../fotos/2026-12-coppexii-projetos-interprofissionais.jpg){fig-alt="Docente apresenta a relação entre extensão, ensino, pesquisa e participação comunitária"}
 
-![Materiais da atividade prática](../fotos/2026-12-coppexii-projetos-interprofissionais-01.png){fig-alt="Materiais da oficina sobre a mesa, com ilustração de um território e referências aos Objetivos de Desenvolvimento Sustentável"}
+![Materiais da atividade prática](../fotos/2026-12-coppexii-projetos-interprofissionais-01.png){.retrato fig-alt="Materiais da oficina sobre a mesa, com ilustração de um território e referências aos Objetivos de Desenvolvimento Sustentável"}
 :::
 
 ## Registros do terceiro dia
@@ -162,7 +162,7 @@ Em uma ação de extensão, cada área pode contribuir com uma perspectiva para 
 ::: {.action-evidence-grid}
 ![Docentes e equipe do NAPED no encerramento do terceiro dia](../fotos/2026-12-sdd-2027-1-terceiro-dia-01.jpg){fig-alt="Grupo de docentes e equipe do NAPED reunidos diante do painel de boas-vindas à SDD, ao final do terceiro dia"}
 
-![Programação de 8 de dezembro](../fotos/2026-12-sdd-2027-1-terceiro-dia.jpg){fig-alt="Card roxo e rosa da SDD 2027.1 com a programação de terça-feira, 8 de dezembro, na sala 4: horários, atividades, responsáveis e público de cada encontro"}
+![Programação de 8 de dezembro](../fotos/2026-12-sdd-2027-1-terceiro-dia.jpg){.retrato fig-alt="Card roxo e rosa da SDD 2027.1 com a programação de terça-feira, 8 de dezembro, na sala 4: horários, atividades, responsáveis e público de cada encontro"}
 :::
 
 Ao final do dia, o NAPED agradeceu aos docentes pela presença, pela participação e pelas contribuições, e convidou o grupo para a autoavaliação institucional do dia seguinte. As listas de presença foram enviadas ao grupo de evidências do NAPED.

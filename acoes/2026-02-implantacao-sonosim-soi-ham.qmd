@@ -25,12 +25,12 @@ A implantação foi divulgada no grupo de mensagens do NAPED e no informativo *N
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Docentes experimentam o SonoSim](../fotos/2026-02-implantacao-sonosim-soi-ham-01.jpg){fig-alt="Professores sorriem enquanto testam o simulador SonoSim diante da tela interativa"}
 
 ![Treinamento em dupla](../fotos/2026-02-implantacao-sonosim-soi-ham-02.jpg){fig-alt="Professora manuseia o transdutor do SonoSim enquanto outro docente observa a imagem na tela"}
 
-![Imagem na tela interativa](../fotos/2026-02-implantacao-sonosim-soi-ham-03.jpg){fig-alt="Docentes analisam na tela interativa a imagem de ultrassonografia gerada pelo simulador"}
+![Imagem na tela interativa](../fotos/2026-02-implantacao-sonosim-soi-ham-03.jpg){.retrato fig-alt="Docentes analisam na tela interativa a imagem de ultrassonografia gerada pelo simulador"}
 
 ![Treinamento dos docentes de HAM](../fotos/2026-02-implantacao-sonosim-soi-ham-04.jpg){fig-alt="Docentes de HAM praticam com o SonoSim diante da tela"}
 
@@ -40,7 +40,7 @@ A implantação foi divulgada no grupo de mensagens do NAPED e no informativo *N
 
 ![Prática com o SonoSim](../fotos/2026-02-implantacao-sonosim-soi-ham-07.jpg){fig-alt="Professor demonstra o simulador SonoSim diante da tela"}
 
-![Exame no simulador](../fotos/2026-02-implantacao-sonosim-soi-ham-08.jpg){fig-alt="Modelo anatômico de joelho usado na prática com o simulador"}
+![Exame no simulador](../fotos/2026-02-implantacao-sonosim-soi-ham-08.jpg){.retrato fig-alt="Modelo anatômico de joelho usado na prática com o simulador"}
 
 ![Treinamento dos docentes](../fotos/2026-02-implantacao-sonosim-soi-ham-09.jpg){fig-alt="Docentes em treinamento diante da tela do simulador"}
 :::

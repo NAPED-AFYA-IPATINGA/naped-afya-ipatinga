@@ -24,7 +24,7 @@ As especialistas acompanham de perto os docentes de cada eixo e ajudam a levar a
 ## Registros
 
 ::: {.action-evidence-grid}
-![Especialistas reunidas](../fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg){fig-alt="Especialistas de eixo e equipe do NAPED reunidas em torno da mesa"}
+![Especialistas reunidas](../fotos/2026-02-reuniao-especialistas-sdd-mentoria-01.jpg){.retrato fig-alt="Especialistas de eixo e equipe do NAPED reunidas em torno da mesa"}
 
 ![Alinhamento em andamento](../fotos/2026-02-reuniao-especialistas-sdd-mentoria-02.jpg){fig-alt="Participantes da reunião de alinhamento sentados à mesa com notebooks"}
 :::

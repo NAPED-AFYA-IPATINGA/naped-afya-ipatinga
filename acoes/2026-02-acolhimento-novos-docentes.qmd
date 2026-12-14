@@ -27,7 +27,7 @@ Os primeiros dias definem muito da experiência de um professor recém-chegado. 
 
 ![Novo docente com a equipe NAPED](../fotos/2026-02-acolhimento-novos-docentes-02.jpg){fig-alt="Integrante do NAPED tira selfie com novo docente"}
 
-![Acolhimento](../fotos/2026-02-acolhimento-novos-docentes-03.jpg){fig-alt="Integrante do NAPED e nova docente sorriem em selfie"}
+![Acolhimento](../fotos/2026-02-acolhimento-novos-docentes-03.jpg){.retrato fig-alt="Integrante do NAPED e nova docente sorriem em selfie"}
 
-![Cadastro facial](../fotos/2026-02-acolhimento-novos-docentes-04.jpg){fig-alt="Novo docente realiza o cadastro facial para acesso à faculdade"}
+![Cadastro facial](../fotos/2026-02-acolhimento-novos-docentes-04.jpg){.retrato fig-alt="Novo docente realiza o cadastro facial para acesso à faculdade"}
 :::

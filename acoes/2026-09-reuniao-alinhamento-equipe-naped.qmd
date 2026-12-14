@@ -31,3 +31,15 @@ Em 17 de setembro de 2026, a equipe do NAPED reuniu-se para tratar das orientaç
 ## Resultados e encaminhamentos
 
 A reunião fortaleceu a comunicação interna, favoreceu a padronização dos processos e definiu encaminhamentos para apoiar a execução das atividades acadêmicas acompanhadas pelo NAPED.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Equipe reunida](../fotos/2026-09-reuniao-alinhamento-equipe-naped-01.jpg){fig-alt="Integrantes reunidas em mesas durante a reunião de alinhamento"}
+
+![Discussão em grupo](../fotos/2026-09-reuniao-alinhamento-equipe-naped-02.jpg){fig-alt="Participantes discutem em torno da mesa"}
+
+![Alinhamento da equipe](../fotos/2026-09-reuniao-alinhamento-equipe-naped-03.jpg){fig-alt="Participantes reunidas em mesa redonda"}
+
+![Trabalho em mesas](../fotos/2026-09-reuniao-alinhamento-equipe-naped-04.jpg){fig-alt="Participantes trabalhando em grupos nas mesas"}
+:::

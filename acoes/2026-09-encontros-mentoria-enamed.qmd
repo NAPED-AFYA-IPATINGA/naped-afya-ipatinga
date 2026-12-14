@@ -27,12 +27,16 @@ Para acompanhar a adesão, o NAPED organizou um gráfico com o **número de estu
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Encontro on-line da mentoria](../fotos/2026-09-encontros-mentoria-enamed-01.jpg){fig-alt="Mentora e estudantes em videochamada durante encontro da Mentoria ENAMED"}
 
-![Mentoria pelo celular](../fotos/2026-09-encontros-mentoria-enamed-02.jpg){fig-alt="Captura de tela de celular com mentor e estudantes reunidos em videochamada"}
+![Mentoria pelo celular](../fotos/2026-09-encontros-mentoria-enamed-02.jpg){.retrato fig-alt="Captura de tela de celular com mentor e estudantes reunidos em videochamada"}
 
-![Grupo de mentoria em videochamada](../fotos/2026-09-encontros-mentoria-enamed-03.jpg){fig-alt="Captura de tela com vários estudantes e a mentora em encontro on-line"}
+![Grupo de mentoria em videochamada](../fotos/2026-09-encontros-mentoria-enamed-03.jpg){.retrato fig-alt="Captura de tela com vários estudantes e a mentora em encontro on-line"}
 
 ![Participação por encontro em cada grupo](../fotos/2026-09-encontros-mentoria-enamed-04.jpg){fig-alt="Gráfico de barras com o número de estudantes presentes em cada encontro, por mentor, na Mentoria ENAMED 2026"}
+
+![Encontro on-line](../fotos/2026-09-encontros-mentoria-enamed-05.jpg){.retrato fig-alt="Notebook com encontro on-line da mentoria ENAMED"}
+
+![Mentores e estudantes](../fotos/2026-09-encontros-mentoria-enamed-06.jpg){fig-alt="Captura de encontro on-line entre mentores e estudantes"}
 :::

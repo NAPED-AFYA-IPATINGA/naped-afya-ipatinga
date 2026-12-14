@@ -40,8 +40,8 @@ As oficinas aproximaram ferramentas e estratégias do cotidiano de quem ensina, 
 
 ## Primeiro encontro presencial (30/05)
 
-::: {.action-evidence-grid .photo-grid .tres}
-![Card do Projeto MOVE](../fotos/2026-05-projeto-move-metodologias-ativas-04.jpg){fig-alt="Card do Projeto MOVE com data de 30 de maio, às 8h, no auditório da Afya Ipatinga"}
+::: {.action-evidence-grid .tres}
+![Card do Projeto MOVE](../fotos/2026-05-projeto-move-metodologias-ativas-04.jpg){.retrato fig-alt="Card do Projeto MOVE com data de 30 de maio, às 8h, no auditório da Afya Ipatinga"}
 
 ![Recursos tecnológicos no ensino](../fotos/2026-05-projeto-move-metodologias-ativas-05.jpg){fig-alt="Professor apresenta um modelo de neurônio em tela interativa"}
 

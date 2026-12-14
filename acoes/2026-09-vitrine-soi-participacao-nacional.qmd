@@ -29,7 +29,7 @@ O encontro reforçou a importância do intercâmbio entre unidades e da divulga�
 
 ## Evidências
 
-::: {.action-evidence-grid .photo-grid .tres}
+::: {.action-evidence-grid .tres}
 ![Participantes do encontro nacional on-line](../fotos/2026-09-vitrine-soi-02.jpg){fig-alt="Tela de reunião on-line com participantes de diferentes unidades da Afya"}
 
 ![Apresentação de modelos para o desenvolvimento embrionário](../fotos/2026-09-vitrine-soi-03.jpg){fig-alt="Tela de apresentação com modelos tridimensionais usados para mapear a cronologia do desenvolvimento embrionário"}

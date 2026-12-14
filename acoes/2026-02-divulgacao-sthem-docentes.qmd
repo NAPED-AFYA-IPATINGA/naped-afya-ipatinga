@@ -24,10 +24,10 @@ Estimular a participação em redes como o STHEM dá visibilidade às boas prát
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Atenção, docentes!](../fotos/2026-02-divulgacao-sthem-docentes-01.jpg){fig-alt="Arte do NAPED avisando os docentes sobre as inscrições do STHEM"}
 
-![XII Fórum STHEM](../fotos/2026-02-divulgacao-sthem-docentes-02.jpg){fig-alt="Card do XII Fórum Internacional de Inovação Acadêmica do Consórcio STHEM"}
+![XII Fórum STHEM](../fotos/2026-02-divulgacao-sthem-docentes-02.jpg){.retrato fig-alt="Card do XII Fórum Internacional de Inovação Acadêmica do Consórcio STHEM"}
 
 ![STHEM Brasil](../fotos/2026-02-divulgacao-sthem-docentes-03.jpg){fig-alt="Arte do STHEM Brasil com chamada para envio de experiências pelos docentes"}
 :::

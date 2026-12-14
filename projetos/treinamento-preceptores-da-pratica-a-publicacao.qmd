@@ -19,7 +19,7 @@ Ao longo da atividade, os participantes foram convidados a reconhecer situaçõe
 
 ## Evidências do treinamento
 
-::: {.action-evidence-grid .photo-grid}
+::: {.action-evidence-grid}
 ![Registro do encontro on-line com preceptores](../fotos/2026-09-treinamento-preceptores-encontro.jpg){fig-alt="Tela de encontro on-line do treinamento com participantes e lista de presentes"}
 
 ![Pergunta norteadora sobre situações de ensino nas UBS](../fotos/2026-09-treinamento-preceptores-pratica.png){fig-alt="Slide que convida os participantes a identificarem uma situação de ensino interessante vivida na UBS"}

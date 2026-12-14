@@ -50,7 +50,7 @@ Coordenação e NAPED conduziram juntos a discussão, mostrando que o feedback f
 
 #### Registros da simulação
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Docentes acompanham a simulação de feedback na sala 4](../fotos/2026-12-sdd-2027-1-quarto-dia-01.jpg){fig-alt="Professores sentados às mesas da sala 4, com notebooks e cadernos, observam ao fundo duas profissionais simulando uma conversa de feedback"}
 
 ![Simulação da conversa de feedback da autoavaliação](../fotos/2026-12-sdd-2027-1-quarto-dia-02.jpg){fig-alt="Duas profissionais sentadas frente a frente diante de uma mesa com notebook e caderno encenam a devolutiva da autoavaliação docente"}
@@ -71,9 +71,9 @@ A condução ficou com os especialistas e o NAPED: a planilha com as etapas e as
 
 ![Orientação aos docentes durante a seleção de artigos](../fotos/2026-12-sdd-2027-1-quarto-dia-08.jpg){fig-alt="Representante do NAPED, em pé, orienta os docentes sentados com notebooks nas mesas da sala 4, com o painel de boas-vindas à SDD ao fundo"}
 
-![Especialista apresenta a proposta de trabalho com artigos](../fotos/2026-12-sdd-2027-1-quarto-dia-09.jpg){fig-alt="Especialista fala ao grupo em pé, ao lado da representante do NAPED, que acompanha com o celular nas mãos"}
+![Especialista apresenta a proposta de trabalho com artigos](../fotos/2026-12-sdd-2027-1-quarto-dia-09.jpg){.retrato fig-alt="Especialista fala ao grupo em pé, ao lado da representante do NAPED, que acompanha com o celular nas mãos"}
 
-![Diálogo entre o NAPED e uma docente durante a oficina](../fotos/2026-12-sdd-2027-1-quarto-dia-06.jpg){fig-alt="Representante do NAPED conversa com uma docente sentada diante do notebook na sala 4"}
+![Diálogo entre o NAPED e uma docente durante a oficina](../fotos/2026-12-sdd-2027-1-quarto-dia-06.jpg){.retrato fig-alt="Representante do NAPED conversa com uma docente sentada diante do notebook na sala 4"}
 :::
 
 #### Vídeo da oficina
@@ -112,9 +112,9 @@ Sentados em roda nas mesas da sala 4, com tablets e anotações à mão, mentore
 
 ![Visão geral do encontro de mentores](../fotos/2026-12-sdd-2027-1-mentoria-enamed-02.jpg){fig-alt="Vista ampla da sala 4 com os participantes da Mentoria ENAMED reunidos em torno das mesas"}
 
-![Mentores acompanham a discussão](../fotos/2026-12-sdd-2027-1-mentoria-enamed-03.jpg){fig-alt="Mentores sentados à mesa acompanham a conversa durante o encontro da Mentoria ENAMED"}
+![Mentores acompanham a discussão](../fotos/2026-12-sdd-2027-1-mentoria-enamed-03.jpg){.retrato fig-alt="Mentores sentados à mesa acompanham a conversa durante o encontro da Mentoria ENAMED"}
 
-![Troca de ideias para 2027](../fotos/2026-12-sdd-2027-1-mentoria-enamed-04.jpg){fig-alt="Participantes da Mentoria ENAMED conversam à mesa, com tablet e anotações, sobre o engajamento dos estudantes em 2027"}
+![Troca de ideias para 2027](../fotos/2026-12-sdd-2027-1-mentoria-enamed-04.jpg){.retrato fig-alt="Participantes da Mentoria ENAMED conversam à mesa, com tablet e anotações, sobre o engajamento dos estudantes em 2027"}
 :::
 
 ### Clínicas Integradas, Afya Intelligence e Memorial

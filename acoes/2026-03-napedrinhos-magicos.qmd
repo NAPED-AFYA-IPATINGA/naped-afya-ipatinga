@@ -25,5 +25,5 @@ No encontro, foram definidos a melhor forma e o momento de abordar os estudantes
 ::: {.action-evidence-grid}
 ![Projeto Padrinhos de Turmas](../fotos/2026-03-napedrinhos-magicos-01.jpg){fig-alt="Arte do projeto Napedrinhos Mágicos com os temas SAEME, NPS e ENAMED e captura da reunião on-line com os padrinhos"}
 
-![Mensagem aos docentes](../fotos/2026-03-napedrinhos-magicos-02.jpg){fig-alt="Mensagem do NAPED explicando a proposta do docente referência por período"}
+![Mensagem aos docentes](../fotos/2026-03-napedrinhos-magicos-02.jpg){.retrato fig-alt="Mensagem do NAPED explicando a proposta do docente referência por período"}
 :::

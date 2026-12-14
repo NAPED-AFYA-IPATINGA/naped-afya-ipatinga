@@ -21,8 +21,8 @@ O acesso dos preceptores à pós-graduação é um dos indicadores avaliados pel
 
 ## Registros
 
-::: {.action-evidence-grid}
-![É amanhã: reunião on-line](../fotos/2026-04-07-reuniao-online-preceptores-01.jpg){fig-alt="Card convidando os preceptores para a reunião on-line de 7 de abril, às 18h30, com pauta sobre benefícios, SAEME e pós-graduação"}
+::: {.action-evidence-grid .tres}
+![É amanhã: reunião on-line](../fotos/2026-04-07-reuniao-online-preceptores-01.jpg){.retrato fig-alt="Card convidando os preceptores para a reunião on-line de 7 de abril, às 18h30, com pauta sobre benefícios, SAEME e pós-graduação"}
 
 ![Avaliações pelos preceptores](../fotos/2026-04-07-reuniao-online-preceptores-02.jpg){fig-alt="Captura da reunião on-line com slide sobre avaliações pelos preceptores"}
 
@@ -30,7 +30,7 @@ O acesso dos preceptores à pós-graduação é um dos indicadores avaliados pel
 
 ![Pós-graduação para preceptores](../fotos/2026-04-07-reuniao-online-preceptores-04.jpg){fig-alt="Arte sobre a pós-graduação para preceptores e educação na saúde"}
 
-![Preceptores em foco](../fotos/2026-04-07-reuniao-online-preceptores-05.jpg){fig-alt="Card Preceptores em Foco, reunião de alinhamento"}
+![Preceptores em foco](../fotos/2026-04-07-reuniao-online-preceptores-05.jpg){.retrato fig-alt="Card Preceptores em Foco, reunião de alinhamento"}
 
 ![Preceptor na reunião on-line](../fotos/2026-04-07-reuniao-online-preceptores-06.jpg){fig-alt="Preceptor participando da reunião on-line pelo notebook"}
 :::

@@ -22,7 +22,7 @@ Os registros mostram os professores reunidos no auditório e, depois, em mesas d
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Docentes reunidos](../fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-01.jpg){fig-alt="Grande grupo de docentes reunidos durante a reunião de alinhamento de março"}
 
 ![Atividade em mesas](../fotos/2026-03-14-reuniao-alinhamento-docentes-2026-1-02.jpg){fig-alt="Docentes trabalham em mesas com materiais durante a reunião"}

@@ -28,3 +28,11 @@ No período da manhã, foram realizadas sessões sobre prescrição em Pediatria
 À tarde, a programação segue com oficinas de hematologia, interpretação do eletrocardiograma na dor torácica, acesso venoso guiado por ultrassonografia, trabalho de parto, biossensores e outros temas. A diversidade de abordagens amplia o contato dos participantes com áreas e procedimentos que integram o cotidiano profissional.
 
 O encerramento do dia contará com a Abertura Oficial da Jornada. A iniciativa reafirma o compromisso da Afya Ipatinga e do NAPED com experiências acadêmicas que promovem participação, colaboração e formação em saúde orientada pelas necessidades da prática.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Oficina na jornada](../fotos/2026-09-xxii-jornada-academica-saude-01.jpg){.retrato fig-alt="Palestrante apresenta em uma das oficinas da jornada"}
+
+![Oficina de OSCE](../fotos/2026-09-xxii-jornada-academica-saude-02.jpg){fig-alt="Card do NAPED sobre a oficina de OSCE, com fotos de estações práticas"}
+:::

@@ -24,18 +24,18 @@ A SDD é o momento em que o NAPED reúne o corpo docente antes do início das au
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Docentes reunidos na SDD 2026.1](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-01.jpg){fig-alt="Grande grupo de docentes de Medicina reunidos para foto durante a Semana de Desenvolvimento Docente"}
 
-![Atividade em grupos](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-02.jpg){fig-alt="Docentes trabalham em mesas durante a SDD"}
+![Atividade em grupos](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-02.jpg){.retrato fig-alt="Docentes trabalham em mesas durante a SDD"}
 
-![Prática com simulador](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-03.jpg){fig-alt="Professor demonstra atividade prática com manequim durante a SDD"}
+![Prática com simulador](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-03.jpg){.retrato fig-alt="Professor demonstra atividade prática com manequim durante a SDD"}
 
 ![Docentes acompanham apresentação](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-04.jpg){fig-alt="Docentes sentados acompanham uma apresentação na sala"}
 
 ![Equipe e convidados](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-05.jpg){fig-alt="Grupo de professores e equipe reunidos em pé para foto durante a SDD"}
 
-![Atividade da SDD](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-06.jpg){fig-alt="Docentes reunidos em atividade da SDD"}
+![Atividade da SDD](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-06.jpg){.retrato fig-alt="Docentes reunidos em atividade da SDD"}
 
 ![Turma da SDD 2026.1](../fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-07.jpg){fig-alt="Foto ampla dos docentes participantes da SDD"}
 :::

@@ -22,7 +22,7 @@ O **PIEPE** (Programa de Integração Ensino, Pesquisa e Extensão) é um eixo a
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.action-evidence-grid .tres}
 ![Estudantes e professores](../fotos/2026-06-projetos-piepe-01.jpg){fig-alt="Grupo de estudantes reunidos durante a apresentação dos projetos do PIEPE"}
 
 ![Apresentação dos trabalhos](../fotos/2026-06-projetos-piepe-02.jpg){fig-alt="Estudantes apresentam seus projetos diante dos banners"}

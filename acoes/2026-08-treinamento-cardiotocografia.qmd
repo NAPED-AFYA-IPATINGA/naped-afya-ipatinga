@@ -4,8 +4,8 @@ description: "Em parceria com a Prefeitura de Ipatinga, a Afya recebeu profissio
 date: 2026-08-20
 categories: ["Formação em Saúde", "Parcerias Institucionais"]
 status: "publicado"
-image: "fotos/2026-08-treinamento-cardiotocografia-capa.png"
-image-alt: "Arte de capa: Treinamento em cardiotocografia para a Atenção Primária"
+image: "fotos/2026-08-treinamento-cardiotocografia-01.jpg"
+image-alt: "Médica apresenta slides aos profissionais da Atenção Primária na sala 12"
 participantes: null
 horas: null
 publico: "Profissionais da Atenção Primária à Saúde"
@@ -26,6 +26,22 @@ Em **20 de agosto de 2026**, às 14h, a **sala 12 da Afya Ipatinga** recebeu pro
 ## O que fica para a rede
 
 A ação reforça o papel da Afya como parceira da rede de saúde do território: a faculdade abre seu espaço e sua estrutura para a formação continuada de quem atende a população, e o conhecimento volta para as unidades de saúde em forma de cuidado mais seguro para gestantes e bebês.
+
+## Registros
+
+::: {.action-evidence-grid .tres}
+![Dra. Thaís Abreu conduz o treinamento](../fotos/2026-08-treinamento-cardiotocografia-01.jpg){fig-alt="Médica apresenta slides aos profissionais da Atenção Primária na sala 12"}
+
+![Profissionais da rede](../fotos/2026-08-treinamento-cardiotocografia-02.jpg){fig-alt="Profissionais reunidos nas mesas durante o treinamento"}
+
+![Leitura do traçado](../fotos/2026-08-treinamento-cardiotocografia-03.jpg){fig-alt="Apresentação sobre a leitura da cardiotocografia"}
+
+![Discussão de casos](../fotos/2026-08-treinamento-cardiotocografia-04.jpg){fig-alt="Médica conversa com os participantes nas mesas"}
+
+![Treinamento em andamento](../fotos/2026-08-treinamento-cardiotocografia-05.jpg){fig-alt="Participantes acompanham a explicação"}
+
+![Participantes atentos](../fotos/2026-08-treinamento-cardiotocografia-06.jpg){fig-alt="Participantes acompanham a apresentação nas mesas"}
+:::
 
 ## Evidências
 

@@ -34,5 +34,5 @@ Saber quando e como encontrar o NAPED aproxima o núcleo do dia a dia docente e 
 ::: {.action-evidence-grid}
 ![Equipe NAPED](../fotos/2026-08-comunicacao-docentes-atendimento-naped-01.jpg){fig-alt="Card com as fotos e os nomes da coordenadora e dos professores da equipe NAPED"}
 
-![Como acessar o curso do Canvas na UCA](../fotos/2026-08-comunicacao-docentes-atendimento-naped-02.jpg){fig-alt="Guia ilustrado em etapas para acessar os cursos do Canvas na Universidade Corporativa Afya"}
+![Como acessar o curso do Canvas na UCA](../fotos/2026-08-comunicacao-docentes-atendimento-naped-02.jpg){.retrato fig-alt="Guia ilustrado em etapas para acessar os cursos do Canvas na Universidade Corporativa Afya"}
 :::

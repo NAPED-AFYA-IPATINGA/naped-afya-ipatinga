@@ -31,7 +31,7 @@ A programação de março também anunciou o **treinamento de Canvas de 24 de ab
 ::: {.action-evidence-grid}
 ![Curso de Excel para docentes](../fotos/2026-03-27-curso-excel-atendimentos-docentes-01.jpg){fig-alt="Professoras sorriem em selfie durante o curso de Excel na sala de informática"}
 
-![Atendimento sobre o sistema de avaliação](../fotos/2026-03-27-curso-excel-atendimentos-docentes-02.jpg){fig-alt="Integrantes do NAPED durante atendimento sobre sistema de avaliação e Portal do Professor"}
+![Atendimento sobre o sistema de avaliação](../fotos/2026-03-27-curso-excel-atendimentos-docentes-02.jpg){.retrato fig-alt="Integrantes do NAPED durante atendimento sobre sistema de avaliação e Portal do Professor"}
 
 ![Mini-CEX nas Clínicas Integradas](../fotos/2026-03-27-curso-excel-atendimentos-docentes-03.jpg){fig-alt="Docentes reunidas à mesa discutem o Mini-CEX nas Clínicas Integradas"}
 

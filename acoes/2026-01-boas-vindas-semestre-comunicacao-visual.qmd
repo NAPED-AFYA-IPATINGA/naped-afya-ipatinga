@@ -24,12 +24,12 @@ Comunicar com clareza e reconhecer o trabalho do professor logo no primeiro dia 
 
 ## Registros
 
-::: {.action-evidence-grid}
-![NAPED em Movimento 01/26](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-01.jpg){fig-alt="Informativo NAPED em Movimento de janeiro de 2026 com fotos da recepção aos professores"}
+::: {.action-evidence-grid .tres}
+![NAPED em Movimento 01/26](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-01.jpg){.retrato fig-alt="Informativo NAPED em Movimento de janeiro de 2026 com fotos da recepção aos professores"}
 
 ![Bem-vindo, professor](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-02.jpg){fig-alt="Peça rosa de boas-vindas aos professores exibida na sala dos professores"}
 
-![Conceito 4 no ENAMED 2025](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-03.jpg){fig-alt="Arte comemorando o conceito 4 do curso de Medicina da Afya Ipatinga no ENAMED 2025"}
+![Conceito 4 no ENAMED 2025](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-03.jpg){.retrato fig-alt="Arte comemorando o conceito 4 do curso de Medicina da Afya Ipatinga no ENAMED 2025"}
 
 ![Agradecimento aos professores](../fotos/2026-01-boas-vindas-semestre-comunicacao-visual-04.jpg){fig-alt="Arte agradecendo aos professores pelo compromisso que ajudou a alcançar a nota 4 no ENAMED"}
 

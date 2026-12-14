@@ -79,58 +79,73 @@ Evidências de atividade prática da **Liga de Reanimação Neonatal**, sob resp
 [![Integrantes em prática de simulação neonatal](fotos/2026-11-liga-reanimacao-neonatal-06.png)](fotos/2026-11-liga-reanimacao-neonatal-06.png){.attendance-document}
 :::
 
-### SDD — Listas de presença de 01/07/2026
+### SDD 2026.2 — Listas de presença de 01/07/2026
 
-Registros de participação da Semana de Desenvolvimento Docente realizada em 01/07/2026. Selecione uma imagem para consultar o documento em tamanho ampliado.
+Uma lista por atividade do primeiro dia da Semana de Desenvolvimento Docente, *Inteligência Artificial e Docência Sustentável*, com frente e verso lado a lado. Selecione a imagem para ampliar.
 
-::: {.attendance-grid}
-[![Lista de presença da SDD de 01/07/2026 — documento 1](fotos/sdd-2026-07-01-lista-presenca-01.png)](fotos/sdd-2026-07-01-lista-presenca-01.png){.attendance-document}
+::: {.attendance-pairs}
+::: {.attendance-pair}
+**Abertura da SDD: alinhamentos, desafios e perspectivas para o semestre** · 01/07/2026, 08h20 · [ver a ação](acoes/2026-07-sdd-semana-desenvolvimento-docente.qmd)
 
-[![Lista de presença da SDD de 01/07/2026 — documento 2](fotos/sdd-2026-07-01-lista-presenca-02.png)](fotos/sdd-2026-07-01-lista-presenca-02.png){.attendance-document}
+[![Lista de presença, frente e verso: Abertura da SDD: alinhamentos, desafios e perspectivas para o semestre, 01/07/2026](fotos/sdd-2026-07-01-lista-01-frente-verso.jpg)](fotos/sdd-2026-07-01-lista-01-frente-verso.jpg){.attendance-document}
+:::
+::: {.attendance-pair}
+**ENAMED e exames externos: desafios, indicadores e compromisso com a formação do egresso** · 01/07/2026, 09h00 · [ver a ação](acoes/2026-07-sdd-enamed-exames-externos.qmd)
 
-[![Lista de presença da SDD de 01/07/2026 — documento 3](fotos/sdd-2026-07-01-lista-presenca-03.png)](fotos/sdd-2026-07-01-lista-presenca-03.png){.attendance-document}
+[![Lista de presença, frente e verso: ENAMED e exames externos: desafios, indicadores e compromisso com a formação do egresso, 01/07/2026](fotos/sdd-2026-07-01-lista-02-frente-verso.jpg)](fotos/sdd-2026-07-01-lista-02-frente-verso.jpg){.attendance-document}
+:::
+::: {.attendance-pair}
+**Mudanças no Sistema de Avaliação da Medicina: orientações para o corpo docente** · 01/07/2026, 10h30 · [ver a ação](acoes/2026-07-sdd-mudancas-sistema-avaliacao.qmd)
 
-[![Lista de presença da SDD de 01/07/2026 — documento 4](fotos/sdd-2026-07-01-lista-presenca-04.png)](fotos/sdd-2026-07-01-lista-presenca-04.png){.attendance-document}
+[![Lista de presença, frente e verso: Mudanças no Sistema de Avaliação da Medicina: orientações para o corpo docente, 01/07/2026](fotos/sdd-2026-07-01-lista-03-frente-verso.jpg)](fotos/sdd-2026-07-01-lista-03-frente-verso.jpg){.attendance-document}
+:::
+::: {.attendance-pair}
+**Mesas por eixo: desdobrando a Matriz de Avaliação na prática curricular** · 01/07/2026, 11h30 · [ver a ação](acoes/2026-07-sdd-mesas-por-eixo.qmd)
 
-[![Lista de presença da SDD de 01/07/2026 — documento 5](fotos/sdd-2026-07-01-lista-presenca-05.png)](fotos/sdd-2026-07-01-lista-presenca-05.png){.attendance-document}
+[![Lista de presença, frente e verso: Mesas por eixo: desdobrando a Matriz de Avaliação na prática curricular, 01/07/2026](fotos/sdd-2026-07-01-lista-04-frente-verso.jpg)](fotos/sdd-2026-07-01-lista-04-frente-verso.jpg){.attendance-document}
+:::
+::: {.attendance-pair}
+**Oficina: Produção científica em movimento — estratégias para fortalecer publicações e qualificar o Lattes** · 01/07/2026, 14h00 · [ver a ação](acoes/2026-07-sdd-oficinas-formacao-docente.qmd)
 
-[![Lista de presença da SDD de 01/07/2026 — documento 6](fotos/sdd-2026-07-01-lista-presenca-06.png)](fotos/sdd-2026-07-01-lista-presenca-06.png){.attendance-document}
+[![Lista de presença, frente e verso: Oficina: Produção científica em movimento — estratégias para fortalecer publicações e qualificar o Lattes, 01/07/2026](fotos/sdd-2026-07-01-lista-05-frente-verso.jpg)](fotos/sdd-2026-07-01-lista-05-frente-verso.jpg){.attendance-document}
+:::
+::: {.attendance-pair}
+**OSTE na formação docente: desenvolvendo habilidades de ensino por meio de situações estruturadas** · 01/07/2026, 15h30 · [ver a ação](acoes/2026-07-oficina-oste-sdd.qmd)
 
-[![Lista de presença da SDD de 01/07/2026 — documento 7](fotos/sdd-2026-07-01-lista-presenca-07.png)](fotos/sdd-2026-07-01-lista-presenca-07.png){.attendance-document}
-
-[![Lista de presença da SDD de 01/07/2026 — documento 8](fotos/sdd-2026-07-01-lista-presenca-08.png)](fotos/sdd-2026-07-01-lista-presenca-08.png){.attendance-document}
+[![Lista de presença, frente e verso: OSTE na formação docente: desenvolvendo habilidades de ensino por meio de situações estruturadas, 01/07/2026](fotos/sdd-2026-07-01-lista-06-frente-verso.jpg)](fotos/sdd-2026-07-01-lista-06-frente-verso.jpg){.attendance-document}
+:::
 :::
 
-### SDD — Listas de presença de 02/07/2026
+### SDD 2026.2 — Listas de presença de 02/07/2026
 
-Registros de participação do segundo dia da Semana de Desenvolvimento Docente 2026.1, *Inteligência Artificial e Docência Sustentável*. [Acesse a ação das oficinas de formação docente](acoes/2026-07-sdd-oficinas-formacao-docente.qmd).
+Listas das oficinas e atividades do segundo dia da SDD, com frente e verso lado a lado.
 
-::: {.attendance-grid}
-[![Lista de presença da SDD de 02/07/2026 — documento 1](fotos/sdd-2026-07-02-lista-presenca-01.jpg)](fotos/sdd-2026-07-02-lista-presenca-01.jpg){.attendance-document}
+::: {.attendance-pairs}
+::: {.attendance-pair}
+**Oficina: Inteligência Artificial e NotebookLM na prática docente** · 02/07/2026, 09h00 · [ver a ação](acoes/2026-07-sdd-oficinas-formacao-docente.qmd)
 
-[![Lista de presença da SDD de 02/07/2026 — documento 2](fotos/sdd-2026-07-02-lista-presenca-02.jpg)](fotos/sdd-2026-07-02-lista-presenca-02.jpg){.attendance-document}
+[![Lista de presença, frente e verso: Oficina: Inteligência Artificial e NotebookLM na prática docente, 02/07/2026](fotos/sdd-2026-07-02-lista-07-frente-verso.jpg)](fotos/sdd-2026-07-02-lista-07-frente-verso.jpg){.attendance-document}
+:::
+::: {.attendance-pair}
+**Oficina: Produção científica em movimento — estratégias para fortalecer publicações e qualificar o Lattes** · 02/07/2026, 10h30 · [ver a ação](acoes/2026-07-sdd-oficinas-formacao-docente.qmd)
 
-[![Lista de presença da SDD de 02/07/2026 — documento 3](fotos/sdd-2026-07-02-lista-presenca-03.jpg)](fotos/sdd-2026-07-02-lista-presenca-03.jpg){.attendance-document}
+[![Lista de presença, frente e verso: Oficina: Produção científica em movimento — estratégias para fortalecer publicações e qualificar o Lattes, 02/07/2026](fotos/sdd-2026-07-02-lista-08-frente-verso.jpg)](fotos/sdd-2026-07-02-lista-08-frente-verso.jpg){.attendance-document}
+:::
+::: {.attendance-pair}
+**NED em foco: acolhimento discente, diversidade e permanência estudantil** · 02/07/2026, 13h30 · [ver a ação](acoes/2026-07-sdd-oficinas-formacao-docente.qmd)
 
-[![Lista de presença da SDD de 02/07/2026 — documento 4](fotos/sdd-2026-07-02-lista-presenca-04.jpg)](fotos/sdd-2026-07-02-lista-presenca-04.jpg){.attendance-document}
-
-[![Lista de presença da SDD de 02/07/2026 — documento 5](fotos/sdd-2026-07-02-lista-presenca-05.jpg)](fotos/sdd-2026-07-02-lista-presenca-05.jpg){.attendance-document}
-
-[![Lista de presença da SDD de 02/07/2026 — documento 6](fotos/sdd-2026-07-02-lista-presenca-06.jpg)](fotos/sdd-2026-07-02-lista-presenca-06.jpg){.attendance-document}
-
-[![Lista de presença da SDD de 02/07/2026 — documento 7](fotos/sdd-2026-07-02-lista-presenca-07.jpg)](fotos/sdd-2026-07-02-lista-presenca-07.jpg){.attendance-document}
-
-[![Lista de presença da SDD de 02/07/2026 — documento 8](fotos/sdd-2026-07-02-lista-presenca-08.jpg)](fotos/sdd-2026-07-02-lista-presenca-08.jpg){.attendance-document}
+[![Lista de presença, frente e verso: NED em foco: acolhimento discente, diversidade e permanência estudantil, 02/07/2026](fotos/sdd-2026-07-02-lista-09-frente-verso.jpg)](fotos/sdd-2026-07-02-lista-09-frente-verso.jpg){.attendance-document}
+:::
 :::
 
-### SDD — Reunião do 1º ano: listas de presença de 03/07/2026
+### SDD 2026.2 — Lista de presença de 03/07/2026
 
-Registros de participação da Reunião do 1º ano — acolhimento, GAPS de aprendizagem e progressão acadêmica —, no terceiro dia da SDD 2026.1. [Acesse o texto da ação](acoes/2026-07-reuniao-primeiro-ano-gaps.qmd).
+::: {.attendance-pairs}
+::: {.attendance-pair}
+**Reunião do 1º ano: acolhimento, GAPS de aprendizagem e progressão acadêmica** · 03/07/2026, 09h00 · [ver a ação](acoes/2026-07-reuniao-primeiro-ano-gaps.qmd)
 
-::: {.attendance-grid}
-[![Lista de presença da Reunião do 1º ano de 03/07/2026 — documento 1](fotos/sdd-2026-07-03-lista-presenca-01.jpg)](fotos/sdd-2026-07-03-lista-presenca-01.jpg){.attendance-document}
-
-[![Lista de presença da Reunião do 1º ano de 03/07/2026 — documento 2](fotos/sdd-2026-07-03-lista-presenca-02.jpg)](fotos/sdd-2026-07-03-lista-presenca-02.jpg){.attendance-document}
+[![Lista de presença, frente e verso: Reunião do 1º ano: acolhimento, GAPS de aprendizagem e progressão acadêmica, 03/07/2026](fotos/sdd-2026-07-03-lista-10-frente-verso.jpg)](fotos/sdd-2026-07-03-lista-10-frente-verso.jpg){.attendance-document}
+:::
 :::
 
 ### Projeto MOVE — 3º encontro e encerramento da turma 2026/1 (08/08/2026)

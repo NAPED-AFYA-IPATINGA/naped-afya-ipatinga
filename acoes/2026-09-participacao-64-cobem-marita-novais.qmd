@@ -34,7 +34,7 @@ A docente Marita Novais participou do evento representando a Afya Ipatinga. Sua 
 
 ## Registros
 
-::: {.action-evidence-grid .photo-grid}
+::: {.action-evidence-grid}
 ![Marita Novais com participante do 64º COBEM](../fotos/2026-09-cobem-marita-novais-02.png){fig-alt="Marita Novais com participante durante a programação do 64º COBEM"}
 
 ![Marita Novais com participante do 64º COBEM](../fotos/2026-09-cobem-marita-novais-03.jpg){fig-alt="Marita Novais e outra participante no 64º COBEM"}

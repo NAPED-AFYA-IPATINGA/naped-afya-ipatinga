@@ -253,7 +253,7 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-08-circuito-residencia-enamed.html">Circuito Residência Médica — Preparação inteligente para ENAMED e residência</a></h3><p>Encontro especial com Carolina Silveira da Silva sobre preparação estratégica para o ENAMED e a residência médica.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html"><img src="../fotos/2026-08-capacitacao-ortopedia-capa.png" alt="Arte de capa da Capacitação em Ortopedia na Atenção Primária, 26/08/2026" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html"><img src="../fotos/2026-08-capacitacao-ortopedia-atencao-primaria-01.jpg" alt="Médicos da Atenção Primária acompanham a apresentação na sala" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">26/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
   <h3><a href="../acoes/2026-08-capacitacao-ortopedia-atencao-primaria.html">Capacitação em Ortopedia para a Atenção Primária</a></h3><p>Em parceria com a Prefeitura de Ipatinga, médicos da Atenção Primária participaram na Afya de uma capacitação em ortopedia voltada às queixas mais comuns das unidades de saúde.</p></div>
 </article>
@@ -268,7 +268,7 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-08-docencia-em-foco-ia-pesquisa.html">Docência em Foco (Agosto) — IA em Pesquisas e Publicações Acadêmicas</a></h3><p>Edição de agosto da série Docência em Foco sobre o uso da Inteligência Artificial em pesquisas e publicações acadêmicas.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-08-treinamento-cardiotocografia.html"><img src="../fotos/2026-08-treinamento-cardiotocografia-capa.png" alt="Arte de capa: Treinamento em cardiotocografia para a Atenção Primária" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-08-treinamento-cardiotocografia.html"><img src="../fotos/2026-08-treinamento-cardiotocografia-01.jpg" alt="Médica apresenta slides aos profissionais da Atenção Primária na sala 12" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">20/08/2026</div><span class="tag">Formação em Saúde</span><span class="tag">Parcerias Institucionais</span>
   <h3><a href="../acoes/2026-08-treinamento-cardiotocografia.html">Treinamento em cardiotocografia para a Atenção Primária</a></h3><p>Em parceria com a Prefeitura de Ipatinga, a Afya recebeu profissionais da Atenção Primária para atualização em cardiotocografia, exame essencial no acompanhamento do pré-natal.</p></div>
 </article>

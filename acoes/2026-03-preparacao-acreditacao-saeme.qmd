@@ -23,7 +23,7 @@ A acreditação avalia a escola como um todo, e o professor participa dela no di
 ## Registros
 
 ::: {.action-evidence-grid}
-![Pod Acredita](../fotos/2026-03-preparacao-acreditacao-saeme-01.jpg){fig-alt="Arte do podcast Pod Acredita sobre a acreditação SAEME"}
+![Pod Acredita](../fotos/2026-03-preparacao-acreditacao-saeme-01.jpg){.retrato fig-alt="Arte do podcast Pod Acredita sobre a acreditação SAEME"}
 
 ![Questionário SAEME](../fotos/2026-03-preparacao-acreditacao-saeme-02.jpg){fig-alt="Captura do questionário sobre acreditação SAEME enviado aos docentes"}
 :::

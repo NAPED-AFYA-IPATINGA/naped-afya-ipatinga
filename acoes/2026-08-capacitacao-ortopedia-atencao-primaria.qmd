@@ -4,8 +4,8 @@ description: "Em parceria com a Prefeitura de Ipatinga, médicos da Atenção Pr
 date: 2026-08-26
 categories: ["Formação em Saúde", "Parcerias Institucionais"]
 status: "publicado"
-image: "fotos/2026-08-capacitacao-ortopedia-capa.png"
-image-alt: "Arte de capa da Capacitação em Ortopedia na Atenção Primária, 26/08/2026"
+image: "fotos/2026-08-capacitacao-ortopedia-atencao-primaria-01.jpg"
+image-alt: "Médicos da Atenção Primária acompanham a apresentação na sala"
 participantes: null
 horas: null
 publico: "Médicos da Atenção Primária à Saúde"
@@ -26,6 +26,12 @@ Em **26 de agosto de 2026**, a **sala 12 da Afya Ipatinga** recebeu médicos da 
 ## O que fica para a rede
 
 Com profissionais mais seguros na avaliação ortopédica, a rede ganha em resolutividade: menos encaminhamentos desnecessários, filas menores para o especialista e respostas mais rápidas para o paciente. Para a Afya, a ação fortalece a integração entre ensino e serviço, que também é campo de prática para os estudantes.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Capacitação em ortopedia](../fotos/2026-08-capacitacao-ortopedia-atencao-primaria-01.jpg){.retrato fig-alt="Médicos da Atenção Primária acompanham a apresentação na sala"}
+:::
 
 ## Evidências
 
