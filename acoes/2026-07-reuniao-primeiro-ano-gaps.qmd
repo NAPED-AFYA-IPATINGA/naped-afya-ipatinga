@@ -1,11 +1,12 @@
 ---
 title: "SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica"
-description: "Reunião de alinhamento sobre acolhimento, lacunas de aprendizagem e progressão acadêmica no primeiro ano."
+description: "Na SDD 2026.2, os docentes do 1º ano participaram de um World Café conduzido pelo coordenador acadêmico Rone Cesário para discutir acolhimento, lacunas de aprendizagem e progressão dos ingressantes."
 date: 2026-07-03
 categories: ["Formação Docente", "Acompanhamento Acadêmico", "Currículo"]
 status: "publicado"
-image: "fotos/2026-07-reuniao-primeiro-ano-gaps-capa.png"
-image-alt: "Arte de capa: SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica"
+image: "fotos/2026-07-reuniao-primeiro-ano-gaps-01.jpg"
+image-alt: "Docentes conversam em torno de uma mesa durante o World Café da reunião do 1º ano, com o coordenador acadêmico de pé ao centro"
+image-position: "center 55%"
 participantes: null
 horas: null
 minutos-capacitacao: 150
@@ -16,18 +17,38 @@ projeto: ""
 ordem: 10
 ---
 
-## Objetivo
+## O primeiro ano em foco
 
-Alinhar ações de acolhimento e acompanhamento do primeiro ano, com atenção às lacunas de aprendizagem e à progressão acadêmica dos estudantes.
+O primeiro ano é o momento em que o estudante deixa de ser vestibulando e começa a se tornar médico. Muitos chegam com lacunas de base, com hábitos de estudo que ainda não dão conta de um currículo integrado e com a insegurança de quem está longe de casa pela primeira vez. Se esses sinais não forem percebidos cedo, viram reprovação, desânimo e, em alguns casos, evasão.
 
-## Desenvolvimento
+Foi com esse olhar que a **Reunião do 1º Ano**, realizada em **3 de julho de 2026** durante a Semana de Desenvolvimento Docente, reuniu os professores dos primeiros períodos na **sala 12 da Afya Ipatinga**. O objetivo foi pensar juntos o **acolhimento dos estudantes**, a **identificação de GAPS de aprendizagem** e o **acompanhamento da progressão acadêmica**, para planejar ações que favoreçam o desenvolvimento e o sucesso dos ingressantes.
 
-Durante a SDD, docentes e equipe pedagógica se reuniram para discutir necessidades recorrentes do primeiro ano e possibilidades de resposta coordenada ao longo do semestre.
+::: {.acao-figura}
+![Pergunta norteadora do World Café](../fotos/2026-07-reuniao-primeiro-ano-gaps-02.jpg){fig-alt="Professora segura o cartão com a pergunta sobre como a estrutura curricular e os critérios de progressão podem estimular o protagonismo do estudante"}
+:::
 
-## Resultados e encaminhamentos
+## Como funciona um World Café
 
-O encontro favoreceu o planejamento integrado de ações de acompanhamento e o fortalecimento do diálogo entre os responsáveis pela experiência acadêmica inicial.
+A reunião foi conduzida pelo coordenador acadêmico **Rone Cesário** no formato de **World Café**, uma metodologia de conversa em pequenos grupos criada por Juanita Brown e David Isaacs. A sala vira um café: os participantes se distribuem em mesas, cada mesa recebe uma pergunta e, a cada rodada, as pessoas trocam de grupo. Um anfitrião permanece na mesa, resume o que já foi dito para quem chega, e a conversa continua de onde parou. No fim, as ideias de todas as mesas são reunidas em uma plenária.
 
-## Evidências
+O formato funciona bem para professores porque tira a reunião do modelo "um fala e todos escutam". Todo mundo contribui, as experiências de diferentes disciplinas se cruzam, e o resultado é uma leitura coletiva do problema, construída por quem está em sala de aula todos os dias.
 
-A lista de presença da reunião está registrada na documentação da SDD.
+## Perguntas que movimentaram as mesas
+
+As mesas trabalharam com perguntas escritas em cartões. Uma delas resume bem o espírito do encontro: *de que maneira a nossa estrutura curricular e os critérios de progressão podem estimular o protagonismo do estudante, garantindo que ele avance com segurança técnica e maturidade profissional?*
+
+Os grupos registraram as ideias em post-its e em painéis desenhados à mão. Em um deles, o estudante aparece entre o **laboratório** e a **sala de aula**, lembrando que a progressão no primeiro ano depende da integração entre teoria e prática, e não de cada espaço isolado.
+
+::: {.action-evidence-grid .photo-grid}
+![World Café em andamento](../fotos/2026-07-reuniao-primeiro-ano-gaps-01.jpg){fig-alt="Docentes conversam em torno de uma mesa durante o World Café, com o coordenador acadêmico de pé ao centro"}
+
+![Painel construído pelo grupo](../fotos/2026-07-reuniao-primeiro-ano-gaps-03.jpg){fig-alt="Docentes diante de um flipchart com o desenho de um estudante entre o laboratório e a sala de aula"}
+
+![Mesa de trabalho do World Café](../fotos/2026-07-reuniao-primeiro-ano-gaps-04.jpg){fig-alt="Docentes e coordenador reunidos em uma mesa com post-its e materiais do World Café"}
+:::
+
+## O que o encontro deixa
+
+A reunião produziu um diagnóstico compartilhado sobre as dificuldades mais frequentes dos ingressantes e reforçou que o acolhimento é responsabilidade de todo o corpo docente, e não só da coordenação ou do NAPED. As propostas das mesas orientam o acompanhamento do primeiro ano ao longo do semestre, com atenção aos estudantes que mostram sinais de dificuldade e articulação entre professores, coordenação e NAPED.
+
+A lista de presença da reunião está em [Comprovações](../comprovacoes.qmd).

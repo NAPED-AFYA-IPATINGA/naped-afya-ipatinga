@@ -373,9 +373,9 @@ Ações realizadas de **julho a dezembro de 2026**, das mais recentes para as ma
   <h3><a href="../acoes/2026-07-oficina-oste-sdd.html">Oficina OSTE — Semana de Desenvolvimento Docente</a></h3><p>Oficina com a metodologia OSTE (Objective Structured Teaching Encounters) na SDD da Afya Ipatinga, com simulação e feedback estruturado para docentes.</p></div>
 </article>
 <article class="action-card">
-  <a class="card-image" href="../acoes/2026-07-reuniao-primeiro-ano-gaps.html"><img src="../fotos/2026-07-reuniao-primeiro-ano-gaps-capa.png" alt="Arte de capa: SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica" loading="lazy"></a>
+  <a class="card-image" href="../acoes/2026-07-reuniao-primeiro-ano-gaps.html"><img src="../fotos/2026-07-reuniao-primeiro-ano-gaps-01.jpg" alt="Docentes conversam em torno de uma mesa durante o World Café da reunião do 1º ano, com o coordenador acadêmico de pé ao centro" style="object-position: center 55%" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">03/07/2026</div><span class="tag">Formação Docente</span><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Currículo</span>
-  <h3><a href="../acoes/2026-07-reuniao-primeiro-ano-gaps.html">SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica</a></h3><p>Reunião de alinhamento sobre acolhimento, lacunas de aprendizagem e progressão acadêmica no primeiro ano.</p></div>
+  <h3><a href="../acoes/2026-07-reuniao-primeiro-ano-gaps.html">SDD — Reunião do 1º ano: acolhimento, GAPS e progressão acadêmica</a></h3><p>Na SDD 2026.2, os docentes do 1º ano participaram de um World Café conduzido pelo coordenador acadêmico Rone Cesário para discutir acolhimento, lacunas de aprendizagem e progressão dos ingressantes.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-07-sdd-oficinas-formacao-docente.html"><img src="../fotos/2026-07-sdd-semana-desenvolvimento-docente.jpg" alt="Docentes reunidos durante a Semana de Desenvolvimento Docente da Afya Ipatinga" style="object-position: center 55%" loading="lazy"></a>
