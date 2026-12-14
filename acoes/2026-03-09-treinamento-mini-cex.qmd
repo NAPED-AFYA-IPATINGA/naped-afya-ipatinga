@@ -8,6 +8,7 @@ image: "fotos/2026-03-09-treinamento-mini-cex-01.jpg"
 image-alt: "Grupo de professores do 6º ao 8º período reunidos para foto após o treinamento de Mini-CEX"
 participantes: null
 horas: null
+minutos-capacitacao: 105
 publico: "Docentes do 6º, 7º e 8º períodos"
 cursos: ["Medicina"]
 local: "Sala 06 · Afya Ipatinga"

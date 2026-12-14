@@ -9,6 +9,7 @@ image: "fotos/2025-12-reuniao-geral-alinhamento-2026-1-01.jpg"
 image-alt: "Grande grupo de docentes de Medicina reunidos em sala ampla durante a reunião de alinhamento"
 participantes: null
 horas: null
+minutos-capacitacao: 105
 publico: "Docentes do curso de Medicina"
 cursos: ["Medicina"]
 local: "Afya Ipatinga"

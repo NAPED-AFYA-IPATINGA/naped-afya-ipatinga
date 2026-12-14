@@ -9,6 +9,7 @@ image: "fotos/2026-01-sdd-semana-desenvolvimento-docente-2026-1-01.jpg"
 image-alt: "Grande grupo de docentes de Medicina reunidos para foto durante a Semana de Desenvolvimento Docente"
 participantes: null
 horas: null
+minutos-capacitacao: 105
 publico: "Docentes de Medicina"
 cursos: ["Medicina"]
 local: "Afya Ipatinga"

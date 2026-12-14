@@ -8,6 +8,7 @@ image: "fotos/2026-09-capacitacao-soi-naped.png"
 image-alt: "Card da capacitação SOI para novas matrizes SHE, exclusiva para os times de NAPED"
 participantes: null
 horas: null
+minutos-capacitacao: 105
 publico: "Equipe NAPED"
 cursos: []
 local: "Encontro on-line"

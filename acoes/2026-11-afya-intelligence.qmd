@@ -8,6 +8,7 @@ image: "fotos/2026-11-afya-intelligence.png"
 image-alt: "Tela de abertura do vídeo institucional de apresentação do Afya Intelligence"
 participantes: null
 horas: null
+minutos-capacitacao: 105
 publico: "Docentes de Medicina"
 cursos: ["Medicina"]
 local: ""

@@ -8,6 +8,7 @@ image: ""
 image-alt: ""
 participantes: null
 horas: null
+minutos-capacitacao: 150
 publico: "Docentes do 1º ano"
 cursos: ["Medicina"]
 local: "Sala 12 — Afya Ipatinga"

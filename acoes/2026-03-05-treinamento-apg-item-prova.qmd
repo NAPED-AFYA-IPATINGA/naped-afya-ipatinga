@@ -8,6 +8,7 @@ image: "fotos/2026-03-05-treinamento-apg-item-prova-01.jpg"
 image-alt: "Card do treinamento Revendo passos da APG e os componentes básicos de um item de prova, em 5 de março de 2026, às 13h, na sala 03, com Jaqueline Melo Soares"
 participantes: null
 horas: null
+minutos-capacitacao: 105
 publico: "Docentes de Medicina"
 cursos: ["Medicina"]
 local: "Sala 03 · Afya Ipatinga"
