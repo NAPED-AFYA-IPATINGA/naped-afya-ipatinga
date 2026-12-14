@@ -132,3 +132,5 @@ No mesmo horário, a especialista Catarina conduziu com os docentes de HAM uma a
 :::
 
 O card de divulgação registra a data, a sala, os horários, os responsáveis e o público de cada atividade. As fotos registram a simulação de feedback da autoavaliação, a seleção de artigos de MCM e SOI e o alinhamento dos eixos SOI e Clínicas Integradas, e as listas de presença do dia foram enviadas ao grupo de evidências do NAPED.
+
+[Volte ao terceiro dia da SDD 2027.1](2026-12-sdd-2027-1-terceiro-dia.qmd).
