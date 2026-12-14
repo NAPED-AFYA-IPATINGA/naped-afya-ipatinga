@@ -1,6 +1,6 @@
 ---
 title: "Apresentação dos projetos do PIEPE"
-description: "Apresentação, no 7 de Outubro, dos projetos do PIEPE desenvolvidos por estudantes do 2º ao 7º período."
+description: "Estudantes do 2º ao 7º período apresentaram os projetos do PIEPE no Centro Esportivo e Cultural Sete de Outubro, em Ipatinga."
 date: 2026-06-01
 date-format: "MMMM YYYY"
 categories: ["Extensão", "Produção de Conhecimento"]
@@ -11,14 +11,24 @@ participantes: null
 horas: null
 publico: "Estudantes do 2º ao 7º período e professores"
 cursos: ["Medicina"]
-local: "7 de Outubro · Ipatinga"
+local: "Centro Esportivo e Cultural Sete de Outubro · Ipatinga"
 projeto: "Produção e divulgação científica"
 ordem: null
 ---
 
-Em **junho de 2026**, o **7 de Outubro** foi palco das **apresentações dos projetos do PIEPE**, reunindo trabalhos desenvolvidos por estudantes do **2º ao 7º período**.
+## Ciência que sai da sala de aula
 
-O **PIEPE** (Programa de Integração Ensino, Pesquisa e Extensão) é um eixo acadêmico da Afya que conecta a formação dos estudantes às necessidades da sociedade. Mais do que apresentar resultados, as apresentações mostraram o compromisso dos futuros médicos com a produção de conhecimento, a inovação e o impacto positivo na comunidade — e o trabalho dos professores que orientaram cada projeto.
+Em **junho de 2026**, a quadra do **Centro Esportivo e Cultural Sete de Outubro**, em Ipatinga, virou espaço de ciência. O local, que normalmente recebe jogos e eventos esportivos, abrigou as **apresentações dos projetos do PIEPE**, com trabalhos desenvolvidos por estudantes do **2º ao 7º período** de Medicina. Cada grupo montou seu banner, apresentou o percurso do projeto e respondeu às perguntas de professores e colegas.
+
+## O que é o PIEPE
+
+O **PIEPE (Programa de Integração Ensino, Pesquisa e Extensão)** é um dos eixos acadêmicos da Afya. Desde os primeiros períodos, o estudante aprende a partir de problemas reais da comunidade: identifica uma necessidade, investiga o tema com método científico e devolve à população uma ação concreta. Assim, ensino, pesquisa e extensão deixam de ser etapas separadas e passam a fazer parte da mesma experiência de formação.
+
+## Um compromisso dos futuros médicos
+
+Mais do que mostrar resultados, as apresentações revelaram o compromisso dos futuros médicos com a **produção de conhecimento**, a **inovação** e o **impacto positivo na comunidade**. Apresentar em público, defender escolhas metodológicas e ouvir críticas também prepara o estudante para a vida acadêmica e profissional.
+
+Parabéns a todos os estudantes e professores orientadores pelos excelentes trabalhos apresentados! 📚✨
 
 ## Registros
 
