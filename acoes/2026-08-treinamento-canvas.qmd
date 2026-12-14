@@ -1,0 +1,34 @@
+---
+title: "Treinamento Canvas e suporte do administrador de TE"
+description: "Capacitação on-line sobre o Canvas e orientação sobre o papel do administrador de Tecnologias Educacionais no suporte a docentes e estudantes."
+date: 2026-08-01
+categories: ["Tecnologias Educacionais", "Desenvolvimento Docente"]
+status: "publicado"
+image: "fotos/2026-08-treinamento-canvas.jpg"
+image-alt: "Tela do Canvas compartilhada durante treinamento on-line"
+participantes: null
+horas: null
+publico: "Docentes e equipe acadêmica"
+cursos: ["Medicina"]
+local: "Encontro on-line"
+projeto: null
+ordem: null
+---
+
+## O ambiente virtual em dia
+
+Em **agosto de 2026**, o NAPED promoveu um **treinamento sobre o Canvas**, o ambiente virtual de aprendizagem usado pelos cursos da Afya Ipatinga. A formação aconteceu on-line, com a navegação na plataforma compartilhada em tela para que os participantes acompanhassem cada passo.
+
+No mesmo movimento, foi apresentado o papel do **administrador de Tecnologias Educacionais (TE)** no suporte ao Canvas. Os slides explicaram que o integrador Canvas cria as disciplinas e inclui os estudantes a partir do sistema acadêmico, que solicitações de estudantes sobre conteúdo ou notas são encaminhadas ao professor responsável e que o suporte de TI atende pelos canais oficiais de e-mail e WhatsApp. Saber a quem recorrer em cada situação evita retrabalho e agiliza o atendimento a professores e estudantes.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Participantes do treinamento on-line](../fotos/2026-08-treinamento-canvas-01.jpg){fig-alt="Mosaico de participantes da capacitação Canvas em videochamada"}
+
+![O integrador Canvas](../fotos/2026-08-treinamento-canvas-02.jpg){fig-alt="Slide sobre o papel do integrador Canvas na criação de disciplinas e inclusão de estudantes"}
+
+![Postura do administrador de TE](../fotos/2026-08-treinamento-canvas-03.jpg){fig-alt="Slide sobre como o administrador de TE lida com solicitações de estudantes"}
+
+![Canais de suporte de TI](../fotos/2026-08-treinamento-canvas-04.jpg){fig-alt="Slide com os canais de suporte de TI por e-mail e WhatsApp"}
+:::

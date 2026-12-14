@@ -1,0 +1,22 @@
+---
+title: "Feedback da Mentoria ENAMED"
+description: "Registro do retorno dos estudantes e mentores sobre a Mentoria ENAMED, às vésperas da prova."
+date: 2026-09-01
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-09-feedback-mentoria-enamed.jpg"
+image-alt: "Story com o recado Enamed batendo na porta e prints de encontros de mentoria"
+participantes: null
+horas: null
+publico: "Estudantes e professores mentores"
+cursos: ["Medicina"]
+local: "On-line"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+## "Mentoria é sinônimo de apoio e estratégia"
+
+Em **setembro de 2026**, com o ENAMED se aproximando, o NAPED reuniu os retornos dos encontros de mentoria. O registro compartilhado traz a mensagem *"Enamed batendo na porta! Mentoria é sinônimo de apoio e estratégia para alcançarmos nosso objetivo!"* ao lado de imagens dos grupos reunidos com seus mentores.
+
+Dar visibilidade ao feedback reforça o vínculo entre estudantes e mentores, valoriza a participação nos encontros e lembra que a preparação para o exame é um percurso acompanhado, e não um esforço solitário.

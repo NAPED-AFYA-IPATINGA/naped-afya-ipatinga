@@ -1,0 +1,22 @@
+---
+title: "Alinhamento de APG do 2º período"
+description: "Encontro do NAPED com docente do 2º período para alinhar a condução da Aprendizagem em Pequenos Grupos (APG)."
+date: 2026-08-01
+categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-08-alinhamento-apg-2-periodo.jpg"
+image-alt: "Duas professoras trabalham juntas diante do computador na sala do NAPED"
+participantes: null
+horas: null
+publico: "Docentes do 2º período"
+cursos: ["Medicina"]
+local: "Sala do NAPED · Afya Ipatinga"
+projeto: null
+ordem: null
+---
+
+## Planejar o pequeno grupo
+
+Em **agosto de 2026**, o NAPED realizou um **alinhamento de APG do 2º período** com a docente responsável. A Aprendizagem em Pequenos Grupos depende de uma condução cuidadosa: o problema apresentado, as perguntas que orientam a discussão, os objetivos de aprendizagem e a forma de avaliar a participação de cada estudante.
+
+O encontro, na sala do NAPED, serviu para revisar esses elementos antes das sessões com a turma, garantindo coerência entre o planejamento do período e o que acontece em cada grupo.

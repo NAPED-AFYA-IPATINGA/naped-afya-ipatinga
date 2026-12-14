@@ -1,0 +1,36 @@
+---
+title: "Semana do PRINT 2026.2 — acolhimento da turma 56"
+description: "Semana de integração e acolhimento do 1º período 2026.2, a turma 56, no início da jornada em Medicina."
+date: 2026-07-27
+categories: ["Acolhimento Estudantil", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-07-semana-print-2026-2.jpg"
+image-alt: "Arte do PRINT 2026.2 da Afya Ipatinga"
+participantes: null
+horas: null
+publico: "Estudantes do 1º período (turma 56)"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: null
+ordem: null
+---
+
+## Uma recepção para começar bem
+
+Na **última semana de julho de 2026**, a Afya Ipatinga realizou a **Semana do PRINT** com o **1º período 2026.2**, a **turma 56**. A semana foi dedicada à integração e ao acolhimento dos estudantes que chegavam ao curso de Medicina, com momentos de convivência entre a turma e as primeiras experiências nos espaços de aprendizagem da faculdade.
+
+Os registros mostram os calouros conhecendo os laboratórios: observando lâminas ao microscópio, manuseando modelos anatômicos e explorando, com os professores, os recursos que vão acompanhar a formação desde o primeiro semestre. Começar a jornada pelos ambientes de prática ajuda o estudante a se reconhecer como parte da instituição e a perceber, desde cedo, como teoria e prática caminham juntas no curso.
+
+O NAPED acompanha esse momento porque a forma como o estudante é recebido influencia o vínculo com o curso, a adaptação à rotina acadêmica e a permanência ao longo da formação.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Turma 56 reunida na Semana do PRINT](../fotos/2026-07-semana-print-2026-2-01.jpg){fig-alt="Estudantes do 1º período 2026.2 reunidos para foto de turma na Afya Ipatinga"}
+
+![Primeiro contato com o microscópio](../fotos/2026-07-semana-print-2026-2-02.jpg){fig-alt="Estudante observa uma lâmina ao microscópio no laboratório"}
+
+![Estudante com modelo anatômico](../fotos/2026-07-semana-print-2026-2-03.jpg){fig-alt="Estudante sorri segurando um modelo anatômico da cabeça no laboratório de anatomia"}
+
+![Exploração de modelo anatômico com professor](../fotos/2026-07-semana-print-2026-2-04.jpg){fig-alt="Estudantes observam um modelo anatômico do tórax com a orientação de um professor de jaleco"}
+:::

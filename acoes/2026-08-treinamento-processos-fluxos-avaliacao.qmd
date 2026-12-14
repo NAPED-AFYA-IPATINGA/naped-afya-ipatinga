@@ -1,0 +1,22 @@
+---
+title: "Treinamento de processos e fluxos de avaliação"
+description: "Capacitação on-line sobre a evolução do processo de avaliação e os fluxos que passam a valer a partir de 2026.2."
+date: 2026-08-01
+categories: ["Avaliação", "Desenvolvimento Docente"]
+status: "publicado"
+image: "fotos/2026-08-treinamento-processos-fluxos-avaliacao.jpg"
+image-alt: "Slide A Evolução do Processo de Avaliação em treinamento on-line"
+participantes: null
+horas: null
+publico: "Docentes e equipe acadêmica"
+cursos: ["Medicina"]
+local: "Encontro on-line"
+projeto: null
+ordem: null
+---
+
+## Como a avaliação evolui
+
+Em **agosto de 2026**, o NAPED participou de um **treinamento sobre processos e fluxos de avaliação**. A apresentação, intitulada *A Evolução do Processo de Avaliação*, mostrou como o processo se organiza em três frentes: proximidade com a realidade acadêmica, fortalecimento das comissões locais e excelência no banco nacional de itens.
+
+Conhecer os fluxos — quem elabora, quem revisa, quando os itens entram no banco e como os resultados retornam — permite que os docentes participem do processo com mais segurança e que a avaliação se torne, de fato, uma ferramenta de aprendizagem.

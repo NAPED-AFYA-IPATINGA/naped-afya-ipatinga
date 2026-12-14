@@ -1,0 +1,22 @@
+---
+title: "Reunião com o NAPED Nacional"
+description: "Encontro on-line da equipe do NAPED Ipatinga com o NAPED Nacional para alinhamento das ações do semestre 2026.2."
+date: 2026-08-01
+categories: ["Desenvolvimento Docente", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-08-reuniao-naped-nacional.jpg"
+image-alt: "Mosaico de participantes de reunião on-line com o NAPED Nacional"
+participantes: null
+horas: null
+publico: "Equipe do NAPED"
+cursos: ["Medicina"]
+local: "Reunião on-line"
+projeto: null
+ordem: null
+---
+
+## Em rede com os outros NAPEDs
+
+Em **agosto de 2026**, a equipe do NAPED Ipatinga participou de uma **reunião on-line com o NAPED Nacional**. O encontro reuniu representantes dos núcleos das unidades Afya para alinhar as diretrizes e as ações de apoio pedagógico do semestre 2026.2.
+
+Estar em rede permite que cada unidade conheça as prioridades nacionais, compartilhe o que tem funcionado localmente e ajuste o próprio planejamento com base na experiência de outros núcleos.

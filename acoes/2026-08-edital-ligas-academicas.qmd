@@ -1,0 +1,22 @@
+---
+title: "Edital de abertura e reativação de Ligas Acadêmicas"
+description: "Divulgação do edital de abertura e reativação de Ligas Acadêmicas da Afya Ipatinga, com inscrições até 28 de agosto de 2026."
+date: 2026-08-14
+categories: ["Ligas Acadêmicas", "Extensão"]
+status: "publicado"
+image: "fotos/2026-08-edital-ligas-academicas.jpg"
+image-alt: "Card do edital de abertura e reativação de Ligas Acadêmicas da Afya Ipatinga"
+participantes: null
+horas: null
+publico: "Estudantes e docentes"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: null
+ordem: null
+---
+
+## Novas ligas, novas oportunidades
+
+Em **agosto de 2026**, a Afya Ipatinga abriu as inscrições para a **abertura e reativação de Ligas Acadêmicas**, com prazo até **28 de agosto de 2026**. O edital completo ficou disponível no site da instituição.
+
+As ligas acadêmicas aproximam os estudantes de uma área de interesse por meio de estudo, pesquisa, extensão e contato com a prática, sob a orientação de docentes. Abrir e reativar ligas amplia as possibilidades de formação para além da sala de aula e fortalece o protagonismo estudantil na construção do próprio percurso.

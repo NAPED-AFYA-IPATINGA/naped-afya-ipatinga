@@ -36,6 +36,11 @@ description: "Ações do NAPED Afya Ipatinga em agosto de 2026."
   <h3><a href="../acoes/2026-08-treinamento-cardiotocografia.html">Treinamento em cardiotocografia para a Atenção Primária</a></h3><p>Treinamento realizado em parceria com a Prefeitura de Ipatinga sobre cardiotocografia para profissionais da Atenção Primária à Saúde.</p></div>
 </article>
 <article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-edital-ligas-academicas.html"><img src="../fotos/2026-08-edital-ligas-academicas.jpg" alt="Card do edital de abertura e reativação de Ligas Acadêmicas da Afya Ipatinga" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">14/08/2026</div><span class="tag">Ligas Acadêmicas</span><span class="tag">Extensão</span>
+  <h3><a href="../acoes/2026-08-edital-ligas-academicas.html">Edital de abertura e reativação de Ligas Acadêmicas</a></h3><p>Divulgação do edital de abertura e reativação de Ligas Acadêmicas da Afya Ipatinga, com inscrições até 28 de agosto de 2026.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-08-aulao-enamed-saude-coletiva.html"><img src="../fotos/2026-08-aulao-enamed-saude-coletiva.png" alt="Card do Aulão ENAMED Saúde Coletiva sobre ética médica e declaração de óbito" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">11/08/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
   <h3><a href="../acoes/2026-08-aulao-enamed-saude-coletiva.html">Aulão ENAMED — Saúde Coletiva</a></h3><p>Aulão preparatório para o ENAMED sobre ética médica e declaração de óbito, conduzido por Lucas Primo.</p></div>
@@ -49,6 +54,56 @@ description: "Ações do NAPED Afya Ipatinga em agosto de 2026."
   <a class="card-image" href="../acoes/2026-08-terceiro-encontro-projeto-move.html"><img src="../fotos/2026-08-terceiro-encontro-move-card.png" alt="Convite para o terceiro encontro do Projeto MOVE — Professores em Movimento" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">08/08/2026</div><span class="tag">Formação Docente</span><span class="tag">Projetos Institucionais</span>
   <h3><a href="../acoes/2026-08-terceiro-encontro-projeto-move.html">3º encontro e encerramento da turma 2026/1 — Projeto MOVE</a></h3><p>Encontro de encerramento da turma 2026/1 do Projeto MOVE, dedicado à socialização de estratégias ativas aplicadas nas práticas pedagógicas.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-capacitacao-mentores-enamed.html"><img src="../fotos/2026-08-capacitacao-mentores-enamed.jpg" alt="Slide de abertura da capacitação Projeto Mentoria ENAMED: o impacto da orientação docente" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">03/08/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-08-capacitacao-mentores-enamed.html">Mentoria ENAMED 2026 — estrutura do projeto e capacitação dos mentores</a></h3><p>Organização do projeto docente de mentoria para o ENAMED 2026 e capacitação dos professores mentores pelo NAPED.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-alinhamento-apg-2-periodo.html"><img src="../fotos/2026-08-alinhamento-apg-2-periodo.jpg" alt="Duas professoras trabalham juntas diante do computador na sala do NAPED" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-08-alinhamento-apg-2-periodo.html">Alinhamento de APG do 2º período</a></h3><p>Encontro do NAPED com docente do 2º período para alinhar a condução da Aprendizagem em Pequenos Grupos (APG).</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-comunicacao-docentes-atendimento-naped.html"><img src="../fotos/2026-08-comunicacao-docentes-atendimento-naped.jpg" alt="Quadro de horário do atendimento presencial da equipe NAPED" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Comunicação Institucional</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-08-comunicacao-docentes-atendimento-naped.html">Comunicação com os docentes e horários de atendimento do NAPED</a></h3><p>Mensagens individuais aos professores, quadro de horários de atendimento presencial da equipe NAPED e passo a passo de acesso aos cursos do Canvas na UCA.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-ia-praticas-laboratorio.html"><img src="../fotos/2026-08-ia-praticas-laboratorio.jpg" alt="Duas professoras diante do computador durante atendimento sobre IA" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Inteligência Artificial</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-08-ia-praticas-laboratorio.html">Atendimento docente: IA nas práticas de laboratório</a></h3><p>Atendimento individual do NAPED para demonstrar como usar inteligência artificial no planejamento das práticas de laboratório.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-reuniao-coordenacao-setores.html"><img src="../fotos/2026-08-reuniao-coordenacao-setores.jpg" alt="Equipe reunida em sala de reunião diante de uma projeção" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-08-reuniao-coordenacao-setores.html">Reunião com a coordenação acadêmica e todos os setores</a></h3><p>Encontro do NAPED com a coordenação acadêmica e os setores da instituição para alinhar o semestre 2026.2.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-reuniao-especialistas-eixo-coordenacao.html"><img src="../fotos/2026-08-reuniao-especialistas-eixo-coordenacao.jpg" alt="Especialistas e coordenação reunidos em torno da mesa" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-08-reuniao-especialistas-eixo-coordenacao.html">Reunião com especialistas de eixo e coordenação</a></h3><p>Encontro do NAPED com os especialistas de eixo e a coordenação acadêmica para alinhar o trabalho pedagógico de 2026.2.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-reuniao-naped-nacional.html"><img src="../fotos/2026-08-reuniao-naped-nacional.jpg" alt="Mosaico de participantes de reunião on-line com o NAPED Nacional" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-08-reuniao-naped-nacional.html">Reunião com o NAPED Nacional</a></h3><p>Encontro on-line da equipe do NAPED Ipatinga com o NAPED Nacional para alinhamento das ações do semestre 2026.2.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-sthem-brasil-coordenadores-naped.html"><img src="../fotos/2026-08-sthem-brasil-coordenadores-naped.jpg" alt="Grupo de participantes do STHEM Brasil reunidos em auditório" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Inovação Pedagógica</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-08-sthem-brasil-coordenadores-naped.html">STHEM Brasil — reunião e participação com os coordenadores do NAPED</a></h3><p>Reunião do consórcio STHEM e participação no encontro STHEM Brasil junto aos coordenadores dos NAPEDs.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-treinamento-canvas.html"><img src="../fotos/2026-08-treinamento-canvas.jpg" alt="Tela do Canvas compartilhada durante treinamento on-line" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Tecnologias Educacionais</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-08-treinamento-canvas.html">Treinamento Canvas e suporte do administrador de TE</a></h3><p>Capacitação on-line sobre o Canvas e orientação sobre o papel do administrador de Tecnologias Educacionais no suporte a docentes e estudantes.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-08-treinamento-processos-fluxos-avaliacao.html"><img src="../fotos/2026-08-treinamento-processos-fluxos-avaliacao.jpg" alt="Slide A Evolução do Processo de Avaliação em treinamento on-line" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/08/2026</div><span class="tag">Avaliação</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-08-treinamento-processos-fluxos-avaliacao.html">Treinamento de processos e fluxos de avaliação</a></h3><p>Capacitação on-line sobre a evolução do processo de avaliação e os fluxos que passam a valer a partir de 2026.2.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-08-melissa-selecao-sthem-2026.html"><img src="../fotos/2026-08-melissa-selecao-sthem-2026.png" alt="Card parabenizando a professora Melissa Araújo Ulhoa Quintão pela seleção para o STHEM 2026" loading="lazy"></a>

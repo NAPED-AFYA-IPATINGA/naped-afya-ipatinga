@@ -1,0 +1,34 @@
+---
+title: "STHEM Brasil — reunião e participação com os coordenadores do NAPED"
+description: "Reunião do consórcio STHEM e participação no encontro STHEM Brasil junto aos coordenadores dos NAPEDs."
+date: 2026-08-01
+categories: ["Inovação Pedagógica", "Desenvolvimento Docente"]
+status: "publicado"
+image: "fotos/2026-08-sthem-brasil-coordenadores-naped.jpg"
+image-alt: "Grupo de participantes do STHEM Brasil reunidos em auditório"
+participantes: null
+horas: null
+publico: "Equipe do NAPED"
+cursos: ["Medicina"]
+local: "On-line e presencial"
+projeto: null
+ordem: null
+---
+
+## Inovação acadêmica em consórcio
+
+Em **agosto de 2026**, a equipe do NAPED participou de uma **reunião do STHEM** — o consórcio de inovação acadêmica voltado a um ensino cooperativo e centrado no estudante — e esteve no encontro **STHEM Brasil** junto aos coordenadores dos NAPEDs.
+
+A participação fortaleceu a troca de experiências entre instituições, o aprendizado sobre metodologias ativas e o compromisso com uma educação cada vez mais inovadora. O STHEM também é o programa em que a professora Melissa Araújo Ulhoa Quintão foi selecionada como educadora multiplicadora, o que aproxima ainda mais a Afya Ipatinga dessa rede.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Reunião on-line do STHEM](../fotos/2026-08-sthem-brasil-coordenadores-naped-01.jpg){fig-alt="Tela de reunião on-line com o logotipo do consórcio STHEM de inovação acadêmica"}
+
+![Encontro STHEM Brasil](../fotos/2026-08-sthem-brasil-coordenadores-naped-02.jpg){fig-alt="Selfie de participantes do STHEM Brasil reunidos em auditório"}
+
+![Participantes em atividade](../fotos/2026-08-sthem-brasil-coordenadores-naped-03.jpg){fig-alt="Grupo de participantes sorrindo em torno de mesas durante o STHEM Brasil"}
+
+![Representantes no STHEM Brasil](../fotos/2026-08-sthem-brasil-coordenadores-naped-04.jpg){fig-alt="Selfie de dois participantes durante o encontro STHEM Brasil"}
+:::

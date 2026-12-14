@@ -76,6 +76,26 @@ description: "Ações do NAPED Afya Ipatinga em setembro de 2026."
   <h3><a href="../acoes/2026-09-elaboracao-cadastro-itens-pos-provas.html">Elaboração, cadastro de itens, aplicação e pós-provas</a></h3><p>Formação docente sobre as etapas de elaboração, cadastro, aplicação e análise pós-prova de instrumentos avaliativos.</p></div>
 </article>
 <article class="action-card">
+  <a class="card-image" href="../acoes/2026-09-analise-simulados-11-periodo.html"><img src="../fotos/2026-09-analise-simulados-11-periodo.jpg" alt="Infográfico ENAMED 2026 — simulados 1 a 8: principais gaps e prioridades do 11º período" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/09/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-09-analise-simulados-11-periodo.html">Análise dos 8 simulados com os concluintes do 11º período</a></h3><p>Devolutiva dos simulados 1 a 8 do ENAMED 2026 ao 11º período, com desempenho por área e eixo, principais gaps e prioridades.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-09-bate-papo-mentores-enamed.html"><img src="../fotos/2026-09-bate-papo-mentores-enamed.jpg" alt="Card de convite do NAPED para reunião on-line com os mentores, às 18h30" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/09/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-09-bate-papo-mentores-enamed.html">Bate-papo com os mentores do Projeto ENAMED</a></h3><p>Reunião on-line do NAPED com os mentores para alinhar novas demandas e desafios da Mentoria ENAMED.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-09-encontros-mentoria-enamed.html"><img src="../fotos/2026-09-encontros-mentoria-enamed.jpg" alt="Mosaico de um encontro on-line da Mentoria ENAMED com mentor e estudantes" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/09/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-09-encontros-mentoria-enamed.html">Encontros da Mentoria ENAMED com mentores e estudantes</a></h3><p>Encontros quinzenais on-line entre os mentores do Projeto ENAMED e seus grupos de estudantes, com acompanhamento da participação.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-09-feedback-mentoria-enamed.html"><img src="../fotos/2026-09-feedback-mentoria-enamed.jpg" alt="Story com o recado Enamed batendo na porta e prints de encontros de mentoria" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/09/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
+  <h3><a href="../acoes/2026-09-feedback-mentoria-enamed.html">Feedback da Mentoria ENAMED</a></h3><p>Registro do retorno dos estudantes e mentores sobre a Mentoria ENAMED, às vésperas da prova.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-09-reuniao-quinzenal-alinhamento-naped.html"><img src="../fotos/2026-09-reuniao-quinzenal-alinhamento-naped.png" alt="Equipe NAPED reunida para alinhamento quinzenal" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/09/2026</div><span class="tag">Gestão Pedagógica</span><span class="tag">Comunicação Institucional</span>
   <h3><a href="../acoes/2026-09-reuniao-quinzenal-alinhamento-naped.html">Reunião quinzenal de alinhamento do NAPED</a></h3><p>Encontro quinzenal da equipe NAPED para alinhamento, planejamento e acompanhamento das ações pedagógicas.</p></div>

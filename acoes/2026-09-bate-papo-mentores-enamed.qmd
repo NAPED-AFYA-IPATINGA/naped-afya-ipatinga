@@ -1,0 +1,22 @@
+---
+title: "Bate-papo com os mentores do Projeto ENAMED"
+description: "Reunião on-line do NAPED com os mentores para alinhar novas demandas e desafios da Mentoria ENAMED."
+date: 2026-09-01
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-09-bate-papo-mentores-enamed.jpg"
+image-alt: "Card de convite do NAPED para reunião on-line com os mentores, às 18h30"
+participantes: null
+horas: null
+publico: "Professores mentores do Projeto ENAMED"
+cursos: ["Medicina"]
+local: "Reunião on-line"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+## Alinhar para seguir junto
+
+Em **setembro de 2026**, o NAPED convidou os mentores do Projeto ENAMED para um **bate-papo on-line às 18h30**, com o objetivo de alinhar as novas demandas e os desafios que surgiram ao longo da mentoria.
+
+Ouvir os mentores durante o processo permite ajustar o acompanhamento enquanto ele acontece: compartilhar o que tem funcionado nos grupos, combinar estratégias para os estudantes menos presentes e preparar a reta final antes da prova. O lema do convite resume a proposta: **conectar, alinhar e transformar**.

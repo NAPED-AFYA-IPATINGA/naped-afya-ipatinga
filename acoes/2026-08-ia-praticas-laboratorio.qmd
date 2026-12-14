@@ -1,0 +1,22 @@
+---
+title: "Atendimento docente: IA nas práticas de laboratório"
+description: "Atendimento individual do NAPED para demonstrar como usar inteligência artificial no planejamento das práticas de laboratório."
+date: 2026-08-01
+categories: ["Inteligência Artificial", "Desenvolvimento Docente"]
+status: "publicado"
+image: "fotos/2026-08-ia-praticas-laboratorio.jpg"
+image-alt: "Duas professoras diante do computador durante atendimento sobre IA"
+participantes: null
+horas: null
+publico: "Docentes de práticas de laboratório"
+cursos: ["Medicina"]
+local: "Sala do NAPED · Afya Ipatinga"
+projeto: null
+ordem: null
+---
+
+## A IA como apoio ao planejamento
+
+Em **agosto de 2026**, o NAPED fez um **atendimento individual para demonstrar como usar a inteligência artificial nas práticas de laboratório**. Lado a lado no computador, a equipe mostrou à docente como ferramentas de IA podem ajudar a organizar roteiros de prática, propor perguntas para a discussão e adaptar materiais ao nível da turma.
+
+O atendimento individual permite partir da realidade de cada professor: em vez de uma apresentação genérica, a demonstração usa a disciplina e as atividades que ele já conduz, o que torna mais fácil levar a ideia para a próxima aula.

@@ -1,0 +1,45 @@
+---
+title: "Mentoria ENAMED 2026 — estrutura do projeto e capacitação dos mentores"
+description: "Organização do projeto docente de mentoria para o ENAMED 2026 e capacitação dos professores mentores pelo NAPED."
+date: 2026-08-03
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-08-capacitacao-mentores-enamed.jpg"
+image-alt: "Slide de abertura da capacitação Projeto Mentoria ENAMED: o impacto da orientação docente"
+participantes: null
+horas: null
+publico: "Professores mentores do Projeto ENAMED"
+cursos: ["Medicina"]
+local: "Encontro on-line"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+## Um mentor para cada grupo de estudantes
+
+Na **primeira semana de agosto de 2026**, o NAPED estruturou o **Projeto Docente Mentoria ENAMED 2026** e realizou a capacitação dos professores que aceitaram o convite para atuar como mentores. Treze docentes compõem o grupo: Fábio, Aiala, Aiane, Renata, Letícia, Catarina, Lara Saad, Marita, Ivone, Rodrigo Rocha, Fernanda, Juliana e Rafaela.
+
+O projeto foi criado para apoiar os estudantes que participam do ENAMED 2026. Depois da capacitação, cada mentor passou a acompanhar **até 10 estudantes do 10º e do 11º período**, em **encontros quinzenais**, com temas desenvolvidos com o apoio do NAPED e foco no acolhimento, na escuta ativa e na comunicação com o estudante. Os objetivos são melhorar o desempenho e o engajamento no ENAMED, aumentar a adesão aos simulados, fortalecer a comunicação entre estudantes e instituição e garantir um acompanhamento individualizado.
+
+## A capacitação
+
+Com o tema **"Projeto Mentoria ENAMED: o impacto da orientação docente"**, a capacitação apresentou o papel do professor mentor — do ensino de conteúdo à transformação de trajetórias —, a agenda de alinhamento e o mapa da jornada da mentoria, organizado em quatro blocos de encontros:
+
+1. **Trajetória, pertencimento e sentido da preparação;**
+2. **Pressão, saúde emocional e preparação sustentável;**
+3. **Maturidade profissional e estratégia de preparação;**
+4. **Identidade médica, consolidação e projeção futura.**
+
+Cada bloco traz objetivos, o papel esperado do mentor e perguntas norteadoras para conduzir a conversa. A mensagem central da formação foi que mentoria não é uma aula: é um espaço de escuta e orientação em que o estudante organiza a própria preparação com apoio de um professor de referência.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Mentores reunidos na capacitação on-line](../fotos/2026-08-capacitacao-mentores-enamed-01.jpg){fig-alt="Mosaico de participantes da capacitação on-line dos mentores do Projeto ENAMED"}
+
+![O mapa da jornada da mentoria](../fotos/2026-08-capacitacao-mentores-enamed-02.jpg){fig-alt="Slides com as características do mentor, o mapa da jornada em quatro blocos e a ideia de que mentoria não é uma aula"}
+
+![Blocos 1 a 3 da mentoria](../fotos/2026-08-capacitacao-mentores-enamed-03.jpg){fig-alt="Slides com os objetivos e as perguntas norteadoras dos blocos de trajetória, saúde emocional e estratégia de preparação"}
+
+![Bloco 4 — identidade médica e projeção futura](../fotos/2026-08-capacitacao-mentores-enamed-04.jpg){fig-alt="Slide do quarto bloco da mentoria, sobre identidade médica, consolidação e projeção futura"}
+:::

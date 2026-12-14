@@ -1,0 +1,24 @@
+---
+title: "Análise dos 8 simulados com os concluintes do 11º período"
+description: "Devolutiva dos simulados 1 a 8 do ENAMED 2026 ao 11º período, com desempenho por área e eixo, principais gaps e prioridades."
+date: 2026-09-01
+categories: ["Acompanhamento Acadêmico", "Preparação ENAMED"]
+status: "publicado"
+image: "fotos/2026-09-analise-simulados-11-periodo.jpg"
+image-alt: "Infográfico ENAMED 2026 — simulados 1 a 8: principais gaps e prioridades do 11º período"
+participantes: null
+horas: null
+publico: "Estudantes do 11º período"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+## Dos dados às prioridades
+
+Em **setembro de 2026**, os resultados dos **oito simulados (S1 a S8)** do ENAMED foram analisados com os concluintes do **11º período**. O objetivo foi identificar os principais gaps de aprendizagem e direcionar as ações de intervenção para potencializar o desempenho no exame.
+
+Segundo o infográfico apresentado à turma, a média geral passou de **56,9%** nos simulados 1 a 4 para **57,25%** nos simulados 5 a 8 — um desempenho global estável, com recuperação nas últimas aplicações de cada ciclo. Entre os eixos formativos, o **maior gap** apareceu no Eixo 2, *Fundamentos biológicos e processos fisiopatológicos* (47,8%), e o **ponto forte** no Eixo 5, *Ética, aspectos legais e culturais* (66,1%). O material também listou os temas críticos de cada grande área, com menos de 30% de acerto.
+
+A devolutiva terminou com encaminhamentos práticos: revisões direcionadas, metodologia ativa, monitoramento, apoio ao estudante e foco no resultado. Transformar o desempenho em prioridades claras ajuda cada estudante a decidir onde concentrar o estudo nas semanas que antecedem a prova.

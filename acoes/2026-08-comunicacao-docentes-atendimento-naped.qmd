@@ -1,0 +1,36 @@
+---
+title: "Comunicação com os docentes e horários de atendimento do NAPED"
+description: "Mensagens individuais aos professores, quadro de horários de atendimento presencial da equipe NAPED e passo a passo de acesso aos cursos do Canvas na UCA."
+date: 2026-08-01
+categories: ["Comunicação Institucional", "Gestão Pedagógica"]
+status: "publicado"
+image: "fotos/2026-08-comunicacao-docentes-atendimento-naped.jpg"
+image-alt: "Quadro de horário do atendimento presencial da equipe NAPED"
+participantes: null
+horas: null
+publico: "Docentes da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Afya Ipatinga e WhatsApp"
+projeto: null
+ordem: null
+---
+
+## Perto de quem está em sala
+
+Em **agosto de 2026**, o NAPED reforçou a comunicação com os docentes em três frentes:
+
+- **Mensagens individuais pelo WhatsApp**, enviadas a cada professor com o comunicado dos horários de disponibilidade da equipe e os avisos do semestre, como as orientações sobre o acesso ao Canvas;
+- **Quadro de horários do atendimento presencial**, com os dias e turnos em que cada integrante da equipe NAPED está disponível na sala do núcleo, além do contato para agendar um atendimento individualizado;
+- **Passo a passo "Como acessar o curso do Canvas na UCA"**, um guia ilustrado para que os professores encontrem os cursos e materiais na Universidade Corporativa Afya.
+
+Saber quando e como encontrar o NAPED aproxima o núcleo do dia a dia docente e faz com que as dúvidas sejam resolvidas antes de virarem obstáculos.
+
+## Registros
+
+::: {.action-evidence-grid}
+![Equipe NAPED](../fotos/2026-08-comunicacao-docentes-atendimento-naped-01.jpg){fig-alt="Card com as fotos e os nomes da coordenadora e dos professores da equipe NAPED"}
+
+![Como acessar o curso do Canvas na UCA](../fotos/2026-08-comunicacao-docentes-atendimento-naped-02.jpg){fig-alt="Guia ilustrado em etapas para acessar os cursos do Canvas na Universidade Corporativa Afya"}
+
+![Mensagem individual a um professor](../fotos/2026-08-comunicacao-docentes-atendimento-naped-03.jpg){fig-alt="Captura de tela de conversa no WhatsApp com o comunicado dos horários de atendimento do NAPED"}
+:::
