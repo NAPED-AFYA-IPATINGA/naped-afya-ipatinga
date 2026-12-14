@@ -11,14 +11,16 @@ participantes: null
 horas: null
 publico: "Professores do Ensino Médio participantes do Projeto MOVE"
 cursos: []
-local: "Sala 12 — Afya Ipatinga"
+local: "Auditório da Afya Ipatinga"
 projeto: "Projeto MOVE — Professores em Movimento"
 ordem: 10
 ---
 
 ## Professores em movimento
 
-No dia **30 de maio de 2026**, a Afya Ipatinga recebeu o **primeiro encontro presencial do Projeto MOVE — Professores em Movimento**. Professores do Ensino Médio passaram a manhã com a equipe do NAPED em troca de experiências, atualização pedagógica e construção coletiva do conhecimento. O coordenador acadêmico **Rone Cesario da Silva** participou da abertura.
+No dia **30 de maio de 2026**, às 8h, o **Auditório da Afya Ipatinga** recebeu o **primeiro encontro presencial do Projeto MOVE — Professores em Movimento**. Professores do Ensino Médio passaram a manhã com a equipe do NAPED em troca de experiências, atualização pedagógica e construção coletiva do conhecimento. O coordenador acadêmico **Rone Cesario da Silva** participou da abertura.
+
+O MOVE oferece **formação gratuita** para professores do Ensino Médio, com foco em **metodologias ativas, inovação e Inteligência Artificial na educação**, e os participantes recebem **certificado** ao final da formação.
 
 ## O que foi trabalhado
 
