@@ -23,8 +23,6 @@ Os professores trabalharam diretamente nos computadores, organizando os espaços
 
 ## Registros
 
-::: {.action-evidence-grid}
+::: {.acao-figura}
 ![Docentes no treinamento](../fotos/2026-04-24-treinamento-canvas-piepe-01.jpg){fig-alt="Selfie de docentes na sala de informática durante o treinamento de Canvas e PIEPE"}
-
-![Prática nos computadores](../fotos/2026-04-24-treinamento-canvas-piepe-02.jpg){fig-alt="Docentes sorriem ao lado dos computadores durante o treinamento"}
 :::
