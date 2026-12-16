@@ -1,0 +1,59 @@
+---
+title: "SDD 2027.1 — Inteligências que transformam: o artificial e o humano na inovação curricular"
+description: "Programação da Semana de Desenvolvimento Docente de 28 e 29 de janeiro de 2027, com formações gerais, encontros por eixo e oficinas de avaliação prática."
+date: 2027-01-28
+categories: ["Formação Docente", "Inovação Pedagógica", "Avaliação"]
+status: "publicado"
+image: "fotos/2027-01-sdd-2027-1-programacao.png"
+image-alt: "Card da programação da SDD 2027.1, com o tema Inteligências que transformam: o artificial e o humano na inovação curricular, em 28 e 29 de janeiro"
+participantes: null
+horas: null
+minutos-capacitacao: null
+publico: "Docentes da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Salas 4, 10 e 11 e ambulatório — Afya Ipatinga"
+projeto: "Ação geral do NAPED"
+ordem: null
+---
+
+::: {.acao-figura}
+![Programação da SDD 2027.1](../fotos/2027-01-sdd-2027-1-programacao.png){.retrato fig-alt="Card da programação da SDD 2027.1, com o tema Inteligências que transformam: o artificial e o humano na inovação curricular, em 28 e 29 de janeiro"}
+:::
+
+## Abertura do semestre 2027.1
+
+Nos dias **28 e 29 de janeiro de 2027**, a Afya Ipatinga recebe a **Semana de Desenvolvimento Docente (SDD) 2027.1**, com o tema **"Inteligências que transformam: o artificial e o humano na inovação curricular"**. A programação dá continuidade à formação iniciada em dezembro de 2026 e prepara os professores para o primeiro semestre da nova matriz curricular, combinando inteligência artificial, metodologias ativas e o olhar humano sobre o ensino.
+
+## Programação
+
+**Quinta-feira, 28/01 — manhã, sala 4**
+
+| Horário | Atividade | Responsável | Público |
+|---|---|---|---|
+| 8h | EPAs | Marita Novaes | Todos os docentes |
+| 9h40 | SOAP | Maria Luiza e Paula Ohana | Todos os docentes |
+| 11h | Afya Intelligence e organização para o Memorial Acadêmico | Coordenações, NED e NAPED | Todos os docentes |
+| 13h | AGGs de todos os eixos | Equipe NAPED | Todos os docentes |
+
+**Quinta-feira, 28/01 — tarde, encontros por eixo**
+
+| Horário | Eixo PIEPE (sala 4) | Eixo IESC (sala 11) |
+|---|---|---|
+| 15h | Alinhamento do eixo PIEPE | Alinhamento do eixo IESC |
+| 15h30 | Prática Docente e Planejamento Extensionista | IESC 1 — abordagem do componente teórico |
+| 16h | Indicadores e Impactos Sociais | IESC 1 — vivência de uma das semanas da Simulação em Saúde |
+| 16h30 | PIEPE — IA, Clima e Sustentabilidade | Integração CCI 1, IESC 1 e PIEPE 1 |
+| 17h | — | Integração HAM 1 e IESC 1 |
+
+**Sexta-feira, 29/01**
+
+| Horário e local | Atividade | Responsável | Público |
+|---|---|---|---|
+| 8h · ambulatório | HAM, Simulação e Método GAS | Especialista do eixo HAM | Docentes do eixo HAM |
+| 9h30 · sala 4 | OSCE | Marita Novaes | Docentes do eixo HAM |
+| 10h30 · sala 4 | Mini-CEX | Letícia Guimarães | Docentes do 6º ao 8º período |
+| 10h30 · sala 10 | Mini-CEX | Daniele Zanella | Docentes do 9º ao 12º período |
+
+## O que a semana propõe
+
+O primeiro dia reúne todo o corpo docente em torno de temas que atravessam a nova matriz: as **EPAs** (atividades profissionais confiáveis), o registro **SOAP**, o uso do **Afya Intelligence** e a organização do **Memorial Acadêmico**. À tarde, os encontros por eixo aproximam a formação do dia a dia de cada componente, com foco no **PIEPE** e no **IESC** e na integração entre eles. No segundo dia, os professores do eixo HAM e do internato trabalham a **avaliação prática**, com simulação, **OSCE** e **Mini-CEX**.

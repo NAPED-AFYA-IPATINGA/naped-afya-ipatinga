@@ -5,7 +5,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
 
 <div class="page-kicker">Acervo · 2026</div>
 
-<ul class="month-list"><li><a href="2026-1.html"><strong>2026.1 · Primeiro semestre</strong><span>39 ações</span><b>Ver ações →</b></a></li><li><a href="2026-2.html"><strong>2026.2 · Segundo semestre</strong><span>82 ações</span><b>Ver ações →</b></a></li></ul>
+<ul class="month-list"><li><a href="2026-1.html"><strong>2026.1 · Primeiro semestre</strong><span>39 ações</span><b>Ver ações →</b></a></li><li><a href="2026-2.html"><strong>2026.2 · Segundo semestre</strong><span>88 ações</span><b>Ver ações →</b></a></li></ul>
 
 <h2 id="s2026-1">2026.1 · Primeiro semestre</h2>
 <p class="filter-note">Janeiro a junho de 2026 · 39 ações</p>
@@ -205,7 +205,7 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <h3><a href="../acoes/2025-12-reuniao-geral-alinhamento-2026-1.html">Reunião geral de alinhamento 2026.1 — docentes de Medicina</a></h3><p>Reunião geral com os docentes de Medicina para preparar o semestre 2026.1, com falas da direção, apresentação da CPA e do NPS e oficinas práticas de Qstione, Canvas/RM e COPPEXI.</p></div>
 </article></div>
 <h2 id="s2026-2">2026.2 · Segundo semestre</h2>
-<p class="filter-note">Julho a dezembro de 2026 · 82 ações</p>
+<p class="filter-note">Julho a dezembro de 2026 · 88 ações</p>
 <div class="action-grid"><article class="action-card">
   <a class="card-image" href="../acoes/2026-12-producao-cientifica-2026.html"><img src="../fotos/2026-12-producao-cientifica-2026.png" alt="Card Produção Científica Afya Ipatinga 2026 com 85 publicações internacionais, 60 nacionais e os docentes com maior número de publicações" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">14/12/2026</div><span class="tag">Produção de Conhecimento</span><span class="tag">Pesquisa</span>
@@ -220,6 +220,31 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <a class="card-image" href="../acoes/2026-12-cerimonia-conclusao-preceptoria.html"><img src="../fotos/2026-12-cerimonia-conclusao-preceptoria.png" alt="Convite para a cerimônia de conclusão da Pós-Graduação em Preceptoria em 10 de dezembro de 2026 às 18h30" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">10/12/2026</div><span class="tag">Formação de Preceptores</span><span class="tag">Valorização Profissional</span><span class="tag">Comunicação Institucional</span>
   <h3><a href="../acoes/2026-12-cerimonia-conclusao-preceptoria.html">Cerimônia de conclusão da Pós-Graduação em Preceptoria</a></h3><p>Cerimônia de conclusão da Pós-Graduação em Preceptoria, realizada em 10 de dezembro de 2026 no auditório da Afya Ipatinga, com entrega de certificados aos concluintes.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-sdd-2027-1-quarto-dia.html"><img src="../fotos/2026-12-sdd-2027-1-quarto-dia.png" alt="Card da programação da SDD 2027.1 de quarta-feira, 9 de dezembro, na sala 4" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">09/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Desenvolvimento Docente</span><span class="tag">Avaliação Institucional</span>
+  <h3><a href="../acoes/2026-12-sdd-2027-1-quarto-dia.html">Quarto dia da SDD 2027.1 — autoavaliação, SOI e Mentoria ENAMED</a></h3><p>Simulação da autoavaliação docente na plataforma Mereo, com feedback e avaliação 360°, artigos científicos entre MCM e SOI, alinhamento do eixo SOI, Mentoria ENAMED, saúde digital em Clínicas Integradas e HAM com simulação.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-sdd-2027-1-terceiro-dia.html"><img src="../fotos/2026-12-sdd-2027-1-terceiro-dia.jpg" alt="Card da programação da SDD 2027.1 de terça-feira, 8 de dezembro, na sala 4" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">08/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Desenvolvimento Docente</span><span class="tag">Extensão</span>
+  <h3><a href="../acoes/2026-12-sdd-2027-1-terceiro-dia.html">Terceiro dia da SDD 2027.1 — HAM, Memorial, Design Thinking e extensão</a></h3><p>O dia 8 de dezembro reuniu insonação na prática de anatomia, Afya Intelligence e Memorial Acadêmico, Design Thinking e a criação de projetos extensionistas interprofissionais.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-sdd-2027-1-segundo-dia.html"><img src="../fotos/2026-12-sdd-2027-1-segundo-dia.png" alt="Equipe do NAPED e docentes reunidos diante do painel de boas-vindas no segundo dia da SDD 2027.1" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">07/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span>
+  <h3><a href="../acoes/2026-12-sdd-2027-1-segundo-dia.html">Segundo dia da SDD 2027.1 — práticas e integração curricular</a></h3><p>O segundo dia da SDD reuniu o alinhamento do primeiro período, as práticas do EIMS I, as novas matrizes do SHE e a integração entre HAM I e IESC I.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html"><img src="../fotos/2026-12-sdd-2027-1-dia-1.jpg" alt="Docentes reunidos na Afya Ipatinga em card de agradecimento pela abertura da SDD 2027.1" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">05/12/2026</div><span class="tag">Planejamento Acadêmico</span><span class="tag">Articulação Institucional</span><span class="tag">Desenvolvimento Docente</span>
+  <h3><a href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html">Primeiro dia da SDD 2027.1 — alinhamento docente</a></h3><p>Abertura da Semana de Desenvolvimento Docente com formação sobre a matriz AI First, o ENAMED, rubricas no Canvas e Afya Intelligence.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-enamed-nota-4.html"><img src="../fotos/2026-12-enamed-nota-4.png" alt="Card com o texto Medicina na Afya Ipatinga é nota 4 no Enamed, melhor nota de instituição privada da região" style="object-position: center 50%" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/12/2026</div><span class="tag">Preparação ENAMED</span><span class="tag">Qualidade Acadêmica</span><span class="tag">Reconhecimento Institucional</span>
+  <h3><a href="../acoes/2026-12-enamed-nota-4.html">Medicina na Afya Ipatinga é nota 4 no ENAMED</a></h3><p>O curso de Medicina da Afya Ipatinga alcançou nota 4 no ENAMED, a melhor nota entre as instituições privadas da região.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-12-oficina-test-wiseness-mentoria-enamed.html"><img src="../fotos/2026-12-oficina-test-wiseness-mentoria-enamed.png" alt="Card da Oficina de Test Wiseness com a Profa. Letícia Guimarães para estudantes do 11º período de Medicina" loading="lazy"></a>
@@ -265,6 +290,11 @@ description: "Ações do NAPED Afya Ipatinga em 2026, divididas em 2026.1 e 2026
   <a class="card-image" href="../acoes/2026-11-formacao-regional-matrizes-she.html"><img src="../fotos/2026-11-formacao-regional-matrizes-she-capa.png" alt="Arte de capa: NAPED Ipatinga participa de formação sobre as novas matrizes SHE" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">04/11/2026</div><span class="tag">Formação Docente</span><span class="tag">Articulação Institucional</span>
   <h3><a href="../acoes/2026-11-formacao-regional-matrizes-she.html">NAPED Ipatinga participa de formação sobre as novas matrizes SHE</a></h3><p>Cristina Gonzaga representou o NAPED da Afya Ipatinga na formação das Regionais 2 e 3 sobre as novas matrizes de Saúde, Humanas e Exatas.</p></div>
+</article>
+<article class="action-card">
+  <a class="card-image" href="../acoes/2026-11-reuniao-naped-nacional-sdd.html"><img src="../fotos/2026-11-reuniao-naped-nacional-sdd-01.png" alt="Participantes de reunião on-line do NAPED Nacional para alinhamento da Semana de Desenvolvimento Docente" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">Registro institucional</div><span class="tag">Desenvolvimento Docente</span><span class="tag">Gestão Pedagógica</span><span class="tag">Articulação Institucional</span>
+  <h3><a href="../acoes/2026-11-reuniao-naped-nacional-sdd.html">Reunião do NAPED Nacional para alinhamento da SDD</a></h3><p>Encontro institucional para alinhar o planejamento e as orientações da Semana de Desenvolvimento Docente.</p></div>
 </article>
 <article class="action-card">
   <a class="card-image" href="../acoes/2026-11-reuniao-supervisores-internato.html"><img src="../fotos/2026-11-reuniao-supervisores-internato-01.png" alt="Reunião on-line do NAPED com supervisores e coordenação do internato" loading="lazy"></a>

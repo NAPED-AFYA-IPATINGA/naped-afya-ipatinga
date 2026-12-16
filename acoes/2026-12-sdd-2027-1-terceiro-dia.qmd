@@ -2,7 +2,6 @@
 title: "Terceiro dia da SDD 2027.1 — HAM, Memorial, Design Thinking e extensão"
 description: "O dia 8 de dezembro reuniu insonação na prática de anatomia, Afya Intelligence e Memorial Acadêmico, Design Thinking e a criação de projetos extensionistas interprofissionais."
 date: 2026-12-08
-semestre: "2027.1"
 toc: true
 toc-title: "Neste dia"
 categories: ["Planejamento Acadêmico", "Desenvolvimento Docente", "Extensão"]

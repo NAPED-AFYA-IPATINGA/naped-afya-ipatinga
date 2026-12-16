@@ -2,7 +2,6 @@
 title: "Quarto dia da SDD 2027.1 — autoavaliação, SOI e Mentoria ENAMED"
 description: "Simulação da autoavaliação docente na plataforma Mereo, com feedback e avaliação 360°, artigos científicos entre MCM e SOI, alinhamento do eixo SOI, Mentoria ENAMED, saúde digital em Clínicas Integradas e HAM com simulação."
 date: 2026-12-09
-semestre: "2027.1"
 toc: true
 toc-title: "Neste dia"
 categories: ["Planejamento Acadêmico", "Desenvolvimento Docente", "Avaliação Institucional"]

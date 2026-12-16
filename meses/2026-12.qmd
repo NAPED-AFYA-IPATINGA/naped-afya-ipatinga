@@ -41,6 +41,11 @@ description: "Ações do NAPED Afya Ipatinga em dezembro de 2026."
   <h3><a href="../acoes/2026-12-reuniao-alinhamento-docente-2027-1.html">Primeiro dia da SDD 2027.1 — alinhamento docente</a></h3><p>Abertura da Semana de Desenvolvimento Docente com formação sobre a matriz AI First, o ENAMED, rubricas no Canvas e Afya Intelligence.</p></div>
 </article>
 <article class="action-card">
+  <a class="card-image" href="../acoes/2026-12-enamed-nota-4.html"><img src="../fotos/2026-12-enamed-nota-4.png" alt="Card com o texto Medicina na Afya Ipatinga é nota 4 no Enamed, melhor nota de instituição privada da região" style="object-position: center 50%" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">01/12/2026</div><span class="tag">Preparação ENAMED</span><span class="tag">Qualidade Acadêmica</span><span class="tag">Reconhecimento Institucional</span>
+  <h3><a href="../acoes/2026-12-enamed-nota-4.html">Medicina na Afya Ipatinga é nota 4 no ENAMED</a></h3><p>O curso de Medicina da Afya Ipatinga alcançou nota 4 no ENAMED, a melhor nota entre as instituições privadas da região.</p></div>
+</article>
+<article class="action-card">
   <a class="card-image" href="../acoes/2026-12-oficina-test-wiseness-mentoria-enamed.html"><img src="../fotos/2026-12-oficina-test-wiseness-mentoria-enamed.png" alt="Card da Oficina de Test Wiseness com a Profa. Letícia Guimarães para estudantes do 11º período de Medicina" loading="lazy"></a>
   <div class="card-body"><div class="card-meta">01/12/2026</div><span class="tag">Acompanhamento Acadêmico</span><span class="tag">Preparação ENAMED</span>
   <h3><a href="../acoes/2026-12-oficina-test-wiseness-mentoria-enamed.html">Oficina de Test Wiseness no 3º Encontro da Mentoria ENAMED</a></h3><p>A Profa. Letícia Guimarães trabalhou estratégias de leitura e análise de questões de múltipla escolha com foco nos estudantes do 11º período de Medicina.</p></div>

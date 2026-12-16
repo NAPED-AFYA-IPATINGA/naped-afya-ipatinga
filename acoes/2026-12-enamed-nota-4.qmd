@@ -1,0 +1,35 @@
+---
+title: "Medicina na Afya Ipatinga é nota 4 no ENAMED"
+description: "O curso de Medicina da Afya Ipatinga alcançou nota 4 no ENAMED, a melhor nota entre as instituições privadas da região."
+date: 2026-12-01
+date-format: "MMMM YYYY"
+categories: ["Preparação ENAMED", "Qualidade Acadêmica", "Reconhecimento Institucional"]
+status: "publicado"
+image: "fotos/2026-12-enamed-nota-4.png"
+image-alt: "Card com o texto Medicina na Afya Ipatinga é nota 4 no Enamed, melhor nota de instituição privada da região"
+image-position: "center 50%"
+participantes: null
+horas: null
+minutos-capacitacao: null
+publico: "Comunidade acadêmica da Afya Ipatinga"
+cursos: ["Medicina"]
+local: "Afya Ipatinga"
+projeto: "Projeto ENAMED"
+ordem: null
+---
+
+::: {.acao-figura}
+![Medicina na Afya Ipatinga é nota 4 no ENAMED](../fotos/2026-12-enamed-nota-4.png){.retrato fig-alt="Card com o texto Medicina na Afya Ipatinga é nota 4 no Enamed, melhor nota de instituição privada da região"}
+:::
+
+## Nota 4 no ENAMED
+
+O curso de **Medicina da Afya Ipatinga** alcançou **nota 4 no ENAMED**, o Exame Nacional de Avaliação da Formação Médica. É a **melhor nota entre as instituições privadas da região**, um resultado que coloca a faculdade em posição de destaque na formação médica do Vale do Aço.
+
+## Um resultado construído ao longo do ano
+
+A nota reflete o trabalho de toda a comunidade acadêmica. Ao longo de 2026, o **Projeto ENAMED** reuniu simulados, análise de desempenho, aulas preparatórias, a Reta Final para a Residência e a **Mentoria ENAMED**, em que docentes mentores acompanharam de perto os estudantes do último ano. Professores, coordenação, especialistas de eixo e NAPED trabalharam juntos para transformar os dados das avaliações em estratégias de estudo e de ensino.
+
+## O que fica
+
+Mais do que uma nota, o resultado mostra que acompanhar o estudante de forma contínua, com escuta e planejamento, faz diferença. O NAPED parabeniza estudantes, docentes, mentores e gestores por essa conquista e segue com o compromisso de apoiar uma formação médica de qualidade.

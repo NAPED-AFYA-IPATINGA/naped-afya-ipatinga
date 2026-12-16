@@ -1,0 +1,12 @@
+---
+title: "Janeiro de 2027"
+description: "Ações do NAPED Afya Ipatinga em janeiro de 2027."
+---
+
+<div class="page-kicker">Linha do tempo · 2027</div>
+
+<div class="action-grid"><article class="action-card">
+  <a class="card-image" href="../acoes/2027-01-sdd-2027-1-programacao.html"><img src="../fotos/2027-01-sdd-2027-1-programacao.png" alt="Card da programação da SDD 2027.1, com o tema Inteligências que transformam: o artificial e o humano na inovação curricular, em 28 e 29 de janeiro" loading="lazy"></a>
+  <div class="card-body"><div class="card-meta">28/01/2027</div><span class="tag">Formação Docente</span><span class="tag">Inovação Pedagógica</span><span class="tag">Avaliação</span>
+  <h3><a href="../acoes/2027-01-sdd-2027-1-programacao.html">SDD 2027.1 — Inteligências que transformam: o artificial e o humano na inovação curricular</a></h3><p>Programação da Semana de Desenvolvimento Docente de 28 e 29 de janeiro de 2027, com formações gerais, encontros por eixo e oficinas de avaliação prática.</p></div>
+</article></div>
